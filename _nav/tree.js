@@ -8,5 +8,8 @@
  *   children: nested pages (e.g. screen states), shown indented.
  */
 window.NAV_TREE = [
-  { title: "Home", path: "index.html" }
+  { title: "Home", path: "index.html" },
+  { title: "Research", children: [
+    { title: "Research summary", path: "research/research.html" }
+  ]}
 ];

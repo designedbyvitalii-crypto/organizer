@@ -4,6 +4,8 @@
 
 **Repo:** https://github.com/designedbyvitalii-crypto/organizer · **Site:** https://designedbyvitalii-crypto.github.io/organizer/
 
+**Research conclusions are in `research/research.md`.**
+
 ## 1. Product
 
 **What:** A workspace for freelancers and small teams. It covers time tracking for yourself and team members, invoices, document storage (contracts, NDAs, briefs), client info and the essential tools for running the business side of the work, all in one place.
@@ -87,6 +89,7 @@ _nav/nav.js         builds the sidebar menu from tree.js
 _nav/nav.css        navigator styles (neutral, not part of the product)
 research/           research
 research/research.md  research summary (competitors, benchmark, patterns, hypotheses)
+research/research.html  the same summary as a page (in the navigator: Research)
 research/screens/   screen research
 research/notes/     research notes (NN-topic.md)
 .nojekyll           lets GitHub Pages serve folders starting with "_"

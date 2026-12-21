@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="en" data-root="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Organizer — Research</title>
+<link rel="stylesheet" href="../_nav/nav.css">
+<script src="../_nav/tree.js"></script>
+<script src="../_nav/nav.js"></script>
+<style>
+  :root {
+    --bg:#0e1014; --panel:#151821; --panel-2:#1b1f2a; --line:#262b38;
+    --text:#e6e8ee; --muted:#9aa1b2; --accent:#7c8cff; --accent-2:#5eead4;
+    --red:#f87171; --yellow:#fbbf24; --green:#34d399;
+  }
+  html { background:var(--bg); scroll-behavior:smooth; }
+  body { margin:0; background:var(--bg); color:var(--text);
+    font:15px/1.6 Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+  .page { max-width:1180px; margin:0 auto; padding:40px 32px 80px; }
+  .hero { padding:8px 0 24px; border-bottom:1px solid var(--line); margin-bottom:24px; }
+  .eyebrow { color:var(--accent); font-size:12px; font-weight:600; letter-spacing:.08em; text-transform:uppercase; }
+  .hero h1 { margin:6px 0 10px; font-size:34px; line-height:1.15; letter-spacing:-.02em; }
+  .hero p { color:var(--muted); margin:0; max-width:760px; }
+  .toc { position:sticky; top:0; z-index:5; display:flex; gap:6px; flex-wrap:wrap;
+    padding:12px 0; margin-bottom:8px; background:linear-gradient(var(--bg) 80%, transparent); }
+  .toc a { color:var(--text); text-decoration:none; font-size:13px; padding:6px 12px;
+    border:1px solid var(--line); border-radius:999px; background:var(--panel); }
+  .toc a:hover { border-color:var(--accent); color:#fff; }
+  .intro, .card { background:var(--panel); border:1px solid var(--line); border-radius:14px; padding:24px 28px; margin:16px 0; }
+  .intro h2 { font-size:18px; }
+  h2 { margin:0 0 14px; font-size:24px; letter-spacing:-.01em; scroll-margin-top:64px; }
+  h3 { margin:28px 0 10px; font-size:17px; color:#fff; scroll-margin-top:64px; }
+  p, li { color:#cfd3dc; }
+  strong, b { color:#fff; }
+  a { color:var(--accent); text-underline-offset:2px; }
+  a:hover { color:#a5b0ff; }
+  code { background:var(--panel-2); border:1px solid var(--line); border-radius:5px; padding:1px 5px; font-size:.9em; }
+  blockquote { margin:12px 0; padding:10px 16px; border-left:3px solid var(--accent); background:var(--panel-2); border-radius:0 8px 8px 0; }
+  .muted { color:var(--muted); font-size:13px; }
+  .table-wrap { overflow-x:auto; margin:12px 0 4px; border:1px solid var(--line); border-radius:10px; }
+  table { border-collapse:collapse; width:100%; font-size:13px; line-height:1.5; }
+  th, td { text-align:left; vertical-align:top; padding:10px 12px; border-bottom:1px solid var(--line); }
+  th { background:var(--panel-2); color:#fff; font-weight:600; position:sticky; top:0; }
+  tr:last-child td { border-bottom:0; }
+  td:first-child { color:#fff; }
+  tbody tr:hover td { background:rgba(124,140,255,.05); }
+  #matrix-from-step-04 + p + .table-wrap table { min-width:1300px; }
+  #matrix-from-step-04 + p + .table-wrap td { min-width:220px; }
+  .gallery { display:grid; grid-template-columns:repeat(auto-fill, minmax(250px, 1fr)); gap:14px; margin-top:12px; }
+  figure { margin:0; background:var(--panel-2); border:1px solid var(--line); border-radius:10px; overflow:hidden; }
+  figure img { display:block; width:100%; height:170px; object-fit:cover; object-position:top; border-bottom:1px solid var(--line); transition:opacity .15s; }
+  figure a:hover img { opacity:.85; }
+  figcaption { padding:8px 12px 10px; font-size:12.5px; display:flex; flex-direction:column; gap:2px; }
+  figcaption span { color:var(--muted); }
+  footer { color:var(--muted); font-size:12px; margin-top:32px; }
+  @media (max-width:700px) { .page { padding:24px 16px 60px; } .intro, .card { padding:18px; } .hero h1 { font-size:26px; } }
+</style>
+</head>
+<body>
+<div class="page">
+  <header class="hero">
+    <div class="eyebrow">Organizer · Research · steps 03–06</div>
+    <h1>Competitors, control benchmark, key-task pattern and hypotheses</h1>
+    <p>Key task: track time on a project → turn it into an invoice → send it → see when it's paid.
+       What matters most to the audience: <b>control</b> and less admin.
+       All facts come from public pages; unconfirmed facts say "data not confirmed".</p>
+  </header>
+  <nav class="toc" aria-label="Sections"><a href="#where-the-data-comes-from">Where the data comes from</a><a href="#1-competitors">1. Competitors</a><a href="#2-benchmark">2. Benchmark</a><a href="#3-patterns">3. Patterns</a><a href="#4-conclusions-gaps-hypotheses">4. Conclusions</a></nav>
+  <div class="intro"><p>This brings together steps 03–06: <a href="https://github.com/designedbyvitalii-crypto/organizer/blob/main/research/notes/03-competitors.md" target="_blank" rel="noopener">03-competitors</a> · <a href="https://github.com/designedbyvitalii-crypto/organizer/blob/main/research/notes/04-matrix.md" target="_blank" rel="noopener">04-matrix</a> · <a href="https://github.com/designedbyvitalii-crypto/organizer/blob/main/research/notes/05-benchmark.md" target="_blank" rel="noopener">05-benchmark</a> · <a href="https://github.com/designedbyvitalii-crypto/organizer/blob/main/research/notes/06-patterns.md" target="_blank" rel="noopener">06-patterns</a>.
+<strong>Date:</strong> 2026-12-21. <strong>Key task (CLAUDE.md):</strong> track time on a project → turn it into an invoice → send it → see when it's paid. <strong>What matters most to the audience:</strong> control and less admin.</p>
+</div>
+  <section class="card"><h2 id="where-the-data-comes-from">Where the data comes from</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Source</th>
+<th>What's in it</th>
+<th>Marker</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Public pages</strong></td>
+<td>Competitors' sites, pricing, help centres and docs, App Store listings, reviews. Playwright screenshots taken <strong>logged out</strong> (<code>screens/04-*.png</code>).</td>
+<td>🌐, 📷</td>
+</tr>
+<tr>
+<td><strong>Your own account</strong></td>
+<td><strong>None.</strong> The folder <code>research/screens/own/</code> didn't exist at step 04, so there are no screenshots or data from your account. <a href="https://github.com/designedbyvitalii-crypto/organizer/blob/main/research/notes/04-matrix.md" target="_blank" rel="noopener">04-matrix</a></td>
+<td>👤 (not used)</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>All facts in this document come from public pages (🌐 / 📷).</strong></p>
+<ul>
+<li>Where a fact has no source, it says <strong>"data not confirmed"</strong>.</li>
+<li>The logged-in apps of all competitors are behind login, and nobody tried to get in.</li>
+<li>The Harvest and Bonsai help centres answered with a Cloudflare bot check (403): <a href="https://github.com/designedbyvitalii-crypto/organizer/blob/main/research/notes/04-matrix.md" target="_blank" rel="noopener">04-matrix</a>, 📷 <a href="screens/04-harvest-app-login.png">harvest-app-login</a>.</li>
+</ul>
+</section>
+<section class="card"><h2 id="1-competitors">1. COMPETITORS</h2>
+<p><strong>Matrix sample:</strong></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Company</th>
+<th>Group</th>
+<th>Why it's in the matrix</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Harvest</td>
+<td>HARD</td>
+<td>The reference "time → invoice" flow</td>
+</tr>
+<tr>
+<td>Bonsai</td>
+<td>HARD</td>
+<td>Closest to our scope</td>
+</tr>
+<tr>
+<td>Toggl Track</td>
+<td>SOFT</td>
+<td>Timer benchmark</td>
+</tr>
+<tr>
+<td>Clockify</td>
+<td>SOFT</td>
+<td>"Import time" inside the invoice</td>
+</tr>
+<tr>
+<td>Stripe Invoicing</td>
+<td>ASPIRATIONAL</td>
+<td>Brief's style reference, invoice → payment</td>
+</tr>
+</tbody>
+</table></div>
+<p>The selection rationale is in <a href="https://github.com/designedbyvitalii-crypto/organizer/blob/main/research/notes/04-matrix.md" target="_blank" rel="noopener">04-matrix</a>, and the full list of 15 is in <a href="https://github.com/designedbyvitalii-crypto/organizer/blob/main/research/notes/03-competitors.md" target="_blank" rel="noopener">03-competitors</a>.</p>
+<h3 id="matrix-from-step-04">Matrix (from step 04)</h3>
+<p>🌐 = link to a public page, 📷 = screenshot in <code>screens/</code>.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Axis (for Organizer)</th>
+<th>Harvest (HARD)</th>
+<th>Bonsai (HARD)</th>
+<th>Toggl Track (SOFT)</th>
+<th>Clockify (SOFT)</th>
+<th>Stripe Invoicing (ASPIRATIONAL)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>1. First screen: what you see before signup / first in the app</strong></td>
+<td><strong>Site:</strong> "Turn hours into insights" (the text version of the page says "…into profit", so the headline is A/B-tested or rotates), email field + "Get started for free", timer illustration, "Over 70,000 companies use Harvest to turn tracked hours into paid invoices". <strong>App:</strong> data not confirmed: access restricted (login, and help centre behind 403). [📷 <a href="screens/04-harvest-home.png">harvest-home</a> · <a href="https://www.getharvest.com/" target="_blank" rel="noopener">getharvest.com</a>]</td>
+<td><strong>Site:</strong> "The unified platform for service businesses", "by Zoom" under the logo, one CTA "Try Bonsai for free", and a row of 12+ modules (CRM, Pipeline, Proposals…, Time tracking, Timesheets). Time is not the hero. <strong>App:</strong> data not confirmed: access restricted. [📷 <a href="screens/04-bonsai-home.png">bonsai-home</a> · <a href="https://www.hellobonsai.com/" target="_blank" rel="noopener">hellobonsai.com</a>]</td>
+<td><strong>Site:</strong> "The time tracker millions trust", "Start tracking for free", desktop app downloads, a live "Exploring Toggl 0:00:08" timer widget, billable vs non-billable chart. <strong>App:</strong> the Timer page opens first, with a timer bar (description, project, tags, billable) and Calendar / List / Timesheet views. It shows only your own time. [📷 <a href="screens/04-toggl-home.png">toggl-home</a> · <a href="https://docs.toggl.com/overview-of-the-timer-page" target="_blank" rel="noopener">docs: Timer page</a> · 📷 <a href="screens/04-toggl-help-timer.png">toggl-help-timer</a>]</td>
+<td><strong>Site:</strong> "The most popular time tracker for teams", "Start tracking time – it's free!", and an app mock: "What are you working on?" + Project + $ + START, with "EUR · Invoiced" tags on entries. <strong>App:</strong> Time Tracker per the mock. Dashboard: data not confirmed. [📷 <a href="screens/04-clockify-home.png">clockify-home</a> · <a href="https://clockify.me/" target="_blank" rel="noopener">clockify.me</a>]</td>
+<td><strong>Site:</strong> "Get paid faster with Stripe Invoicing – create and send invoices in minutes, no code", with an image of the hosted invoice page (amount, due date, currency and payment method choice). <strong>App:</strong> Dashboard Home with analytics and charts. Balances are a separate page. [📷 <a href="screens/04-stripe-invoicing.png">stripe-invoicing</a> · <a href="https://stripe.com/invoicing" target="_blank" rel="noopener">stripe.com/invoicing</a> · <a href="https://docs.stripe.com/dashboard/basics" target="_blank" rel="noopener">docs: Dashboard basics</a>]</td>
+</tr>
+<tr>
+<td><strong>2. Key task: time on a project → invoice</strong></td>
+<td>Timer or weekly timesheet → invoice "from timesheets", billable hours become line items. Marketing describes choosing the period and the work → line items → reviewing the draft. <strong>Exact steps: data not confirmed: access restricted</strong> (help centre returns 403, and the create-invoice page now returns 404). Invoicing is on every plan, including Free (1 seat, 2 projects). [<a href="https://www.getharvest.com/features/invoicing-and-payments" target="_blank" rel="noopener">features/invoicing-and-payments</a> · 📷 <a href="screens/04-harvest-invoicing.png">harvest-invoicing</a> · <a href="https://github.com/designedbyvitalii-crypto/organizer/blob/main/research/notes/03-competitors.md" target="_blank" rel="noopener">03-competitors</a>]</td>
+<td>Timer or manual entry → "Generate invoices for billable time tracked in just one click", built from time entries, expenses and project data. <strong>Exact steps: data not confirmed: access restricted</strong> (help centre returns 403). Invoicing needs <strong>Essentials, from $19/user/mo</strong>. Basic at $9 has time tracking only. [<a href="https://www.hellobonsai.com/time-tracking" target="_blank" rel="noopener">time-tracking</a> · <a href="https://www.hellobonsai.com/invoicing" target="_blank" rel="noopener">invoicing</a> · 📷 <a href="screens/04-bonsai-invoicing.png">bonsai-invoicing</a> · <a href="https://www.hellobonsai.com/pricing" target="_blank" rel="noopener">pricing</a> · 📷 <a href="screens/04-bonsai-pricing.png">bonsai-pricing</a>]</td>
+<td>Timer (4 actions) → Bill → Invoices → New invoice → "From client work" → client and projects → period → tick hours, fees and expenses → review → draft → finalize: <strong>about 8 steps</strong> after a one-time setup. Alternatively, start from a Detailed or Summary report. Basic invoicing is on <strong>every plan, including Free</strong>. Saved rates need Starter. [<a href="https://docs.toggl.com/invoicing-in-toggl" target="_blank" rel="noopener">docs: Invoicing in Toggl</a> · 📷 <a href="screens/04-toggl-help-invoicing.png">toggl-help-invoicing</a>]</td>
+<td>Invoices → Create invoice → client (currency, number, dates) → Create → <strong>Import time and expenses</strong> (project, period, display mode) → Import → review: <strong>6 steps</strong>. Alternatively Reports → filter by client → Create invoice: 5 steps. One-time: turn on Invoicing in Workspace settings. <strong>Standard plan or higher, web app only.</strong> [<a href="https://clockify.me/help/projects/invoicing" target="_blank" rel="noopener">help: Invoicing</a> · <a href="https://clockify.me/help/reports/create-invoice-from-reports" target="_blank" rel="noopener">help: invoice from reports</a> · 📷 <a href="screens/04-clockify-help-invoicing.png">clockify-help-invoicing</a>]</td>
+<td><strong>No time tracking or hours import.</strong> Hours are entered by hand as quantity × price. Invoices → Create → customer → item → quantity and price → delivery → Review → send: <strong>6 required steps out of 11</strong>. [<a href="https://docs.stripe.com/invoicing/dashboard" target="_blank" rel="noopener">docs: Dashboard invoicing</a> · 📷 <a href="screens/04-stripe-docs-create-invoice.png">stripe-docs-create-invoice</a>]</td>
+</tr>
+<tr>
+<td><strong>3. Control: are unbilled, unpaid and budget visible right away?</strong></td>
+<td><strong>Claimed; data not confirmed in the app.</strong> The dashboard should show "unpaid bills" and pending payments. Budgets have live risk alerts. The iOS app shows the uninvoiced amount. In-app view: data not confirmed: access restricted. [<a href="https://www.getharvest.com/features/invoicing-and-payments" target="_blank" rel="noopener">features/invoicing-and-payments</a> · <a href="https://www.getharvest.com/" target="_blank" rel="noopener">getharvest.com</a> · <a href="https://apps.apple.com/us/app/harvest-time-tracker/id355395846" target="_blank" rel="noopener">App Store</a>]</td>
+<td><strong>Claimed; data not confirmed in the app.</strong> Real-time status shows "what's billed, what's outstanding and what's projected". Budget alerts as limits approach. Billable/non-billable split. In-app view: data not confirmed: access restricted. [<a href="https://www.hellobonsai.com/invoicing" target="_blank" rel="noopener">invoicing</a> · <a href="https://www.hellobonsai.com/time-tracking" target="_blank" rel="noopener">time-tracking</a>]</td>
+<td><strong>Not on the first screen.</strong> The Timer shows only your own time. <strong>Uninvoiced work</strong> tab with hours, fees and expenses not yet invoiced per client, plus a "Create invoice" button. <strong>Overdue</strong> tab. Warnings before drafting (unapproved timesheets, no rate, currency mismatch). Budgets on project dashboards. Starter and up. [<a href="https://docs.toggl.com/invoicing-in-toggl" target="_blank" rel="noopener">docs: Invoicing</a> · <a href="https://toggl.com/track/pricing/" target="_blank" rel="noopener">pricing</a>]</td>
+<td><strong>Not on the first screen.</strong> A green "Invoiced" tag on entries in the Detailed report. Bulk mark invoiced or uninvoiced. Invoice list filters by status and balance. Overdue status and reminders. Money budgets need Pro. [<a href="https://clockify.me/help/projects/invoicing" target="_blank" rel="noopener">help: Invoicing</a> · <a href="https://clockify.me/pricing" target="_blank" rel="noopener">pricing</a>]</td>
+<td><strong>Partial.</strong> Home is general analytics. The Invoices page has filter tabs and "Past due" / "Retrying" badges. Aging buckets (not yet due, 1–30 days…) appear only as a marketing image. There's no time, so nothing to say about unbilled hours. [<a href="https://docs.stripe.com/invoicing/dashboard/manage-invoices" target="_blank" rel="noopener">docs: manage invoices</a> · <a href="https://stripe.com/invoicing" target="_blank" rel="noopener">stripe.com/invoicing</a>]</td>
+</tr>
+<tr>
+<td><strong>4. Completion: sending, payment, statuses</strong></td>
+<td>Email to the client from Harvest, payment via <strong>Stripe / PayPal</strong>, late-payment reminders on a custom schedule, live statuses, recording payments, recurring invoices, sync to QuickBooks and Xero. [<a href="https://www.getharvest.com/features/invoicing-and-payments" target="_blank" rel="noopener">features/invoicing-and-payments</a> · <a href="https://apps.apple.com/us/app/harvest-time-tracker/id355395846" target="_blank" rel="noopener">App Store</a>]</td>
+<td>Online payment by card, bank transfer and more (Stripe), "Reminders and seen receipts", recurring billing, card on file, QuickBooks and Xero sync. Payment fees depend on the method. [<a href="https://www.hellobonsai.com/invoicing" target="_blank" rel="noopener">invoicing</a> · <a href="https://www.hellobonsai.com/pricing" target="_blank" rel="noopener">pricing</a>]</td>
+<td><strong>PDF only: Toggl doesn't send it.</strong> You download it and send it yourself. Paid or unpaid is <strong>marked by hand</strong>. Statuses: draft, final, paid, overdue, void. Invoiced time is locked, so it can't be billed twice. [<a href="https://docs.toggl.com/invoicing-in-toggl" target="_blank" rel="noopener">docs: Invoicing</a>]</td>
+<td>Email from Clockify (link + 4-digit PIN to open the PDF, optional time report), or download the PDF. <strong>Online payment: data not confirmed</strong> (not described in help). Payments are recorded by hand (partial or full). Statuses: Unsent, Sent, Partially paid, Paid, Overdue, Void. [<a href="https://clockify.me/help/projects/invoicing" target="_blank" rel="noopener">help: Invoicing</a>]</td>
+<td>Email with a link + <strong>hosted invoice page</strong> + PDF, "125+ payment methods", automatic reminders before, on or after the due date, Smart Retries. Statuses: draft, open, paid, void, uncollectible. Fee of 0.4–0.5% per paid invoice. [<a href="https://docs.stripe.com/invoicing/hosted-invoice-page" target="_blank" rel="noopener">docs: hosted page</a> · 📷 <a href="screens/04-stripe-docs-hosted-page.png">stripe-docs-hosted-page</a> · <a href="https://docs.stripe.com/invoicing/overview" target="_blank" rel="noopener">docs: overview</a> · <a href="https://docs.stripe.com/invoicing/automatic-collection" target="_blank" rel="noopener">docs: reminders</a> · <a href="https://stripe.com/invoicing/pricing" target="_blank" rel="noopener">pricing</a>]</td>
+</tr>
+<tr>
+<td><strong>5. Interface language</strong></td>
+<td><strong>English only</strong> (iOS listing). Prices in USD. Invoice languages: data not confirmed. [<a href="https://apps.apple.com/us/app/harvest-time-tracker/id355395846" target="_blank" rel="noopener">App Store</a> · <a href="https://www.getharvest.com/pricing" target="_blank" rel="noopener">pricing</a>]</td>
+<td><strong>English</strong> (site footer). Invoices are multi-currency with "localized formatting". [<a href="https://www.hellobonsai.com/" target="_blank" rel="noopener">hellobonsai.com</a> · <a href="https://www.hellobonsai.com/invoicing" target="_blank" rel="noopener">invoicing</a>]</td>
+<td>iOS: English, French, Japanese, Portuguese. Knowledge base in EN and FR. Full list of web-app languages: data not confirmed. [<a href="https://apps.apple.com/us/app/toggl-track-hours-time-log/id1291898086" target="_blank" rel="noopener">App Store</a> · <a href="https://docs.toggl.com/" target="_blank" rel="noopener">docs.toggl.com</a>]</td>
+<td><strong>EN, DE, ES, FR, PT</strong> (web and iOS). Invoice labels can be translated (Translations tab). Multiple currencies need Pro. [<a href="https://clockify.me/" target="_blank" rel="noopener">clockify.me</a> · <a href="https://apps.apple.com/us/app/clockify-time-tracker/id1304431926" target="_blank" rel="noopener">App Store</a> · <a href="https://clockify.me/help/projects/invoicing" target="_blank" rel="noopener">help: Invoicing</a>]</td>
+<td>Dashboard web languages: data not confirmed. Mobile app: 14 per the docs, 12 per the store listing. <strong>Invoices and emails: 41 locales</strong> (marketing says "25+"). [<a href="https://docs.stripe.com/invoicing/customize" target="_blank" rel="noopener">docs: customize</a> · <a href="https://docs.stripe.com/dashboard/basics" target="_blank" rel="noopener">docs: basics</a> · <a href="https://apps.apple.com/app/apple-store/id978516833" target="_blank" rel="noopener">App Store</a>]</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="screenshots">Screenshots (public pages, logged out)</h3>
+<p class="muted">📷 Playwright, 1440×900, 2026-12-21. Click to open full size. No screenshots from your own account: the <code>research/screens/own/</code> folder doesn't exist.</p>
+<div class="gallery">
+<figure><a href="screens/04-harvest-home.png" target="_blank" rel="noopener"><img src="screens/04-harvest-home.png" alt="Harvest · home" loading="lazy"></a><figcaption><b>Harvest · home</b><span>getharvest.com</span></figcaption></figure>
+<figure><a href="screens/04-harvest-invoicing.png" target="_blank" rel="noopener"><img src="screens/04-harvest-invoicing.png" alt="Harvest · invoicing" loading="lazy"></a><figcaption><b>Harvest · invoicing</b><span>features/invoicing-and-payments</span></figcaption></figure>
+<figure><a href="screens/04-harvest-app-login.png" target="_blank" rel="noopener"><img src="screens/04-harvest-app-login.png" alt="Harvest · app behind login" loading="lazy"></a><figcaption><b>Harvest · app behind login</b><span>access restricted</span></figcaption></figure>
+<figure><a href="screens/04-bonsai-home.png" target="_blank" rel="noopener"><img src="screens/04-bonsai-home.png" alt="Bonsai · home" loading="lazy"></a><figcaption><b>Bonsai · home</b><span>hellobonsai.com</span></figcaption></figure>
+<figure><a href="screens/04-bonsai-pricing.png" target="_blank" rel="noopener"><img src="screens/04-bonsai-pricing.png" alt="Bonsai · pricing" loading="lazy"></a><figcaption><b>Bonsai · pricing</b><span>invoicing from Essentials</span></figcaption></figure>
+<figure><a href="screens/04-bonsai-invoicing.png" target="_blank" rel="noopener"><img src="screens/04-bonsai-invoicing.png" alt="Bonsai · invoicing" loading="lazy"></a><figcaption><b>Bonsai · invoicing</b><span>hellobonsai.com/invoicing</span></figcaption></figure>
+<figure><a href="screens/04-toggl-home.png" target="_blank" rel="noopener"><img src="screens/04-toggl-home.png" alt="Toggl Track · home" loading="lazy"></a><figcaption><b>Toggl Track · home</b><span>toggl.com/track</span></figcaption></figure>
+<figure><a href="screens/04-toggl-help-timer.png" target="_blank" rel="noopener"><img src="screens/04-toggl-help-timer.png" alt="Toggl · Timer page docs" loading="lazy"></a><figcaption><b>Toggl · Timer page docs</b><span>first in-app screen</span></figcaption></figure>
+<figure><a href="screens/04-toggl-help-invoicing.png" target="_blank" rel="noopener"><img src="screens/04-toggl-help-invoicing.png" alt="Toggl · invoicing docs" loading="lazy"></a><figcaption><b>Toggl · invoicing docs</b><span>Uninvoiced work, statuses</span></figcaption></figure>
+<figure><a href="screens/04-clockify-home.png" target="_blank" rel="noopener"><img src="screens/04-clockify-home.png" alt="Clockify · home" loading="lazy"></a><figcaption><b>Clockify · home</b><span>clockify.me</span></figcaption></figure>
+<figure><a href="screens/04-clockify-help-invoicing.png" target="_blank" rel="noopener"><img src="screens/04-clockify-help-invoicing.png" alt="Clockify · invoicing help" loading="lazy"></a><figcaption><b>Clockify · invoicing help</b><span>Import time and expenses</span></figcaption></figure>
+<figure><a href="screens/04-stripe-invoicing.png" target="_blank" rel="noopener"><img src="screens/04-stripe-invoicing.png" alt="Stripe · Invoicing" loading="lazy"></a><figcaption><b>Stripe · Invoicing</b><span>stripe.com/invoicing</span></figcaption></figure>
+<figure><a href="screens/04-stripe-docs-create-invoice.png" target="_blank" rel="noopener"><img src="screens/04-stripe-docs-create-invoice.png" alt="Stripe · create invoice docs" loading="lazy"></a><figcaption><b>Stripe · create invoice docs</b><span>6 of 11 steps required</span></figcaption></figure>
+<figure><a href="screens/04-stripe-docs-hosted-page.png" target="_blank" rel="noopener"><img src="screens/04-stripe-docs-hosted-page.png" alt="Stripe · hosted invoice page" loading="lazy"></a><figcaption><b>Stripe · hosted invoice page</b><span>docs.stripe.com</span></figcaption></figure>
+</div>
+<h3 id="three-common-market-patterns">Three common market patterns</h3>
+<ol>
+<li><strong>An invoice is assembled from time the same way:</strong> client → period → billable items → draft to review → finalize.<ul>
+<li>Toggl: <a href="https://docs.toggl.com/invoicing-in-toggl" target="_blank" rel="noopener">docs</a> 🌐.</li>
+<li>Clockify: <a href="https://clockify.me/help/projects/invoicing" target="_blank" rel="noopener">help</a> 🌐.</li>
+<li>Harvest: "turn timesheets into invoices" <a href="https://www.getharvest.com/features/invoicing-and-payments" target="_blank" rel="noopener">features</a> 🌐. The exact steps are data not confirmed.</li>
+</ul>
+</li>
+<li><strong>The site sells "time = money", and the app opens on the timer.</strong><ul>
+<li>Harvest 📷 <a href="screens/04-harvest-home.png">home</a>.</li>
+<li>Toggl 📷 <a href="screens/04-toggl-home.png">home</a> and its first in-app screen, the Timer page <a href="https://docs.toggl.com/overview-of-the-timer-page" target="_blank" rel="noopener">docs</a> 🌐.</li>
+<li>Clockify 📷 <a href="screens/04-clockify-home.png">home</a>.</li>
+</ul>
+</li>
+<li><strong>The invoice life after sending is standard:</strong> draft → sent → paid / overdue / void, automatic reminders, protection against billing twice.<ul>
+<li>Toggl <a href="https://docs.toggl.com/invoicing-in-toggl" target="_blank" rel="noopener">docs</a> 🌐.</li>
+<li>Clockify <a href="https://clockify.me/help/projects/invoicing" target="_blank" rel="noopener">help</a> 🌐.</li>
+<li>Stripe <a href="https://docs.stripe.com/invoicing/overview" target="_blank" rel="noopener">overview</a> 🌐.</li>
+<li>Harvest <a href="https://www.getharvest.com/features/invoicing-and-payments" target="_blank" rel="noopener">features</a> 🌐.</li>
+</ul>
+</li>
+</ol>
+<h3 id="three-differences">Three differences</h3>
+<ol>
+<li><strong>Invoicing is free or behind a paywall.</strong><ul>
+<li>Free: Harvest Free <a href="https://www.getharvest.com/time-tracking/free-time-tracking-with-invoicing" target="_blank" rel="noopener">free plan</a> 🌐; Toggl on every plan <a href="https://docs.toggl.com/invoicing-in-toggl" target="_blank" rel="noopener">docs</a> 🌐.</li>
+<li>Paid: Bonsai from Essentials $19 <a href="https://www.hellobonsai.com/pricing" target="_blank" rel="noopener">pricing</a> 🌐 📷 <a href="screens/04-bonsai-pricing.png">bonsai-pricing</a>; Clockify from Standard <a href="https://clockify.me/help/projects/invoicing" target="_blank" rel="noopener">help</a> 🌐.</li>
+</ul>
+</li>
+<li><strong>The task ends with a real payment, or with a PDF and "mark as paid" by hand.</strong><ul>
+<li>Real payment: Stripe hosted page <a href="https://docs.stripe.com/invoicing/hosted-invoice-page" target="_blank" rel="noopener">docs</a> 🌐 📷 <a href="screens/04-stripe-docs-hosted-page.png">stripe-docs-hosted-page</a>; Harvest and Bonsai via Stripe or PayPal <a href="https://www.getharvest.com/features/invoicing-and-payments" target="_blank" rel="noopener">Harvest</a> 🌐 · <a href="https://www.hellobonsai.com/invoicing" target="_blank" rel="noopener">Bonsai</a> 🌐.</li>
+<li>PDF and a manual mark: Toggl <a href="https://docs.toggl.com/invoicing-in-toggl" target="_blank" rel="noopener">docs</a> 🌐; Clockify, where online payment is data not confirmed <a href="https://clockify.me/help/projects/invoicing" target="_blank" rel="noopener">help</a> 🌐.</li>
+</ul>
+</li>
+<li><strong>Where control lives:</strong><ul>
+<li>A separate Uninvoiced work / Overdue tab: Toggl <a href="https://docs.toggl.com/invoicing-in-toggl" target="_blank" rel="noopener">docs</a> 🌐.</li>
+<li>An "Invoiced" tag in reports: Clockify <a href="https://clockify.me/help/projects/invoicing" target="_blank" rel="noopener">help</a> 🌐.</li>
+<li>Badges and aging: Stripe <a href="https://docs.stripe.com/invoicing/dashboard/manage-invoices" target="_blank" rel="noopener">manage invoices</a> 🌐.</li>
+<li>A dashboard that's only claimed: Harvest and Bonsai. That it exists in the app is data not confirmed.</li>
+<li><strong>In none of the five is control on the first screen next to the timer</strong>, judging by public material (<a href="https://github.com/designedbyvitalii-crypto/organizer/blob/main/research/notes/04-matrix.md" target="_blank" rel="noopener">04-matrix</a>). Whether this is true inside the apps is data not confirmed, because they're behind login.</li>
+</ul>
+</li>
+</ol>
+</section>
+<section class="card"><h2 id="2-benchmark">2. BENCHMARK</h2>
+<h3 id="the-dimension-control-are-unbilled-unpaid-and-budget-visible-right-away">The dimension: <strong>Control: are unbilled, unpaid and budget visible right away?</strong></h3>
+<p>This is axis 3 of the matrix, the weakest in the market (<a href="https://github.com/designedbyvitalii-crypto/organizer/blob/main/research/notes/04-matrix.md" target="_blank" rel="noopener">04-matrix</a>).</p>
+<p><strong>What the person can't see:</strong> right after login, the freelancer can't see on one screen how many hours they've worked but not billed, how much billed money is unpaid or overdue, and which project is about to blow its budget (<a href="https://github.com/designedbyvitalii-crypto/organizer/blob/main/research/notes/05-benchmark.md" target="_blank" rel="noopener">05-benchmark</a>).</p>
+<p><strong>Criteria (1–5):</strong></p>
+<ul>
+<li>C1 Glanceability</li>
+<li>C2 Unbilled work</li>
+<li>C3 Unpaid and overdue</li>
+<li>C4 Early warning</li>
+<li>C5 Signal → action</li>
+<li>C6 Trust in the number</li>
+<li>C7 Proactive push</li>
+<li>C8 Effort to keep it true (because the brief pairs control with "less admin")</li>
+</ul>
+<p>The scale descriptions are in <a href="https://github.com/designedbyvitalii-crypto/organizer/blob/main/research/notes/05-benchmark.md" target="_blank" rel="noopener">05-benchmark</a>.</p>
+<p><strong>Scores</strong> (from step 05):</p>
+<ul>
+<li>"~" means the cell is partly unverified, and the unverified part is data not confirmed.</li>
+<li>For YNAB, "(analog)" means the criterion is scored on its equivalent.</li>
+</ul>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Criterion</th>
+<th>Productive.io</th>
+<th>Xero</th>
+<th>Stripe</th>
+<th>Mercury</th>
+<th>YNAB</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>C1 Glanceability</td>
+<td>3~ (budget health per client is promised; default dashboards: data not confirmed) [<a href="https://productive.io/" target="_blank" rel="noopener">home</a>]</td>
+<td>4 (outstanding invoices + cash flow forecast on the dashboard) [<a href="https://www.xero.com/us/accounting-software/accounts-receivable/" target="_blank" rel="noopener">AR</a>]</td>
+<td>2 (Home is general analytics; aging is in Billing overview → Collections) [<a href="https://docs.stripe.com/dashboard/basics" target="_blank" rel="noopener">basics</a> · <a href="https://docs.stripe.com/revenue-recognition/reports/accounts-receivable-aging" target="_blank" rel="noopener">aging</a>]</td>
+<td>3~ ("one snapshot" of money and who owes; the screen itself: data not confirmed) [<a href="https://mercury.com/" target="_blank" rel="noopener">home</a> · <a href="https://mercury.com/invoicing" target="_blank" rel="noopener">invoicing</a>]</td>
+<td><strong>5</strong> (Ready to Assign at the top + colour on every category) [<a href="https://support.ynab.com/en_us/colors-and-icons-in-your-plan-HJQv_XHko.md" target="_blank" rel="noopener">colors</a>]</td>
+</tr>
+<tr>
+<td>C2 Unbilled work</td>
+<td><strong>5</strong> ("ready to bill vs invoiced" on every budget) [<a href="https://productive.io/billing/" target="_blank" rel="noopener">billing</a>]</td>
+<td>3 ("what needs to be invoiced" in Projects, Established plan only) [<a href="https://www.xero.com/us/accounting-software/track-projects/" target="_blank" rel="noopener">projects</a>]</td>
+<td>1 (no time tracking: hours are entered as quantity × price) [<a href="https://docs.stripe.com/invoicing/dashboard" target="_blank" rel="noopener">docs</a>]</td>
+<td>1 (no time tracking on the invoicing page) [<a href="https://mercury.com/invoicing" target="_blank" rel="noopener">invoicing</a>]</td>
+<td>4 (analog: Ready to Assign, money "without a job") [<a href="https://support.ynab.com/en_us/getting-started-ynab-basics-and-key-terms-BJCaIHaTZe.md" target="_blank" rel="noopener">basics</a>]</td>
+</tr>
+<tr>
+<td>C3 Unpaid and overdue</td>
+<td>3~ (overdue via reports and AI; statuses: data not confirmed) [<a href="https://productive.io/billing/" target="_blank" rel="noopener">billing</a>]</td>
+<td>4 (outstanding at a glance, per client, DSO; aging: data not confirmed) [<a href="https://www.xero.com/us/accounting-software/send-invoices/" target="_blank" rel="noopener">invoices</a> · <a href="https://www.xero.com/us/accounting-software/dashboard/" target="_blank" rel="noopener">dashboard</a>]</td>
+<td><strong>5</strong> (6 aging buckets, drill-down by client/bucket, Past due badges) [<a href="https://docs.stripe.com/revenue-recognition/reports/accounts-receivable-aging" target="_blank" rel="noopener">aging</a> · <a href="https://docs.stripe.com/invoicing/dashboard/manage-invoices" target="_blank" rel="noopener">manage</a>]</td>
+<td>4 ("who owes you what", filters by status, due date and customer) [<a href="https://mercury.com/invoicing" target="_blank" rel="noopener">invoicing</a> · <a href="https://mercury.com/blog/inside-mercury/april-2025-product-updates" target="_blank" rel="noopener">Apr 2025</a>]</td>
+<td>5 (analog: red = overspent, yellow = underfunded) [<a href="https://support.ynab.com/en_us/colors-and-icons-in-your-plan-HJQv_XHko.md" target="_blank" rel="noopener">colors</a>]</td>
+</tr>
+<tr>
+<td>C4 Early warning</td>
+<td><strong>5</strong> (warning before going over, "running low", run-out forecast, time-logging cap) [<a href="https://productive.io/budgeting/" target="_blank" rel="noopener">budgeting</a> · <a href="https://productive.io/forecasting/" target="_blank" rel="noopener">forecasting</a>]</td>
+<td>4 (30–180 day cash forecast, budget vs actual, reminders before the due date) [<a href="https://www.xero.com/us/accounting-software/dashboard/" target="_blank" rel="noopener">dashboard</a> · <a href="https://www.xero.com/us/accounting-software/track-projects/" target="_blank" rel="noopener">projects</a>]</td>
+<td>4 (reminders before, on and after the due date, Smart Retries) [<a href="https://docs.stripe.com/invoicing/automatic-collection" target="_blank" rel="noopener">collection</a>]</td>
+<td>3 (schedule −7/−1/+1/+7 days for the client; for the owner: data not confirmed) [<a href="https://mercury.com/releases?category=Invoicing" target="_blank" rel="noopener">releases</a>]</td>
+<td>4 (yellow underfunded <em>before</em> the due date; targets calculate what's needed) [<a href="https://support.ynab.com/en_us/underfunded-a-guide-BJwPhQO09" target="_blank" rel="noopener">underfunded</a>]</td>
+</tr>
+<tr>
+<td>C5 Signal → action</td>
+<td><strong>5</strong> (invoice straight from the budget; automatic by budget status) [<a href="https://productive.io/budgeting/" target="_blank" rel="noopener">budgeting</a> · <a href="https://help.productive.io/en/articles/18523502-automating-invoice-creation-triggered-by-budget-status" target="_blank" rel="noopener">help</a>]</td>
+<td>3 (Create Invoice from a project; a reminder button on the dashboard: data not confirmed) [<a href="https://www.xero.com/us/accounting-software/track-projects/" target="_blank" rel="noopener">projects</a>]</td>
+<td>4 (Send invoice / Charge customer / Change status on the invoice) [<a href="https://docs.stripe.com/invoicing/send-email" target="_blank" rel="noopener">send</a>]</td>
+<td>4 (one-click reminder, mark paid, payment link) [<a href="https://mercury.com/invoicing" target="_blank" rel="noopener">invoicing</a>]</td>
+<td>4 (Overspent focused view → move money) [<a href="https://support.ynab.com/en_us/overspending-in-ynab-a-guide-ryWoxEyi.md" target="_blank" rel="noopener">overspending</a>]</td>
+</tr>
+<tr>
+<td>C6 Trust in the number</td>
+<td>4 (every number linked to its report; time entries in the budget; payments recorded by hand) [<a href="https://productive.io/forecasting/" target="_blank" rel="noopener">forecasting</a> · <a href="https://help.productive.io/en/articles/2179635-recording-invoice-payments" target="_blank" rel="noopener">payments</a>]</td>
+<td><strong>5</strong> (bank feed + auto-reconciliation, push "customer paid") [<a href="https://www.xero.com/us/accounting-software/" target="_blank" rel="noopener">xero</a> · <a href="https://www.xero.com/us/accounting-software/send-invoices/" target="_blank" rel="noopener">invoices</a>]</td>
+<td><strong>5</strong> (paid automatically, bank transfers matched by memo or amount) [<a href="https://docs.stripe.com/invoicing/bank-transfer" target="_blank" rel="noopener">bank transfer</a>]</td>
+<td><strong>5</strong> (incoming payments matched to invoices automatically) [<a href="https://mercury.com/invoicing" target="_blank" rel="noopener">invoicing</a>]</td>
+<td>4 (bank import + reconciliation, but categories are manual) [<a href="https://www.ynab.com/features" target="_blank" rel="noopener">features</a>]</td>
+</tr>
+<tr>
+<td>C7 Proactive push</td>
+<td>4 (Pulse reports to Slack, time warnings, reminders to clients) [<a href="https://help.productive.io/en/articles/6065837-sending-pulse-reports-to-slack" target="_blank" rel="noopener">pulse</a>]</td>
+<td>4 (automatic reminders that stop on payment, push about payment) [<a href="https://www.xero.com/us/accounting-software/send-invoices/" target="_blank" rel="noopener">invoices</a>]</td>
+<td>3 (emails to the client; owner gets webhooks only) [<a href="https://docs.stripe.com/invoicing/send-email" target="_blank" rel="noopener">send</a>]</td>
+<td>3 (reminders and receipts to the client; for the owner: data not confirmed) [<a href="https://mercury.com/releases?category=Invoicing" target="_blank" rel="noopener">releases</a>]</td>
+<td>2 (only target reminders) [<a href="https://www.ynab.com/features/goal-tracking" target="_blank" rel="noopener">goal tracking</a>]</td>
+</tr>
+<tr>
+<td>C8 Effort to keep it true</td>
+<td>3 (requires setting up budgets, rate cards and services, an agency tool) [<a href="https://productive.io/pricing/" target="_blank" rel="noopener">pricing</a>]</td>
+<td>3 (reconciliation needs confirming: "you keep the final say") [<a href="https://www.xero.com/us/accounting-software/" target="_blank" rel="noopener">xero</a>]</td>
+<td><strong>5</strong> (status changes through payment events) [<a href="https://docs.stripe.com/invoicing/overview" target="_blank" rel="noopener">docs: overview</a>]</td>
+<td><strong>5</strong> (bank-native, matching is automatic) [<a href="https://mercury.com/invoicing" target="_blank" rel="noopener">invoicing</a>]</td>
+<td><strong>1</strong> (manual categorizing and monthly assigning is the main criticism) [<a href="https://financebuzz.com/ynab-review" target="_blank" rel="noopener">FinanceBuzz</a> · <a href="https://collegeinfogeek.com/ynab-review/" target="_blank" rel="noopener">CollegeInfoGeek</a>]</td>
+</tr>
+<tr>
+<td><strong>Total / 40</strong></td>
+<td><strong>32</strong></td>
+<td><strong>30</strong></td>
+<td><strong>29</strong></td>
+<td><strong>28</strong></td>
+<td><strong>29</strong></td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="top-3-mechanisms-for-the-mvp">Top 3 mechanisms for the MVP</h3>
+<ol>
+<li><strong>"Ready to bill" with a "Create invoice" button next to it.</strong><ul>
+<li><strong>What:</strong> unbilled hours and amount per client and project, on the dashboard and in client and project cards. The button creates an invoice with the client and period already filled in.</li>
+<li><strong>Source:</strong> Productive: "See what's ready to bill and what's already invoiced on every budget", "Invoice Straight From the Budget" <a href="https://productive.io/billing/" target="_blank" rel="noopener">billing</a> 🌐 · <a href="https://productive.io/budgeting/" target="_blank" rel="noopener">budgeting</a> 🌐. Toggl: the "Uninvoiced work" tab with "Create invoice" per client <a href="https://docs.toggl.com/invoicing-in-toggl" target="_blank" rel="noopener">docs</a> 🌐.</li>
+<li><strong>Rationale:</strong> it closes C2 and C5, which are the gap in the step 04 matrix, and it's the shortest path for the key task (<a href="https://github.com/designedbyvitalii-crypto/organizer/blob/main/research/notes/05-benchmark.md" target="_blank" rel="noopener">05-benchmark</a>).</li>
+</ul>
+</li>
+<li><strong>One colour language for "needs attention".</strong><ul>
+<li><strong>What:</strong> overdue = red, due within 3 days = yellow, budget 80% = yellow, 100% = red. There's one "Needs attention" counter or filter on the first screen, and colour always comes with a text label (CLAUDE.md §7).</li>
+<li><strong>Source:</strong> YNAB: red = cash overspending, yellow = underfunded, plus the Overspent focused view <a href="https://support.ynab.com/en_us/colors-and-icons-in-your-plan-HJQv_XHko.md" target="_blank" rel="noopener">colors</a> 🌐 · <a href="https://support.ynab.com/en_us/focused-views-a-guide-BksnNYqLh.md" target="_blank" rel="noopener">focused views</a> 🌐. Stripe: the "Past due" badge <a href="https://docs.stripe.com/invoicing/dashboard/manage-invoices" target="_blank" rel="noopener">manage invoices</a> 🌐. The 80% and 100% thresholds are from the brief (CLAUDE.md §4).</li>
+<li><strong>Rationale:</strong> it closes C1 and C4, so problems are visible before they happen. YNAB scores 5 on glanceability.</li>
+</ul>
+</li>
+<li><strong>A reminder schedule that stops itself, plus aging.</strong><ul>
+<li><strong>What:</strong> reminders are turned on when the invoice is sent. "Paid" comes from the payment and stops the reminders. Unpaid money is grouped as not yet due / 1–30 / 31–60 / 60+.</li>
+<li><strong>Source:</strong> Mercury sends reminders 7 and 1 days before and 1 and 7 days after the due date <a href="https://mercury.com/releases?category=Invoicing" target="_blank" rel="noopener">releases</a> 🌐. Xero "stops sending reminders once payment arrives" <a href="https://www.xero.com/us/accounting-software/send-invoices/" target="_blank" rel="noopener">send invoices</a> 🌐. Stripe has aging buckets <a href="https://docs.stripe.com/revenue-recognition/reports/accounts-receivable-aging" target="_blank" rel="noopener">AR aging</a> 🌐 and automatic "paid" <a href="https://docs.stripe.com/invoicing/bank-transfer" target="_blank" rel="noopener">bank transfer</a> 🌐.</li>
+<li><strong>Rationale:</strong> it closes C3, C6 and C7 and removes manual chasing.</li>
+</ul>
+</li>
+</ol>
+<h3 id="one-that-wont-work-ynabs-manual-give-every-dollar-a-job-ritual">One that won't work: YNAB's manual "give every dollar a job" ritual</h3>
+<p>YNAB shows its state best of all (C1 = 5) only because the user keeps it correct by hand. Categorizing every transaction and assigning money every month is the main criticism in reviews: <a href="https://financebuzz.com/ynab-review" target="_blank" rel="noopener">FinanceBuzz</a> 🌐 · <a href="https://collegeinfogeek.com/ynab-review/" target="_blank" rel="noopener">CollegeInfoGeek</a> 🌐.</p>
+<p>For us, the equivalent would be distributing hours to budgets by hand and "closing out" periods. That contradicts "less admin" and "minutes, not hours" (CLAUDE.md §1). We take YNAB's <strong>way of showing</strong> the state, not <strong>its upkeep</strong>.</p>
+</section>
+<section class="card"><h2 id="3-patterns">3. PATTERNS</h2>
+<h3 id="the-chosen-key-task-pattern-2-running-ready-to-bill-ledger">The chosen key-task pattern: <strong>2. Running "ready to bill" ledger</strong></h3>
+<p><strong>How it works:</strong></p>
+<ul>
+<li>Every billable entry immediately adds to a running "ready to bill" balance per client and project.</li>
+<li>"Create invoice" next to the balance produces a draft that's already filled in.</li>
+<li>Invoiced entries leave the ledger and are locked (<a href="https://github.com/designedbyvitalii-crypto/organizer/blob/main/research/notes/06-patterns.md" target="_blank" rel="noopener">06-patterns</a>).</li>
+</ul>
+<p><strong>Seen in:</strong></p>
+<ul>
+<li>Productive <a href="https://productive.io/billing/" target="_blank" rel="noopener">billing</a> 🌐.</li>
+<li>Toggl "Uninvoiced work" <a href="https://docs.toggl.com/invoicing-in-toggl" target="_blank" rel="noopener">docs</a> 🌐.</li>
+</ul>
+<p><strong>Why it suits our context in particular:</strong></p>
+<ol>
+<li><strong>It closes the market's weakest spot, control,</strong> which is what matters most to the audience. Nobody keeps unbilled work on the first screen (<a href="https://github.com/designedbyvitalii-crypto/organizer/blob/main/research/notes/04-matrix.md" target="_blank" rel="noopener">04-matrix</a>, <a href="https://github.com/designedbyvitalii-crypto/organizer/blob/main/research/notes/05-benchmark.md" target="_blank" rel="noopener">05-benchmark</a>).</li>
+<li><strong>It's the shortest path for the key task.</strong><ul>
+<li>The alternatives take more steps: about 8 in Toggl (<a href="https://docs.toggl.com/invoicing-in-toggl" target="_blank" rel="noopener">docs</a> 🌐), 6 in Clockify (<a href="https://clockify.me/help/projects/invoicing" target="_blank" rel="noopener">help</a> 🌐) and 6 required in Stripe (<a href="https://docs.stripe.com/invoicing/dashboard" target="_blank" rel="noopener">docs</a> 🌐).</li>
+<li>The ledger needs <strong>2–3 actions</strong>. This is a design estimate, data not confirmed until a prototype is tested.</li>
+<li>It fits the brief's metric of &lt; 2 minutes from tracked time to a sent invoice (CLAUDE.md §3), and the rule that "Create invoice" is available from the project, the client and the dashboard (CLAUDE.md §7).</li>
+</ul>
+</li>
+<li><strong>It fits many clients and teams.</strong><ul>
+<li>A per-client balance scales better than a single "billing day".</li>
+<li>Optional approval (CLAUDE.md §4) becomes an "approved / pending" split of the same ledger.</li>
+<li>The member → project → client rate cascade gives money in the balance from the first entry.</li>
+</ul>
+</li>
+</ol>
+<p><strong>Second, under a condition:</strong> automatic billing cycles, for clients with a stable cadence. They only ever create a draft, never send on their own. This is after the MVP, because recurring invoices are on the "Later" list (<a href="https://github.com/designedbyvitalii-crypto/organizer/blob/main/research/notes/06-patterns.md" target="_blank" rel="noopener">06-patterns</a>).</p>
+<p><strong>Doesn't fit:</strong> invoice-first. It reverses the chain and brings back retyping hours; it's the status quo the brief replaces (<a href="https://github.com/designedbyvitalii-crypto/organizer/blob/main/research/notes/06-patterns.md" target="_blank" rel="noopener">06-patterns</a>).</p>
+</section>
+<section class="card"><h2 id="4-conclusions-gaps-hypotheses">4. CONCLUSIONS: gaps → hypotheses</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>#</th>
+<th>Gap</th>
+<th>Hypothesis</th>
+<th>Comes from</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>H1</td>
+<td>Nobody shows unbilled, unpaid and budget <strong>on the first screen</strong> next to the timer.</td>
+<td><strong>If</strong> the dashboard puts the timer, "ready to bill", "unpaid / overdue" and "budgets at risk" together, <strong>then</strong> the user answers the brief's three questions ("how many hours?", "what's unpaid?", and budget) without opening reports. <strong>Check:</strong> time to answer on the prototype is &lt; 10 s. Baseline: data not confirmed.</td>
+<td>COMPETITORS (difference 3), BENCHMARK (C1, C2)</td>
+</tr>
+<tr>
+<td>H2</td>
+<td>Getting from time to an invoice takes 6–8 steps on billing day (pull pattern).</td>
+<td><strong>If</strong> invoices are created by one click from the "ready to bill" ledger with the client and period filled in, <strong>then</strong> time from tracked hours to a sent invoice is &lt; 2 minutes (CLAUDE.md §3). <strong>Check:</strong> timed test on the prototype.</td>
+<td>PATTERNS, COMPETITORS (pattern 1)</td>
+</tr>
+<tr>
+<td>H3</td>
+<td>Invoicing is behind a paywall for Bonsai and Clockify.</td>
+<td><strong>If</strong> invoices are free in v1, <strong>then</strong> freelancers on Clockify Free and Bonsai Basic will try Organizer for invoicing. <strong>Check:</strong> share of new users who send an invoice in the first week (CLAUDE.md §3). The size of that audience is data not confirmed.</td>
+<td>COMPETITORS (difference 1)</td>
+</tr>
+<tr>
+<td>H4</td>
+<td>In Toggl and Clockify the task ends with a PDF and "paid" marked by hand.</td>
+<td><strong>If</strong> "paid" comes from a payment (Stripe hosted page) and stops reminders itself, <strong>then</strong> users trust the status more and spend less time on manual chasing. <strong>Check:</strong> share of statuses changed by hand, and share of overdue invoices. The effect is data not confirmed.</td>
+<td>COMPETITORS (difference 2), BENCHMARK (mechanism 3)</td>
+</tr>
+<tr>
+<td>H5</td>
+<td>Budget and overdue warnings arrive late or sit in separate reports.</td>
+<td><strong>If</strong> one colour language (80%/100% budgets, overdue and due soon) and a "Needs attention" counter are on the first screen, <strong>then</strong> fewer projects go over budget unnoticed and fewer invoices go overdue. <strong>Check:</strong> on the prototype, does the user find the problem project in one glance?</td>
+<td>BENCHMARK (mechanism 2, C4)</td>
+</tr>
+<tr>
+<td>H6</td>
+<td>Control that needs manual upkeep (YNAB) is criticized as time-consuming.</td>
+<td><strong>If</strong> control is built only from data that already exists (time entries, statuses, payments) with no mandatory "close the period" rituals, <strong>then</strong> weekly active tracking holds (CLAUDE.md §3). <strong>Check:</strong> don't add rituals in v1, and compare retention if one is introduced later.</td>
+<td>BENCHMARK (one that won't work)</td>
+</tr>
+<tr>
+<td>H7</td>
+<td>Interfaces are English-first: Harvest and Bonsai have English only, while Stripe localizes invoices into 41 locales.</td>
+<td><strong>If</strong> the UI is English and invoice language and currency are set per client, <strong>then</strong> that covers international clients without localizing the whole interface in v1. First markets are data not confirmed (CLAUDE.md §8).</td>
+<td>COMPETITORS (axis 5)</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Sources:</strong> the links in the text. Full source lists are in <a href="https://github.com/designedbyvitalii-crypto/organizer/blob/main/research/notes/03-competitors.md" target="_blank" rel="noopener">03</a>, <a href="https://github.com/designedbyvitalii-crypto/organizer/blob/main/research/notes/04-matrix.md" target="_blank" rel="noopener">04</a> and <a href="https://github.com/designedbyvitalii-crypto/organizer/blob/main/research/notes/05-benchmark.md" target="_blank" rel="noopener">05</a>.</p></section>
+  <footer>Generated from <a href="https://github.com/designedbyvitalii-crypto/organizer/blob/main/research/research.md" target="_blank" rel="noopener">research/research.md</a> · sources in
+    <a href="https://github.com/designedbyvitalii-crypto/organizer/blob/main/research/notes/03-competitors.md" target="_blank" rel="noopener">03</a> · <a href="https://github.com/designedbyvitalii-crypto/organizer/blob/main/research/notes/04-matrix.md" target="_blank" rel="noopener">04</a> ·
+    <a href="https://github.com/designedbyvitalii-crypto/organizer/blob/main/research/notes/05-benchmark.md" target="_blank" rel="noopener">05</a> · <a href="https://github.com/designedbyvitalii-crypto/organizer/blob/main/research/notes/06-patterns.md" target="_blank" rel="noopener">06</a></footer>
+</div>
+</body>
+</html>

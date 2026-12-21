@@ -21,7 +21,7 @@ A workspace for freelancers and small teams (2–10 people): time tracking, invo
 | Start page (with navigator) | [index.html](./index.html) · [on the site](https://designedbyvitalii-crypto.github.io/organizer/) |
 | Navigator page tree | [_nav/tree.js](./_nav/tree.js) |
 | Navigator script and styles | [_nav/nav.js](./_nav/nav.js) · [_nav/nav.css](./_nav/nav.css) |
-| **Research summary (03–06)** | [research/research.md](./research/research.md) |
+| **Research summary (03–06)** | [research/research.md](./research/research.md) · [research/research.html](./research/research.html) · [on the site](https://designedbyvitalii-crypto.github.io/organizer/research/research.html) |
 | Research | [research/](./research/) (screen research: [research/screens/](./research/screens/)) |
 | 03 · Competitors (hard / soft / aspirational) | [research/notes/03-competitors.md](./research/notes/03-competitors.md) |
 | 04 · Competitor matrix (5 companies × 5 axes) | [research/notes/04-matrix.md](./research/notes/04-matrix.md) |
