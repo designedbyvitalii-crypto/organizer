@@ -1,0 +1,24 @@
+# Organizer (working title)
+
+**Repo:** https://github.com/designedbyvitalii-crypto/organizer · **Site:** https://designedbyvitalii-crypto.github.io/organizer/
+
+A workspace for freelancers and small teams (2–10 people): time tracking, invoices, documents and clients in one place.
+
+**Goal:** the business side of freelancing takes minutes, not hours.
+**Key task:** track time on a project → turn it into an invoice → get paid.
+
+**v1 (free):** dashboard · timer and timesheets · projects with budgets · invoices (multi-currency, tax, Stripe, reminders) · document storage · clients · team with roles.
+
+**Platform:** desktop web first, then an adaptive layout for phones. Friendly SaaS style, in the spirit of Stripe.
+
+**Current phase:** interactive prototype with mock data (Next.js + TypeScript + Tailwind + shadcn/ui).
+
+## Artifacts
+
+| Artifact | Link |
+|---|---|
+| Full brief and repo rules | [CLAUDE.md](./CLAUDE.md) |
+| Start page (with navigator) | [index.html](./index.html) · [on the site](https://designedbyvitalii-crypto.github.io/organizer/) |
+| Navigator page tree | [_nav/tree.js](./_nav/tree.js) |
+| Navigator script and styles | [_nav/nav.js](./_nav/nav.js) · [_nav/nav.css](./_nav/nav.css) |
+| Research | [research/](./research/) (screen research: [research/screens/](./research/screens/)) |
