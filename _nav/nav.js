@@ -11,10 +11,8 @@
 
   function norm(href) {
     var u = new URL(href);
-    u.hash = "";
-    u.search = "";
     var p = u.pathname.replace(/\/index\.html$/, "/");
-    return u.origin + p;
+    return u.origin + p + u.hash;
   }
   var here = norm(location.href);
 
