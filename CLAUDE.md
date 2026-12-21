@@ -87,6 +87,7 @@ _nav/nav.js         builds the sidebar menu from tree.js
 _nav/nav.css        navigator styles (neutral, not part of the product)
 research/           research
 research/screens/   screen research
+research/notes/     research notes (NN-topic.md)
 .nojekyll           lets GitHub Pages serve folders starting with "_"
 ```
 

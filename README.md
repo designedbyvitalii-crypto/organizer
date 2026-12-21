@@ -22,3 +22,4 @@ A workspace for freelancers and small teams (2–10 people): time tracking, invo
 | Navigator page tree | [_nav/tree.js](./_nav/tree.js) |
 | Navigator script and styles | [_nav/nav.js](./_nav/nav.js) · [_nav/nav.css](./_nav/nav.css) |
 | Research | [research/](./research/) (screen research: [research/screens/](./research/screens/)) |
+| 03 · Competitors (hard / soft / aspirational) | [research/notes/03-competitors.md](./research/notes/03-competitors.md) |
