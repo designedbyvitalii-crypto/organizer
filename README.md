@@ -23,3 +23,5 @@ A workspace for freelancers and small teams (2–10 people): time tracking, invo
 | Navigator script and styles | [_nav/nav.js](./_nav/nav.js) · [_nav/nav.css](./_nav/nav.css) |
 | Research | [research/](./research/) (screen research: [research/screens/](./research/screens/)) |
 | 03 · Competitors (hard / soft / aspirational) | [research/notes/03-competitors.md](./research/notes/03-competitors.md) |
+| 04 · Competitor matrix (5 companies × 5 axes) | [research/notes/04-matrix.md](./research/notes/04-matrix.md) |
+| Competitor screenshots (step 04) | [research/screens/](./research/screens/) |
