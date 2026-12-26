@@ -28,4 +28,5 @@ A workspace for freelancers and small teams (2–10 people): time tracking, invo
 | 05 · Benchmark: Control (8 criteria × 5 products) | [research/notes/05-benchmark.md](./research/notes/05-benchmark.md) |
 | 06 · UX patterns for the key task (5 patterns + choice) | [research/notes/06-patterns.md](./research/notes/06-patterns.md) |
 | People: what research says about users + what we don't know | [research/notes/people.md](./research/notes/people.md) |
+| Personas (registry, primary: Solo biller) | [personas.md](./personas.md) |
 | Competitor screenshots (step 04) | [research/screens/](./research/screens/) |

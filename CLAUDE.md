@@ -84,6 +84,7 @@ Only what's needed today. **Don't create folders in advance**: each folder is cr
 
 ```
 index.html          start page (navigator + short product description)
+personas.md         persona registry (primary marked)
 _nav/tree.js        navigator page tree (single source)
 _nav/nav.js         builds the sidebar menu from tree.js
 _nav/nav.css        navigator styles (neutral, not part of the product)
