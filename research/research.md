@@ -177,4 +177,85 @@ For us, the equivalent would be distributing hours to budgets by hand and "closi
 | H6 | Control that needs manual upkeep (YNAB) is criticized as time-consuming. | **If** control is built only from data that already exists (time entries, statuses, payments) with no mandatory "close the period" rituals, **then** weekly active tracking holds (CLAUDE.md §3). **Check:** don't add rituals in v1, and compare retention if one is introduced later. | BENCHMARK (one that won't work) |
 | H7 | Interfaces are English-first: Harvest and Bonsai have English only, while Stripe localizes invoices into 41 locales. | **If** the UI is English and invoice language and currency are set per client, **then** that covers international clients without localizing the whole interface in v1. First markets are data not confirmed (CLAUDE.md §8). | COMPETITORS (axis 5) |
 
+---
+
+## 5. Follow-up research after personas
+
+**Question #1** from [personas-review](notes/personas-review.md): *What exactly do people complain about in the chain "tracked time → invoice → sent → paid" in today's tools, and which step gets the most complaints?*
+**Date:** 2026-12-26.
+**Method:** WebFetch, only in the places the review named. Nobody logged in anywhere. Quotes are verbatim, without reviewer names.
+
+### Where we looked and what we got
+
+| Source | Result | Marker |
+|---|---|---|
+| **App Store reviews:** Toggl Track, Clockify, Harvest, Stripe Dashboard | About 150 reviews per app: the 100 most recent plus 50 most helpful, from Apple's public review feed. Matched to the chain: Toggl 23, Clockify 18, Harvest 47, Stripe 63 | 🗣 |
+| **Google Play:** the same 4 apps | The pages returned empty (HTTP 200, no content). **Reviews: data not confirmed: access restricted.** Only the listing ratings were visible: Toggl 4.6 (26.4K), Clockify 4.6 (3.14K), Harvest 4.0 (3.4K), Stripe 4.1 (34K) | — |
+| **Forums:** forum.clockify.me | 9 threads read in full, and 6 more seen in search | 🗣 |
+| **Forums:** Reddit r/freelance | **Blocked for automated access.** No data | — |
+| **Social media comments:** X (Toggl, Clockify, Harvest), Facebook (Clockify), LinkedIn (Toggl), Instagram (Bonsai) | **Access restricted:** X returned 402. Facebook showed no content. LinkedIn and Instagram are behind login | — |
+| **Bonsai** | research.md has no App Store link for it, and its help centre returns 403. **Data not confirmed** | — |
+
+**Feeds** (pages 1–2 of most recent, plus most helpful):
+- Toggl: [mostrecent p1](https://itunes.apple.com/us/rss/customerreviews/page=1/id=1291898086/sortby=mostrecent/json) · [p2](https://itunes.apple.com/us/rss/customerreviews/page=2/id=1291898086/sortby=mostrecent/json) · [mosthelpful](https://itunes.apple.com/us/rss/customerreviews/page=1/id=1291898086/sortby=mosthelpful/json)
+- Clockify: [p1](https://itunes.apple.com/us/rss/customerreviews/page=1/id=1304431926/sortby=mostrecent/json) · [p2](https://itunes.apple.com/us/rss/customerreviews/page=2/id=1304431926/sortby=mostrecent/json) · [mosthelpful](https://itunes.apple.com/us/rss/customerreviews/page=1/id=1304431926/sortby=mosthelpful/json)
+- Harvest: [p1](https://itunes.apple.com/us/rss/customerreviews/page=1/id=355395846/sortby=mostrecent/json) · [p2](https://itunes.apple.com/us/rss/customerreviews/page=2/id=355395846/sortby=mostrecent/json) · [mosthelpful](https://itunes.apple.com/us/rss/customerreviews/page=1/id=355395846/sortby=mosthelpful/json)
+- Stripe: [p1](https://itunes.apple.com/us/rss/customerreviews/page=1/id=978516833/sortby=mostrecent/json) · [p2](https://itunes.apple.com/us/rss/customerreviews/page=2/id=978516833/sortby=mostrecent/json) · [mosthelpful](https://itunes.apple.com/us/rss/customerreviews/page=1/id=978516833/sortby=mosthelpful/json)
+
+**Limits of this data:**
+- Reviews lean towards unhappy users.
+- The sample is small: about 150 per app.
+- We don't know who the authors are: solo or team, freelancer or not.
+- Stripe reviewers are any kind of merchant, not only freelancers.
+- These are **signals, not shares of the audience.** The counts below are our classification of the matched quotes.
+
+### What people complain about, by step
+
+| Step | What they complain about | Signal in the sample | Verbatim quotes 🗣 |
+|---|---|---|---|
+| **1. Capturing time** | **Lost, deleted or "cut" entries, and a forgotten timer.** This is the most frequent in-chain complaint about the three time trackers | ~27 quotes (Toggl, Clockify, Harvest) | Toggl: "it deleted my history of an entire project." · Clockify: "Lost all the data." · Harvest: "Harvest cut my tracked hours by 50%." · Harvest: "Sometimes I forget to stop a timer" · Toggl: "suddenly realize I have forgotten to start timer" |
+| **2. Rates and amounts** | **Rates behind a paywall, several rates per client or project, and fear of billing wrong** | ~12 quotes | Clockify: "now I can’t set my billable rates." · Toggl: "if you change client rates you need to upgrade." · Harvest: "making me paranoid I’m going to bill time incorrectly to the wrong client." · Clockify: "two different billing rates for the same client" |
+| **3. Seeing what to bill and what's earned** | **They can't see who to bill, how much is earned, or invoices per client** | ~8 quotes + 2 forum threads | Clockify: "Useless if I want to see how much I’m earning along with tracking my hours" · Clockify: "so I know who to bill how much time." · Harvest: "to see hours, projects, or invoices per client." · Forum: "I’m looking for a running total of the invoice values" |
+| **4. Creating the invoice** | **Mixed.** In Harvest and Toggl people **praise** how easy it is. Complaints are about the result (no usable table, no dates), the paywall, and working around it in another tool. **Nobody complained about the number of steps** | ~6 complaints, ~10 praise | Praise, Toggl: "When it comes time to invoice clients it’s a cinch" · Praise, Harvest: "Creating and sending invoices is also quick and easy." · Complaint, Clockify: "it doesn’t output any usable data table to submit to a client" · Workaround, Clockify: "manually create invoices in Wave with that Excel data" · Forum: "Instead of upgrading for the invoice feature I am opting to manually create Stripe Invoices based on my tracked time." |
+| **5. Sending** | **Invoices need to go to several people at the client.** People forward the PDF by hand | 1 forum thread, 5 user posts | Forum: "Most of my clients require sending invoices to a manager and Accounts Receivable." · "Right now, I have to download PDFs and send them manually for this one client." · "I have given up on this feature." |
+| **6. "Paid": in a time tracker** | **No way for the client to pay, reminders by hand, and paid versus owed kept in a separate app** | 5 forum threads | Forum: "want something simple and easy for my clients to initiate payments." · Staff: "you’ll need to send the file to your client and arrange the payment" · Forum: "I’d prefer to set the schedule if at all possible, ideally customized to each client." · Forum: "I wouldn’t have to use a separate app to keep track of how much I’ve charged the client" |
+| **6. "Paid": through a payment processor (Stripe)** | **"Paid" doesn't mean the money has arrived.** Funds are held and payouts are slow, fees and disputes come up, and there's no notice of payment | ~60 quotes (most of the Stripe sample) | "it takes absolutely forever for the money to be transferred in to your account!" · "they hold funds for days" · "they notify you for everything except when you get paid." · "This app used to be useful for tracking who paid you." |
+
+**Also found, outside question #1:**
+- **The client sees what they pay for.** Harvest: "I even enclose a snapshot of the pie chart of time usage when I send my invoices." Harvest: "helps my clients understand my efforts in serving their needs when the billing happens."
+- **Rounding:** "The way our contracts are designed we track and invoice based on rounded time values." (Clockify forum, [search](https://forum.clockify.me/search.json?q=invoice), topic 1730).
+- **Solo and team users both describe themselves:**
+  - Solo: "Sole Proprietor Loves This App" and "Great Tool for Solopreneurs" (titles), and in the forum: "I’m an independent contractor".
+  - Team: "sometimes employees forget to submit their time sheet before they leave work". Forum: "we have various bill rates based on project and resources".
+  - **The shares are still data not confirmed.**
+- **Harvest pricing:** 13 of the 50 most recent reviews are about a subscription price increase, for example "2027 pricing is jumping 4x what we had been accustomed to". This is outside the chain, but it's about the paywall (H3).
+
+**Forum threads** (forum.clockify.me):
+- [payments integration](https://forum.clockify.me/t/feature-request-payments-integration-for-invoices-module/1941)
+- [recommended for payments](https://forum.clockify.me/t/recommended-for-payments/9373)
+- [balance tracker](https://forum.clockify.me/t/balance-tracker-for-how-much-client-has-paid-vs-owes/3357)
+- [past due reminders](https://forum.clockify.me/t/past-due-invoice-reminder-emails/3565)
+- [invoiced amounts per project](https://forum.clockify.me/t/tracking-invoiced-amounts-for-a-project/3426)
+- [multiple emails](https://forum.clockify.me/t/is-there-a-way-to-send-invoices-to-multiple-email-addresses/1900)
+- [invoiced status lost on CSV import](https://forum.clockify.me/t/invoiced-status-not-imported-after-csv-import/3710)
+- [invoice first](https://forum.clockify.me/t/invoice-first-then-track-time/3620)
+- [tag as invoiced/paid](https://forum.clockify.me/t/tag-entries-as-invoiced-or-paid/168)
+
+### Answer to question #1
+
+1. **The step with the most complaints about time trackers is capturing time:** lost entries and a forgotten timer. Not the invoice.
+2. **"Many steps to an invoice" is not confirmed as a pain.** Harvest and Toggl users praise how easy invoicing is. The complaints are about the paywall, the form of the result, and moving to another tool.
+3. **Confirmed pains near the end of the chain:**
+   - the client can't pay from the invoice;
+   - reminders are set by hand;
+   - "paid versus owed" is tracked outside the tool;
+   - sending to several recipients isn't possible.
+4. **The "paid" step through a payment processor has its own pain:** the gap between "paid" and "the money is in my account".
+
+### What this changes in the hypotheses (section 4)
+
+- **H2** (one click from the ledger → < 2 min) **loses its main argument.** People don't complain about the steps. The metric stays, but it's not the main difference from competitors.
+- **H4** ("paid" from the payment) **is refined.** Users want the client to be able to pay from the invoice (Clockify forum). But "paid" through a processor doesn't mean the money has arrived (Stripe reviews). So the status has to show when the money actually arrives.
+- **New hypothesis H8.** **If** tracked time can't be lost (protection from deletion, a reminder about a forgotten or running timer, entries kept when offline), **then** people trust the "ready to bill" amount. **Check:** whether the prototype protects against the cases from the reviews. Source: the step 1 quotes above.
+
 **Sources:** the links in the text. Full source lists are in [03](notes/03-competitors.md), [04](notes/04-matrix.md) and [05](notes/05-benchmark.md).
