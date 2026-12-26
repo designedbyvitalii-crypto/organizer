@@ -3,72 +3,73 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Organizer — Research</title>
+<title>Organizer — Research: Organizer</title>
 <link rel="stylesheet" href="../_nav/nav.css">
 <script src="../_nav/tree.js"></script>
 <script src="../_nav/nav.js"></script>
 <style>
-  :root {
-    --bg:#0e1014; --panel:#151821; --panel-2:#1b1f2a; --line:#262b38;
-    --text:#e6e8ee; --muted:#9aa1b2; --accent:#7c8cff; --accent-2:#5eead4;
-    --red:#f87171; --yellow:#fbbf24; --green:#34d399;
-  }
+  :root { --bg:#f6f7f9; --panel:#ffffff; --panel-2:#f3f4f7; --line:#e3e6ec;
+    --text:#1a1f2b; --body:#3a4150; --muted:#6b7385; --accent:#4f5bd5; --accent-soft:#eef0fd; }
   html { background:var(--bg); scroll-behavior:smooth; }
   body { margin:0; background:var(--bg); color:var(--text);
     font:15px/1.6 Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
   .page { max-width:1180px; margin:0 auto; padding:40px 32px 80px; }
-  .hero { padding:8px 0 24px; border-bottom:1px solid var(--line); margin-bottom:24px; }
+  .hero { padding:8px 0 24px; border-bottom:1px solid var(--line); margin-bottom:20px; }
   .eyebrow { color:var(--accent); font-size:12px; font-weight:600; letter-spacing:.08em; text-transform:uppercase; }
-  .hero h1 { margin:6px 0 10px; font-size:34px; line-height:1.15; letter-spacing:-.02em; }
-  .hero p { color:var(--muted); margin:0; max-width:760px; }
+  .eyebrow a { color:inherit; text-decoration:none; }
+  .hero h1 { margin:6px 0 10px; font-size:32px; line-height:1.15; letter-spacing:-.02em; }
+  .hero p { color:var(--muted); margin:0; max-width:780px; }
+  .subpages { display:flex; flex-wrap:wrap; gap:6px; margin-top:16px; }
+  .subpages a { font-size:13px; padding:5px 11px; border-radius:8px; background:var(--panel);
+    border:1px solid var(--line); color:var(--text); text-decoration:none; }
+  .subpages a:hover { border-color:var(--accent); color:var(--accent); }
   .toc { position:sticky; top:0; z-index:5; display:flex; gap:6px; flex-wrap:wrap;
-    padding:12px 0; margin-bottom:8px; background:linear-gradient(var(--bg) 80%, transparent); }
+    padding:12px 0; margin-bottom:4px; background:linear-gradient(var(--bg) 82%, transparent); }
   .toc a { color:var(--text); text-decoration:none; font-size:13px; padding:6px 12px;
     border:1px solid var(--line); border-radius:999px; background:var(--panel); }
-  .toc a:hover { border-color:var(--accent); color:#fff; }
-  .intro, .card { background:var(--panel); border:1px solid var(--line); border-radius:14px; padding:24px 28px; margin:16px 0; }
-  .intro h2 { font-size:18px; }
-  h2 { margin:0 0 14px; font-size:24px; letter-spacing:-.01em; scroll-margin-top:64px; }
-  h3 { margin:28px 0 10px; font-size:17px; color:#fff; scroll-margin-top:64px; }
-  p, li { color:#cfd3dc; }
-  strong, b { color:#fff; }
+  .toc a:hover { border-color:var(--accent); color:var(--accent); }
+  .intro, .card { background:var(--panel); border:1px solid var(--line); border-radius:14px;
+    padding:24px 28px; margin:16px 0; box-shadow:0 1px 2px rgba(20,25,40,.04); }
+  h2 { margin:0 0 14px; font-size:23px; letter-spacing:-.01em; scroll-margin-top:64px; }
+  h3 { margin:28px 0 10px; font-size:17px; scroll-margin-top:64px; }
+  h4 { margin:20px 0 8px; font-size:15px; }
+  p, li { color:var(--body); }
+  li { margin:2px 0; }
+  strong, b { color:var(--text); }
   a { color:var(--accent); text-underline-offset:2px; }
-  a:hover { color:#a5b0ff; }
+  a:hover { color:#3640b0; }
   code { background:var(--panel-2); border:1px solid var(--line); border-radius:5px; padding:1px 5px; font-size:.9em; }
-  blockquote { margin:12px 0; padding:10px 16px; border-left:3px solid var(--accent); background:var(--panel-2); border-radius:0 8px 8px 0; }
-  .muted { color:var(--muted); font-size:13px; }
+  hr { border:0; border-top:1px solid var(--line); margin:20px 0; }
   .table-wrap { overflow-x:auto; margin:12px 0 4px; border:1px solid var(--line); border-radius:10px; }
-  table { border-collapse:collapse; width:100%; font-size:13px; line-height:1.5; }
+  table { border-collapse:collapse; width:100%; font-size:13px; line-height:1.5; background:var(--panel); }
   th, td { text-align:left; vertical-align:top; padding:10px 12px; border-bottom:1px solid var(--line); }
-  th { background:var(--panel-2); color:#fff; font-weight:600; position:sticky; top:0; }
+  th { background:var(--panel-2); color:var(--text); font-weight:600; position:sticky; top:0; }
   tr:last-child td { border-bottom:0; }
-  td:first-child { color:#fff; }
-  tbody tr:hover td { background:rgba(124,140,255,.05); }
-  #matrix-from-step-04 + p + .table-wrap table { min-width:1300px; }
-  #matrix-from-step-04 + p + .table-wrap td { min-width:220px; }
+  td:first-child { color:var(--text); }
+  tbody tr:hover td { background:#fafbff; }
+  table.wide { min-width:1250px; }
+  table.wide td { min-width:170px; }
   .gallery { display:grid; grid-template-columns:repeat(auto-fill, minmax(250px, 1fr)); gap:14px; margin-top:12px; }
-  figure { margin:0; background:var(--panel-2); border:1px solid var(--line); border-radius:10px; overflow:hidden; }
-  figure img { display:block; width:100%; height:170px; object-fit:cover; object-position:top; border-bottom:1px solid var(--line); transition:opacity .15s; }
+  figure { margin:0; background:var(--panel); border:1px solid var(--line); border-radius:10px; overflow:hidden; }
+  figure img { display:block; width:100%; height:170px; object-fit:cover; object-position:top;
+    border-bottom:1px solid var(--line); transition:opacity .15s; }
   figure a:hover img { opacity:.85; }
   figcaption { padding:8px 12px 10px; font-size:12.5px; display:flex; flex-direction:column; gap:2px; }
   figcaption span { color:var(--muted); }
   footer { color:var(--muted); font-size:12px; margin-top:32px; }
-  @media (max-width:700px) { .page { padding:24px 16px 60px; } .intro, .card { padding:18px; } .hero h1 { font-size:26px; } }
+  @media (max-width:700px) { .page { padding:24px 16px 60px; } .intro, .card { padding:18px; } .hero h1 { font-size:25px; } }
 </style>
 </head>
 <body>
 <div class="page">
   <header class="hero">
-    <div class="eyebrow">Organizer · Research · steps 03–06</div>
-    <h1>Competitors, control benchmark, key-task pattern and hypotheses</h1>
-    <p>Key task: track time on a project → turn it into an invoice → send it → see when it's paid.
-       What matters most to the audience: <b>control</b> and less admin.
-       All facts come from public pages; unconfirmed facts say "data not confirmed".</p>
+    <div class="eyebrow">Organizer · Research · summary</div>
+    <h1>Research: Organizer</h1>
+    <p>Notes behind this summary:</p><div class="subpages"><a href="notes/03-competitors.html">03 · Competitors</a><a href="notes/04-matrix.html">04 · Competitor matrix</a><a href="notes/05-benchmark.html">05 · Control benchmark</a><a href="notes/06-patterns.html">06 · UX patterns</a><a href="notes/people.html">People</a><a href="notes/personas.html">Personas</a><a href="notes/jtbd.html">Jobs to be done</a><a href="notes/personas-review.html">Personas review</a></div>
   </header>
-  <nav class="toc" aria-label="Sections"><a href="#where-the-data-comes-from">Where the data comes from</a><a href="#1-competitors">1. Competitors</a><a href="#2-benchmark">2. Benchmark</a><a href="#3-patterns">3. Patterns</a><a href="#4-conclusions-gaps-hypotheses">4. Conclusions</a></nav>
-  <div class="intro"><p>This brings together steps 03–06: <a href="https://github.com/designedbyvitalii-crypto/organizer/blob/main/research/notes/03-competitors.md" target="_blank" rel="noopener">03-competitors</a> · <a href="https://github.com/designedbyvitalii-crypto/organizer/blob/main/research/notes/04-matrix.md" target="_blank" rel="noopener">04-matrix</a> · <a href="https://github.com/designedbyvitalii-crypto/organizer/blob/main/research/notes/05-benchmark.md" target="_blank" rel="noopener">05-benchmark</a> · <a href="https://github.com/designedbyvitalii-crypto/organizer/blob/main/research/notes/06-patterns.md" target="_blank" rel="noopener">06-patterns</a>.
-<strong>Date:</strong> 2026-12-21. <strong>Key task (CLAUDE.md):</strong> track time on a project → turn it into an invoice → send it → see when it's paid. <strong>What matters most to the audience:</strong> control and less admin.</p>
-</div>
+  <nav class="toc" aria-label="Sections"><a href="#where-the-data-comes-from">Where the data comes from</a><a href="#1-competitors">1. Competitors</a><a href="#2-benchmark">2. Benchmark</a><a href="#3-patterns">3. Patterns</a><a href="#4-conclusions-gaps-hypotheses">4. Conclusions</a><a href="#5-follow-up-research-after-personas">5. Follow-up research after personas</a></nav>
+  <div class="intro"><p>This brings together steps 03–06: <a href="notes/03-competitors.html">03-competitors</a> · <a href="notes/04-matrix.html">04-matrix</a> · <a href="notes/05-benchmark.html">05-benchmark</a> · <a href="notes/06-patterns.html">06-patterns</a>.
+<strong>Date:</strong> 2026-12-21. <strong>Key task (CLAUDE.md):</strong> track time on a project → turn it into an invoice → send it → see when it's paid. <strong>What matters most to the audience:</strong> control and less admin.</p></div>
   <section class="card"><h2 id="where-the-data-comes-from">Where the data comes from</h2>
 <div class="table-wrap"><table>
 <thead>
@@ -86,7 +87,7 @@
 </tr>
 <tr>
 <td><strong>Your own account</strong></td>
-<td><strong>None.</strong> The folder <code>research/screens/own/</code> didn't exist at step 04, so there are no screenshots or data from your account. <a href="https://github.com/designedbyvitalii-crypto/organizer/blob/main/research/notes/04-matrix.md" target="_blank" rel="noopener">04-matrix</a></td>
+<td><strong>None.</strong> The folder <code>research/screens/own/</code> didn't exist at step 04, so there are no screenshots or data from your account. <a href="notes/04-matrix.html">04-matrix</a></td>
 <td>👤 (not used)</td>
 </tr>
 </tbody>
@@ -95,10 +96,8 @@
 <ul>
 <li>Where a fact has no source, it says <strong>"data not confirmed"</strong>.</li>
 <li>The logged-in apps of all competitors are behind login, and nobody tried to get in.</li>
-<li>The Harvest and Bonsai help centres answered with a Cloudflare bot check (403): <a href="https://github.com/designedbyvitalii-crypto/organizer/blob/main/research/notes/04-matrix.md" target="_blank" rel="noopener">04-matrix</a>, 📷 <a href="screens/04-harvest-app-login.png">harvest-app-login</a>.</li>
-</ul>
-</section>
-<section class="card"><h2 id="1-competitors">1. COMPETITORS</h2>
+<li>The Harvest and Bonsai help centres answered with a Cloudflare bot check (403): <a href="notes/04-matrix.html">04-matrix</a>, 📷 <a href="screens/04-harvest-app-login.png">harvest-app-login</a>.</li>
+</ul></section><section class="card"><h2 id="1-competitors">1. COMPETITORS</h2>
 <p><strong>Matrix sample:</strong></p>
 <div class="table-wrap"><table>
 <thead>
@@ -136,10 +135,10 @@
 </tr>
 </tbody>
 </table></div>
-<p>The selection rationale is in <a href="https://github.com/designedbyvitalii-crypto/organizer/blob/main/research/notes/04-matrix.md" target="_blank" rel="noopener">04-matrix</a>, and the full list of 15 is in <a href="https://github.com/designedbyvitalii-crypto/organizer/blob/main/research/notes/03-competitors.md" target="_blank" rel="noopener">03-competitors</a>.</p>
+<p>The selection rationale is in <a href="notes/04-matrix.html">04-matrix</a>, and the full list of 15 is in <a href="notes/03-competitors.html">03-competitors</a>.</p>
 <h3 id="matrix-from-step-04">Matrix (from step 04)</h3>
 <p>🌐 = link to a public page, 📷 = screenshot in <code>screens/</code>.</p>
-<div class="table-wrap"><table>
+<div class="table-wrap"><table class="wide">
 <thead>
 <tr>
 <th>Axis (for Organizer)</th>
@@ -161,7 +160,7 @@
 </tr>
 <tr>
 <td><strong>2. Key task: time on a project → invoice</strong></td>
-<td>Timer or weekly timesheet → invoice "from timesheets", billable hours become line items. Marketing describes choosing the period and the work → line items → reviewing the draft. <strong>Exact steps: data not confirmed: access restricted</strong> (help centre returns 403, and the create-invoice page now returns 404). Invoicing is on every plan, including Free (1 seat, 2 projects). [<a href="https://www.getharvest.com/features/invoicing-and-payments" target="_blank" rel="noopener">features/invoicing-and-payments</a> · 📷 <a href="screens/04-harvest-invoicing.png">harvest-invoicing</a> · <a href="https://github.com/designedbyvitalii-crypto/organizer/blob/main/research/notes/03-competitors.md" target="_blank" rel="noopener">03-competitors</a>]</td>
+<td>Timer or weekly timesheet → invoice "from timesheets", billable hours become line items. Marketing describes choosing the period and the work → line items → reviewing the draft. <strong>Exact steps: data not confirmed: access restricted</strong> (help centre returns 403, and the create-invoice page now returns 404). Invoicing is on every plan, including Free (1 seat, 2 projects). [<a href="https://www.getharvest.com/features/invoicing-and-payments" target="_blank" rel="noopener">features/invoicing-and-payments</a> · 📷 <a href="screens/04-harvest-invoicing.png">harvest-invoicing</a> · <a href="notes/03-competitors.html">03-competitors</a>]</td>
 <td>Timer or manual entry → "Generate invoices for billable time tracked in just one click", built from time entries, expenses and project data. <strong>Exact steps: data not confirmed: access restricted</strong> (help centre returns 403). Invoicing needs <strong>Essentials, from $19/user/mo</strong>. Basic at $9 has time tracking only. [<a href="https://www.hellobonsai.com/time-tracking" target="_blank" rel="noopener">time-tracking</a> · <a href="https://www.hellobonsai.com/invoicing" target="_blank" rel="noopener">invoicing</a> · 📷 <a href="screens/04-bonsai-invoicing.png">bonsai-invoicing</a> · <a href="https://www.hellobonsai.com/pricing" target="_blank" rel="noopener">pricing</a> · 📷 <a href="screens/04-bonsai-pricing.png">bonsai-pricing</a>]</td>
 <td>Timer (4 actions) → Bill → Invoices → New invoice → "From client work" → client and projects → period → tick hours, fees and expenses → review → draft → finalize: <strong>about 8 steps</strong> after a one-time setup. Alternatively, start from a Detailed or Summary report. Basic invoicing is on <strong>every plan, including Free</strong>. Saved rates need Starter. [<a href="https://docs.toggl.com/invoicing-in-toggl" target="_blank" rel="noopener">docs: Invoicing in Toggl</a> · 📷 <a href="screens/04-toggl-help-invoicing.png">toggl-help-invoicing</a>]</td>
 <td>Invoices → Create invoice → client (currency, number, dates) → Create → <strong>Import time and expenses</strong> (project, period, display mode) → Import → review: <strong>6 steps</strong>. Alternatively Reports → filter by client → Create invoice: 5 steps. One-time: turn on Invoicing in Workspace settings. <strong>Standard plan or higher, web app only.</strong> [<a href="https://clockify.me/help/projects/invoicing" target="_blank" rel="noopener">help: Invoicing</a> · <a href="https://clockify.me/help/reports/create-invoice-from-reports" target="_blank" rel="noopener">help: invoice from reports</a> · 📷 <a href="screens/04-clockify-help-invoicing.png">clockify-help-invoicing</a>]</td>
@@ -194,23 +193,8 @@
 </tbody>
 </table></div>
 <h3 id="screenshots">Screenshots (public pages, logged out)</h3>
-<p class="muted">📷 Playwright, 1440×900, 2026-12-21. Click to open full size. No screenshots from your own account: the <code>research/screens/own/</code> folder doesn't exist.</p>
-<div class="gallery">
-<figure><a href="screens/04-harvest-home.png" target="_blank" rel="noopener"><img src="screens/04-harvest-home.png" alt="Harvest · home" loading="lazy"></a><figcaption><b>Harvest · home</b><span>getharvest.com</span></figcaption></figure>
-<figure><a href="screens/04-harvest-invoicing.png" target="_blank" rel="noopener"><img src="screens/04-harvest-invoicing.png" alt="Harvest · invoicing" loading="lazy"></a><figcaption><b>Harvest · invoicing</b><span>features/invoicing-and-payments</span></figcaption></figure>
-<figure><a href="screens/04-harvest-app-login.png" target="_blank" rel="noopener"><img src="screens/04-harvest-app-login.png" alt="Harvest · app behind login" loading="lazy"></a><figcaption><b>Harvest · app behind login</b><span>access restricted</span></figcaption></figure>
-<figure><a href="screens/04-bonsai-home.png" target="_blank" rel="noopener"><img src="screens/04-bonsai-home.png" alt="Bonsai · home" loading="lazy"></a><figcaption><b>Bonsai · home</b><span>hellobonsai.com</span></figcaption></figure>
-<figure><a href="screens/04-bonsai-pricing.png" target="_blank" rel="noopener"><img src="screens/04-bonsai-pricing.png" alt="Bonsai · pricing" loading="lazy"></a><figcaption><b>Bonsai · pricing</b><span>invoicing from Essentials</span></figcaption></figure>
-<figure><a href="screens/04-bonsai-invoicing.png" target="_blank" rel="noopener"><img src="screens/04-bonsai-invoicing.png" alt="Bonsai · invoicing" loading="lazy"></a><figcaption><b>Bonsai · invoicing</b><span>hellobonsai.com/invoicing</span></figcaption></figure>
-<figure><a href="screens/04-toggl-home.png" target="_blank" rel="noopener"><img src="screens/04-toggl-home.png" alt="Toggl Track · home" loading="lazy"></a><figcaption><b>Toggl Track · home</b><span>toggl.com/track</span></figcaption></figure>
-<figure><a href="screens/04-toggl-help-timer.png" target="_blank" rel="noopener"><img src="screens/04-toggl-help-timer.png" alt="Toggl · Timer page docs" loading="lazy"></a><figcaption><b>Toggl · Timer page docs</b><span>first in-app screen</span></figcaption></figure>
-<figure><a href="screens/04-toggl-help-invoicing.png" target="_blank" rel="noopener"><img src="screens/04-toggl-help-invoicing.png" alt="Toggl · invoicing docs" loading="lazy"></a><figcaption><b>Toggl · invoicing docs</b><span>Uninvoiced work, statuses</span></figcaption></figure>
-<figure><a href="screens/04-clockify-home.png" target="_blank" rel="noopener"><img src="screens/04-clockify-home.png" alt="Clockify · home" loading="lazy"></a><figcaption><b>Clockify · home</b><span>clockify.me</span></figcaption></figure>
-<figure><a href="screens/04-clockify-help-invoicing.png" target="_blank" rel="noopener"><img src="screens/04-clockify-help-invoicing.png" alt="Clockify · invoicing help" loading="lazy"></a><figcaption><b>Clockify · invoicing help</b><span>Import time and expenses</span></figcaption></figure>
-<figure><a href="screens/04-stripe-invoicing.png" target="_blank" rel="noopener"><img src="screens/04-stripe-invoicing.png" alt="Stripe · Invoicing" loading="lazy"></a><figcaption><b>Stripe · Invoicing</b><span>stripe.com/invoicing</span></figcaption></figure>
-<figure><a href="screens/04-stripe-docs-create-invoice.png" target="_blank" rel="noopener"><img src="screens/04-stripe-docs-create-invoice.png" alt="Stripe · create invoice docs" loading="lazy"></a><figcaption><b>Stripe · create invoice docs</b><span>6 of 11 steps required</span></figcaption></figure>
-<figure><a href="screens/04-stripe-docs-hosted-page.png" target="_blank" rel="noopener"><img src="screens/04-stripe-docs-hosted-page.png" alt="Stripe · hosted invoice page" loading="lazy"></a><figcaption><b>Stripe · hosted invoice page</b><span>docs.stripe.com</span></figcaption></figure>
-</div>
+<p class="muted">Click a screenshot to open it full size.</p>
+<div class="gallery"><figure><a href="screens/04-bonsai-home.png" target="_blank" rel="noopener"><img src="screens/04-bonsai-home.png" loading="lazy" alt="Bonsai: home"></a><figcaption><b>Bonsai</b><span>home · 04-bonsai-home.png</span></figcaption></figure><figure><a href="screens/04-bonsai-invoicing.png" target="_blank" rel="noopener"><img src="screens/04-bonsai-invoicing.png" loading="lazy" alt="Bonsai: invoicing"></a><figcaption><b>Bonsai</b><span>invoicing · 04-bonsai-invoicing.png</span></figcaption></figure><figure><a href="screens/04-bonsai-pricing.png" target="_blank" rel="noopener"><img src="screens/04-bonsai-pricing.png" loading="lazy" alt="Bonsai: pricing"></a><figcaption><b>Bonsai</b><span>pricing · 04-bonsai-pricing.png</span></figcaption></figure><figure><a href="screens/04-clockify-help-invoicing.png" target="_blank" rel="noopener"><img src="screens/04-clockify-help-invoicing.png" loading="lazy" alt="Clockify: help invoicing"></a><figcaption><b>Clockify</b><span>help invoicing · 04-clockify-help-invoicing.png</span></figcaption></figure><figure><a href="screens/04-clockify-home.png" target="_blank" rel="noopener"><img src="screens/04-clockify-home.png" loading="lazy" alt="Clockify: home"></a><figcaption><b>Clockify</b><span>home · 04-clockify-home.png</span></figcaption></figure><figure><a href="screens/04-harvest-app-login.png" target="_blank" rel="noopener"><img src="screens/04-harvest-app-login.png" loading="lazy" alt="Harvest: app login"></a><figcaption><b>Harvest</b><span>app login · 04-harvest-app-login.png</span></figcaption></figure><figure><a href="screens/04-harvest-home.png" target="_blank" rel="noopener"><img src="screens/04-harvest-home.png" loading="lazy" alt="Harvest: home"></a><figcaption><b>Harvest</b><span>home · 04-harvest-home.png</span></figcaption></figure><figure><a href="screens/04-harvest-invoicing.png" target="_blank" rel="noopener"><img src="screens/04-harvest-invoicing.png" loading="lazy" alt="Harvest: invoicing"></a><figcaption><b>Harvest</b><span>invoicing · 04-harvest-invoicing.png</span></figcaption></figure><figure><a href="screens/04-stripe-docs-create-invoice.png" target="_blank" rel="noopener"><img src="screens/04-stripe-docs-create-invoice.png" loading="lazy" alt="Stripe: docs create invoice"></a><figcaption><b>Stripe</b><span>docs create invoice · 04-stripe-docs-create-invoice.png</span></figcaption></figure><figure><a href="screens/04-stripe-docs-hosted-page.png" target="_blank" rel="noopener"><img src="screens/04-stripe-docs-hosted-page.png" loading="lazy" alt="Stripe: docs hosted page"></a><figcaption><b>Stripe</b><span>docs hosted page · 04-stripe-docs-hosted-page.png</span></figcaption></figure><figure><a href="screens/04-stripe-invoicing.png" target="_blank" rel="noopener"><img src="screens/04-stripe-invoicing.png" loading="lazy" alt="Stripe: invoicing"></a><figcaption><b>Stripe</b><span>invoicing · 04-stripe-invoicing.png</span></figcaption></figure><figure><a href="screens/04-toggl-help-invoicing.png" target="_blank" rel="noopener"><img src="screens/04-toggl-help-invoicing.png" loading="lazy" alt="Toggl: help invoicing"></a><figcaption><b>Toggl</b><span>help invoicing · 04-toggl-help-invoicing.png</span></figcaption></figure><figure><a href="screens/04-toggl-help-timer.png" target="_blank" rel="noopener"><img src="screens/04-toggl-help-timer.png" loading="lazy" alt="Toggl: help timer"></a><figcaption><b>Toggl</b><span>help timer · 04-toggl-help-timer.png</span></figcaption></figure><figure><a href="screens/04-toggl-home.png" target="_blank" rel="noopener"><img src="screens/04-toggl-home.png" loading="lazy" alt="Toggl: home"></a><figcaption><b>Toggl</b><span>home · 04-toggl-home.png</span></figcaption></figure></div>
 <h3 id="three-common-market-patterns">Three common market patterns</h3>
 <ol>
 <li><strong>An invoice is assembled from time the same way:</strong> client → period → billable items → draft to review → finalize.<ul>
@@ -250,15 +234,13 @@
 <li>An "Invoiced" tag in reports: Clockify <a href="https://clockify.me/help/projects/invoicing" target="_blank" rel="noopener">help</a> 🌐.</li>
 <li>Badges and aging: Stripe <a href="https://docs.stripe.com/invoicing/dashboard/manage-invoices" target="_blank" rel="noopener">manage invoices</a> 🌐.</li>
 <li>A dashboard that's only claimed: Harvest and Bonsai. That it exists in the app is data not confirmed.</li>
-<li><strong>In none of the five is control on the first screen next to the timer</strong>, judging by public material (<a href="https://github.com/designedbyvitalii-crypto/organizer/blob/main/research/notes/04-matrix.md" target="_blank" rel="noopener">04-matrix</a>). Whether this is true inside the apps is data not confirmed, because they're behind login.</li>
+<li><strong>In none of the five is control on the first screen next to the timer</strong>, judging by public material (<a href="notes/04-matrix.html">04-matrix</a>). Whether this is true inside the apps is data not confirmed, because they're behind login.</li>
 </ul>
 </li>
-</ol>
-</section>
-<section class="card"><h2 id="2-benchmark">2. BENCHMARK</h2>
+</ol></section><section class="card"><h2 id="2-benchmark">2. BENCHMARK</h2>
 <h3 id="the-dimension-control-are-unbilled-unpaid-and-budget-visible-right-away">The dimension: <strong>Control: are unbilled, unpaid and budget visible right away?</strong></h3>
-<p>This is axis 3 of the matrix, the weakest in the market (<a href="https://github.com/designedbyvitalii-crypto/organizer/blob/main/research/notes/04-matrix.md" target="_blank" rel="noopener">04-matrix</a>).</p>
-<p><strong>What the person can't see:</strong> right after login, the freelancer can't see on one screen how many hours they've worked but not billed, how much billed money is unpaid or overdue, and which project is about to blow its budget (<a href="https://github.com/designedbyvitalii-crypto/organizer/blob/main/research/notes/05-benchmark.md" target="_blank" rel="noopener">05-benchmark</a>).</p>
+<p>This is axis 3 of the matrix, the weakest in the market (<a href="notes/04-matrix.html">04-matrix</a>).</p>
+<p><strong>What the person can't see:</strong> right after login, the freelancer can't see on one screen how many hours they've worked but not billed, how much billed money is unpaid or overdue, and which project is about to blow its budget (<a href="notes/05-benchmark.html">05-benchmark</a>).</p>
 <p><strong>Criteria (1–5):</strong></p>
 <ul>
 <li>C1 Glanceability</li>
@@ -270,13 +252,13 @@
 <li>C7 Proactive push</li>
 <li>C8 Effort to keep it true (because the brief pairs control with "less admin")</li>
 </ul>
-<p>The scale descriptions are in <a href="https://github.com/designedbyvitalii-crypto/organizer/blob/main/research/notes/05-benchmark.md" target="_blank" rel="noopener">05-benchmark</a>.</p>
+<p>The scale descriptions are in <a href="notes/05-benchmark.html">05-benchmark</a>.</p>
 <p><strong>Scores</strong> (from step 05):</p>
 <ul>
 <li>"~" means the cell is partly unverified, and the unverified part is data not confirmed.</li>
 <li>For YNAB, "(analog)" means the criterion is scored on its equivalent.</li>
 </ul>
-<div class="table-wrap"><table>
+<div class="table-wrap"><table class="wide">
 <thead>
 <tr>
 <th>Criterion</th>
@@ -367,7 +349,7 @@
 <li><strong>"Ready to bill" with a "Create invoice" button next to it.</strong><ul>
 <li><strong>What:</strong> unbilled hours and amount per client and project, on the dashboard and in client and project cards. The button creates an invoice with the client and period already filled in.</li>
 <li><strong>Source:</strong> Productive: "See what's ready to bill and what's already invoiced on every budget", "Invoice Straight From the Budget" <a href="https://productive.io/billing/" target="_blank" rel="noopener">billing</a> 🌐 · <a href="https://productive.io/budgeting/" target="_blank" rel="noopener">budgeting</a> 🌐. Toggl: the "Uninvoiced work" tab with "Create invoice" per client <a href="https://docs.toggl.com/invoicing-in-toggl" target="_blank" rel="noopener">docs</a> 🌐.</li>
-<li><strong>Rationale:</strong> it closes C2 and C5, which are the gap in the step 04 matrix, and it's the shortest path for the key task (<a href="https://github.com/designedbyvitalii-crypto/organizer/blob/main/research/notes/05-benchmark.md" target="_blank" rel="noopener">05-benchmark</a>).</li>
+<li><strong>Rationale:</strong> it closes C2 and C5, which are the gap in the step 04 matrix, and it's the shortest path for the key task (<a href="notes/05-benchmark.html">05-benchmark</a>).</li>
 </ul>
 </li>
 <li><strong>One colour language for "needs attention".</strong><ul>
@@ -385,15 +367,13 @@
 </ol>
 <h3 id="one-that-wont-work-ynabs-manual-give-every-dollar-a-job-ritual">One that won't work: YNAB's manual "give every dollar a job" ritual</h3>
 <p>YNAB shows its state best of all (C1 = 5) only because the user keeps it correct by hand. Categorizing every transaction and assigning money every month is the main criticism in reviews: <a href="https://financebuzz.com/ynab-review" target="_blank" rel="noopener">FinanceBuzz</a> 🌐 · <a href="https://collegeinfogeek.com/ynab-review/" target="_blank" rel="noopener">CollegeInfoGeek</a> 🌐.</p>
-<p>For us, the equivalent would be distributing hours to budgets by hand and "closing out" periods. That contradicts "less admin" and "minutes, not hours" (CLAUDE.md §1). We take YNAB's <strong>way of showing</strong> the state, not <strong>its upkeep</strong>.</p>
-</section>
-<section class="card"><h2 id="3-patterns">3. PATTERNS</h2>
+<p>For us, the equivalent would be distributing hours to budgets by hand and "closing out" periods. That contradicts "less admin" and "minutes, not hours" (CLAUDE.md §1). We take YNAB's <strong>way of showing</strong> the state, not <strong>its upkeep</strong>.</p></section><section class="card"><h2 id="3-patterns">3. PATTERNS</h2>
 <h3 id="the-chosen-key-task-pattern-2-running-ready-to-bill-ledger">The chosen key-task pattern: <strong>2. Running "ready to bill" ledger</strong></h3>
 <p><strong>How it works:</strong></p>
 <ul>
 <li>Every billable entry immediately adds to a running "ready to bill" balance per client and project.</li>
 <li>"Create invoice" next to the balance produces a draft that's already filled in.</li>
-<li>Invoiced entries leave the ledger and are locked (<a href="https://github.com/designedbyvitalii-crypto/organizer/blob/main/research/notes/06-patterns.md" target="_blank" rel="noopener">06-patterns</a>).</li>
+<li>Invoiced entries leave the ledger and are locked (<a href="notes/06-patterns.html">06-patterns</a>).</li>
 </ul>
 <p><strong>Seen in:</strong></p>
 <ul>
@@ -402,7 +382,7 @@
 </ul>
 <p><strong>Why it suits our context in particular:</strong></p>
 <ol>
-<li><strong>It closes the market's weakest spot, control,</strong> which is what matters most to the audience. Nobody keeps unbilled work on the first screen (<a href="https://github.com/designedbyvitalii-crypto/organizer/blob/main/research/notes/04-matrix.md" target="_blank" rel="noopener">04-matrix</a>, <a href="https://github.com/designedbyvitalii-crypto/organizer/blob/main/research/notes/05-benchmark.md" target="_blank" rel="noopener">05-benchmark</a>).</li>
+<li><strong>It closes the market's weakest spot, control,</strong> which is what matters most to the audience. Nobody keeps unbilled work on the first screen (<a href="notes/04-matrix.html">04-matrix</a>, <a href="notes/05-benchmark.html">05-benchmark</a>).</li>
 <li><strong>It's the shortest path for the key task.</strong><ul>
 <li>The alternatives take more steps: about 8 in Toggl (<a href="https://docs.toggl.com/invoicing-in-toggl" target="_blank" rel="noopener">docs</a> 🌐), 6 in Clockify (<a href="https://clockify.me/help/projects/invoicing" target="_blank" rel="noopener">help</a> 🌐) and 6 required in Stripe (<a href="https://docs.stripe.com/invoicing/dashboard" target="_blank" rel="noopener">docs</a> 🌐).</li>
 <li>The ledger needs <strong>2–3 actions</strong>. This is a design estimate, data not confirmed until a prototype is tested.</li>
@@ -416,10 +396,8 @@
 </ul>
 </li>
 </ol>
-<p><strong>Second, under a condition:</strong> automatic billing cycles, for clients with a stable cadence. They only ever create a draft, never send on their own. This is after the MVP, because recurring invoices are on the "Later" list (<a href="https://github.com/designedbyvitalii-crypto/organizer/blob/main/research/notes/06-patterns.md" target="_blank" rel="noopener">06-patterns</a>).</p>
-<p><strong>Doesn't fit:</strong> invoice-first. It reverses the chain and brings back retyping hours; it's the status quo the brief replaces (<a href="https://github.com/designedbyvitalii-crypto/organizer/blob/main/research/notes/06-patterns.md" target="_blank" rel="noopener">06-patterns</a>).</p>
-</section>
-<section class="card"><h2 id="4-conclusions-gaps-hypotheses">4. CONCLUSIONS: gaps → hypotheses</h2>
+<p><strong>Second, under a condition:</strong> automatic billing cycles, for clients with a stable cadence. They only ever create a draft, never send on their own. This is after the MVP, because recurring invoices are on the "Later" list (<a href="notes/06-patterns.html">06-patterns</a>).</p>
+<p><strong>Doesn't fit:</strong> invoice-first. It reverses the chain and brings back retyping hours; it's the status quo the brief replaces (<a href="notes/06-patterns.html">06-patterns</a>).</p></section><section class="card"><h2 id="4-conclusions-gaps-hypotheses">4. CONCLUSIONS: gaps → hypotheses</h2>
 <div class="table-wrap"><table>
 <thead>
 <tr>
@@ -473,11 +451,167 @@
 <td>COMPETITORS (axis 5)</td>
 </tr>
 </tbody>
+</table></div></section><section class="card"><h2 id="5-follow-up-research-after-personas">5. Follow-up research after personas</h2>
+<p><strong>Question #1</strong> from <a href="notes/personas-review.html">personas-review</a>: <em>What exactly do people complain about in the chain "tracked time → invoice → sent → paid" in today's tools, and which step gets the most complaints?</em>
+<strong>Date:</strong> 2026-12-26.
+<strong>Method:</strong> WebFetch, only in the places the review named. Nobody logged in anywhere. Quotes are verbatim, without reviewer names.</p>
+<h3 id="where-we-looked-and-what-we-got">Where we looked and what we got</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Source</th>
+<th>Result</th>
+<th>Marker</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>App Store reviews:</strong> Toggl Track, Clockify, Harvest, Stripe Dashboard</td>
+<td>About 150 reviews per app: the 100 most recent plus 50 most helpful, from Apple's public review feed. Matched to the chain: Toggl 23, Clockify 18, Harvest 47, Stripe 63</td>
+<td>🗣</td>
+</tr>
+<tr>
+<td><strong>Google Play:</strong> the same 4 apps</td>
+<td>The pages returned empty (HTTP 200, no content). <strong>Reviews: data not confirmed: access restricted.</strong> Only the listing ratings were visible: Toggl 4.6 (26.4K), Clockify 4.6 (3.14K), Harvest 4.0 (3.4K), Stripe 4.1 (34K)</td>
+<td>—</td>
+</tr>
+<tr>
+<td><strong>Forums:</strong> forum.clockify.me</td>
+<td>9 threads read in full, and 6 more seen in search</td>
+<td>🗣</td>
+</tr>
+<tr>
+<td><strong>Forums:</strong> Reddit r/freelance</td>
+<td><strong>Blocked for automated access.</strong> No data</td>
+<td>—</td>
+</tr>
+<tr>
+<td><strong>Social media comments:</strong> X (Toggl, Clockify, Harvest), Facebook (Clockify), LinkedIn (Toggl), Instagram (Bonsai)</td>
+<td><strong>Access restricted:</strong> X returned 402. Facebook showed no content. LinkedIn and Instagram are behind login</td>
+<td>—</td>
+</tr>
+<tr>
+<td><strong>Bonsai</strong></td>
+<td>research.md has no App Store link for it, and its help centre returns 403. <strong>Data not confirmed</strong></td>
+<td>—</td>
+</tr>
+</tbody>
 </table></div>
-<p><strong>Sources:</strong> the links in the text. Full source lists are in <a href="https://github.com/designedbyvitalii-crypto/organizer/blob/main/research/notes/03-competitors.md" target="_blank" rel="noopener">03</a>, <a href="https://github.com/designedbyvitalii-crypto/organizer/blob/main/research/notes/04-matrix.md" target="_blank" rel="noopener">04</a> and <a href="https://github.com/designedbyvitalii-crypto/organizer/blob/main/research/notes/05-benchmark.md" target="_blank" rel="noopener">05</a>.</p></section>
-  <footer>Generated from <a href="https://github.com/designedbyvitalii-crypto/organizer/blob/main/research/research.md" target="_blank" rel="noopener">research/research.md</a> · sources in
-    <a href="https://github.com/designedbyvitalii-crypto/organizer/blob/main/research/notes/03-competitors.md" target="_blank" rel="noopener">03</a> · <a href="https://github.com/designedbyvitalii-crypto/organizer/blob/main/research/notes/04-matrix.md" target="_blank" rel="noopener">04</a> ·
-    <a href="https://github.com/designedbyvitalii-crypto/organizer/blob/main/research/notes/05-benchmark.md" target="_blank" rel="noopener">05</a> · <a href="https://github.com/designedbyvitalii-crypto/organizer/blob/main/research/notes/06-patterns.md" target="_blank" rel="noopener">06</a></footer>
+<p><strong>Feeds</strong> (pages 1–2 of most recent, plus most helpful):</p>
+<ul>
+<li>Toggl: <a href="https://itunes.apple.com/us/rss/customerreviews/page=1/id=1291898086/sortby=mostrecent/json" target="_blank" rel="noopener">mostrecent p1</a> · <a href="https://itunes.apple.com/us/rss/customerreviews/page=2/id=1291898086/sortby=mostrecent/json" target="_blank" rel="noopener">p2</a> · <a href="https://itunes.apple.com/us/rss/customerreviews/page=1/id=1291898086/sortby=mosthelpful/json" target="_blank" rel="noopener">mosthelpful</a></li>
+<li>Clockify: <a href="https://itunes.apple.com/us/rss/customerreviews/page=1/id=1304431926/sortby=mostrecent/json" target="_blank" rel="noopener">p1</a> · <a href="https://itunes.apple.com/us/rss/customerreviews/page=2/id=1304431926/sortby=mostrecent/json" target="_blank" rel="noopener">p2</a> · <a href="https://itunes.apple.com/us/rss/customerreviews/page=1/id=1304431926/sortby=mosthelpful/json" target="_blank" rel="noopener">mosthelpful</a></li>
+<li>Harvest: <a href="https://itunes.apple.com/us/rss/customerreviews/page=1/id=355395846/sortby=mostrecent/json" target="_blank" rel="noopener">p1</a> · <a href="https://itunes.apple.com/us/rss/customerreviews/page=2/id=355395846/sortby=mostrecent/json" target="_blank" rel="noopener">p2</a> · <a href="https://itunes.apple.com/us/rss/customerreviews/page=1/id=355395846/sortby=mosthelpful/json" target="_blank" rel="noopener">mosthelpful</a></li>
+<li>Stripe: <a href="https://itunes.apple.com/us/rss/customerreviews/page=1/id=978516833/sortby=mostrecent/json" target="_blank" rel="noopener">p1</a> · <a href="https://itunes.apple.com/us/rss/customerreviews/page=2/id=978516833/sortby=mostrecent/json" target="_blank" rel="noopener">p2</a> · <a href="https://itunes.apple.com/us/rss/customerreviews/page=1/id=978516833/sortby=mosthelpful/json" target="_blank" rel="noopener">mosthelpful</a></li>
+</ul>
+<p><strong>Limits of this data:</strong></p>
+<ul>
+<li>Reviews lean towards unhappy users.</li>
+<li>The sample is small: about 150 per app.</li>
+<li>We don't know who the authors are: solo or team, freelancer or not.</li>
+<li>Stripe reviewers are any kind of merchant, not only freelancers.</li>
+<li>These are <strong>signals, not shares of the audience.</strong> The counts below are our classification of the matched quotes.</li>
+</ul>
+<h3 id="what-people-complain-about-by-step">What people complain about, by step</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Step</th>
+<th>What they complain about</th>
+<th>Signal in the sample</th>
+<th>Verbatim quotes 🗣</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>1. Capturing time</strong></td>
+<td><strong>Lost, deleted or "cut" entries, and a forgotten timer.</strong> This is the most frequent in-chain complaint about the three time trackers</td>
+<td>~27 quotes (Toggl, Clockify, Harvest)</td>
+<td>Toggl: "it deleted my history of an entire project." · Clockify: "Lost all the data." · Harvest: "Harvest cut my tracked hours by 50%." · Harvest: "Sometimes I forget to stop a timer" · Toggl: "suddenly realize I have forgotten to start timer"</td>
+</tr>
+<tr>
+<td><strong>2. Rates and amounts</strong></td>
+<td><strong>Rates behind a paywall, several rates per client or project, and fear of billing wrong</strong></td>
+<td>~12 quotes</td>
+<td>Clockify: "now I can’t set my billable rates." · Toggl: "if you change client rates you need to upgrade." · Harvest: "making me paranoid I’m going to bill time incorrectly to the wrong client." · Clockify: "two different billing rates for the same client"</td>
+</tr>
+<tr>
+<td><strong>3. Seeing what to bill and what's earned</strong></td>
+<td><strong>They can't see who to bill, how much is earned, or invoices per client</strong></td>
+<td>~8 quotes + 2 forum threads</td>
+<td>Clockify: "Useless if I want to see how much I’m earning along with tracking my hours" · Clockify: "so I know who to bill how much time." · Harvest: "to see hours, projects, or invoices per client." · Forum: "I’m looking for a running total of the invoice values"</td>
+</tr>
+<tr>
+<td><strong>4. Creating the invoice</strong></td>
+<td><strong>Mixed.</strong> In Harvest and Toggl people <strong>praise</strong> how easy it is. Complaints are about the result (no usable table, no dates), the paywall, and working around it in another tool. <strong>Nobody complained about the number of steps</strong></td>
+<td>~6 complaints, ~10 praise</td>
+<td>Praise, Toggl: "When it comes time to invoice clients it’s a cinch" · Praise, Harvest: "Creating and sending invoices is also quick and easy." · Complaint, Clockify: "it doesn’t output any usable data table to submit to a client" · Workaround, Clockify: "manually create invoices in Wave with that Excel data" · Forum: "Instead of upgrading for the invoice feature I am opting to manually create Stripe Invoices based on my tracked time."</td>
+</tr>
+<tr>
+<td><strong>5. Sending</strong></td>
+<td><strong>Invoices need to go to several people at the client.</strong> People forward the PDF by hand</td>
+<td>1 forum thread, 5 user posts</td>
+<td>Forum: "Most of my clients require sending invoices to a manager and Accounts Receivable." · "Right now, I have to download PDFs and send them manually for this one client." · "I have given up on this feature."</td>
+</tr>
+<tr>
+<td><strong>6. "Paid": in a time tracker</strong></td>
+<td><strong>No way for the client to pay, reminders by hand, and paid versus owed kept in a separate app</strong></td>
+<td>5 forum threads</td>
+<td>Forum: "want something simple and easy for my clients to initiate payments." · Staff: "you’ll need to send the file to your client and arrange the payment" · Forum: "I’d prefer to set the schedule if at all possible, ideally customized to each client." · Forum: "I wouldn’t have to use a separate app to keep track of how much I’ve charged the client"</td>
+</tr>
+<tr>
+<td><strong>6. "Paid": through a payment processor (Stripe)</strong></td>
+<td><strong>"Paid" doesn't mean the money has arrived.</strong> Funds are held and payouts are slow, fees and disputes come up, and there's no notice of payment</td>
+<td>~60 quotes (most of the Stripe sample)</td>
+<td>"it takes absolutely forever for the money to be transferred in to your account!" · "they hold funds for days" · "they notify you for everything except when you get paid." · "This app used to be useful for tracking who paid you."</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Also found, outside question #1:</strong></p>
+<ul>
+<li><strong>The client sees what they pay for.</strong> Harvest: "I even enclose a snapshot of the pie chart of time usage when I send my invoices." Harvest: "helps my clients understand my efforts in serving their needs when the billing happens."</li>
+<li><strong>Rounding:</strong> "The way our contracts are designed we track and invoice based on rounded time values." (Clockify forum, <a href="https://forum.clockify.me/search.json?q=invoice" target="_blank" rel="noopener">search</a>, topic 1730).</li>
+<li><strong>Solo and team users both describe themselves:</strong><ul>
+<li>Solo: "Sole Proprietor Loves This App" and "Great Tool for Solopreneurs" (titles), and in the forum: "I’m an independent contractor".</li>
+<li>Team: "sometimes employees forget to submit their time sheet before they leave work". Forum: "we have various bill rates based on project and resources".</li>
+<li><strong>The shares are still data not confirmed.</strong></li>
+</ul>
+</li>
+<li><strong>Harvest pricing:</strong> 13 of the 50 most recent reviews are about a subscription price increase, for example "2027 pricing is jumping 4x what we had been accustomed to". This is outside the chain, but it's about the paywall (H3).</li>
+</ul>
+<p><strong>Forum threads</strong> (forum.clockify.me):</p>
+<ul>
+<li><a href="https://forum.clockify.me/t/feature-request-payments-integration-for-invoices-module/1941" target="_blank" rel="noopener">payments integration</a></li>
+<li><a href="https://forum.clockify.me/t/recommended-for-payments/9373" target="_blank" rel="noopener">recommended for payments</a></li>
+<li><a href="https://forum.clockify.me/t/balance-tracker-for-how-much-client-has-paid-vs-owes/3357" target="_blank" rel="noopener">balance tracker</a></li>
+<li><a href="https://forum.clockify.me/t/past-due-invoice-reminder-emails/3565" target="_blank" rel="noopener">past due reminders</a></li>
+<li><a href="https://forum.clockify.me/t/tracking-invoiced-amounts-for-a-project/3426" target="_blank" rel="noopener">invoiced amounts per project</a></li>
+<li><a href="https://forum.clockify.me/t/is-there-a-way-to-send-invoices-to-multiple-email-addresses/1900" target="_blank" rel="noopener">multiple emails</a></li>
+<li><a href="https://forum.clockify.me/t/invoiced-status-not-imported-after-csv-import/3710" target="_blank" rel="noopener">invoiced status lost on CSV import</a></li>
+<li><a href="https://forum.clockify.me/t/invoice-first-then-track-time/3620" target="_blank" rel="noopener">invoice first</a></li>
+<li><a href="https://forum.clockify.me/t/tag-entries-as-invoiced-or-paid/168" target="_blank" rel="noopener">tag as invoiced/paid</a></li>
+</ul>
+<h3 id="answer-to-question-1">Answer to question #1</h3>
+<ol>
+<li><strong>The step with the most complaints about time trackers is capturing time:</strong> lost entries and a forgotten timer. Not the invoice.</li>
+<li><strong>"Many steps to an invoice" is not confirmed as a pain.</strong> Harvest and Toggl users praise how easy invoicing is. The complaints are about the paywall, the form of the result, and moving to another tool.</li>
+<li><strong>Confirmed pains near the end of the chain:</strong><ul>
+<li>the client can't pay from the invoice;</li>
+<li>reminders are set by hand;</li>
+<li>"paid versus owed" is tracked outside the tool;</li>
+<li>sending to several recipients isn't possible.</li>
+</ul>
+</li>
+<li><strong>The "paid" step through a payment processor has its own pain:</strong> the gap between "paid" and "the money is in my account".</li>
+</ol>
+<h3 id="what-this-changes-in-the-hypotheses-section-4">What this changes in the hypotheses (section 4)</h3>
+<ul>
+<li><strong>H2</strong> (one click from the ledger → &lt; 2 min) <strong>loses its main argument.</strong> People don't complain about the steps. The metric stays, but it's not the main difference from competitors.</li>
+<li><strong>H4</strong> ("paid" from the payment) <strong>is refined.</strong> Users want the client to be able to pay from the invoice (Clockify forum). But "paid" through a processor doesn't mean the money has arrived (Stripe reviews). So the status has to show when the money actually arrives.</li>
+<li><strong>New hypothesis H8.</strong> <strong>If</strong> tracked time can't be lost (protection from deletion, a reminder about a forgotten or running timer, entries kept when offline), <strong>then</strong> people trust the "ready to bill" amount. <strong>Check:</strong> whether the prototype protects against the cases from the reviews. Source: the step 1 quotes above.</li>
+</ul>
+<p><strong>Sources:</strong> the links in the text. Full source lists are in <a href="notes/03-competitors.html">03</a>, <a href="notes/04-matrix.html">04</a> and <a href="notes/05-benchmark.html">05</a>.</p></section>
+  <footer>Generated from <a href="https://github.com/designedbyvitalii-crypto/organizer/blob/main/research/research.md" target="_blank" rel="noopener">research/research.md</a>. The Markdown file is the source; this page is a view of it.</footer>
 </div>
 </body>
 </html>

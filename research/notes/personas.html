@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en" data-root="../../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Organizer — Personas</title>
+<link rel="stylesheet" href="../../_nav/nav.css">
+<script src="../../_nav/tree.js"></script>
+<script src="../../_nav/nav.js"></script>
+<style>
+  :root { --bg:#f6f7f9; --panel:#ffffff; --panel-2:#f3f4f7; --line:#e3e6ec;
+    --text:#1a1f2b; --body:#3a4150; --muted:#6b7385; --accent:#4f5bd5; --accent-soft:#eef0fd; }
+  html { background:var(--bg); scroll-behavior:smooth; }
+  body { margin:0; background:var(--bg); color:var(--text);
+    font:15px/1.6 Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+  .page { max-width:1180px; margin:0 auto; padding:40px 32px 80px; }
+  .hero { padding:8px 0 24px; border-bottom:1px solid var(--line); margin-bottom:20px; }
+  .eyebrow { color:var(--accent); font-size:12px; font-weight:600; letter-spacing:.08em; text-transform:uppercase; }
+  .eyebrow a { color:inherit; text-decoration:none; }
+  .hero h1 { margin:6px 0 10px; font-size:32px; line-height:1.15; letter-spacing:-.02em; }
+  .hero p { color:var(--muted); margin:0; max-width:780px; }
+  .subpages { display:flex; flex-wrap:wrap; gap:6px; margin-top:16px; }
+  .subpages a { font-size:13px; padding:5px 11px; border-radius:8px; background:var(--panel);
+    border:1px solid var(--line); color:var(--text); text-decoration:none; }
+  .subpages a:hover { border-color:var(--accent); color:var(--accent); }
+  .toc { position:sticky; top:0; z-index:5; display:flex; gap:6px; flex-wrap:wrap;
+    padding:12px 0; margin-bottom:4px; background:linear-gradient(var(--bg) 82%, transparent); }
+  .toc a { color:var(--text); text-decoration:none; font-size:13px; padding:6px 12px;
+    border:1px solid var(--line); border-radius:999px; background:var(--panel); }
+  .toc a:hover { border-color:var(--accent); color:var(--accent); }
+  .intro, .card { background:var(--panel); border:1px solid var(--line); border-radius:14px;
+    padding:24px 28px; margin:16px 0; box-shadow:0 1px 2px rgba(20,25,40,.04); }
+  h2 { margin:0 0 14px; font-size:23px; letter-spacing:-.01em; scroll-margin-top:64px; }
+  h3 { margin:28px 0 10px; font-size:17px; scroll-margin-top:64px; }
+  h4 { margin:20px 0 8px; font-size:15px; }
+  p, li { color:var(--body); }
+  li { margin:2px 0; }
+  strong, b { color:var(--text); }
+  a { color:var(--accent); text-underline-offset:2px; }
+  a:hover { color:#3640b0; }
+  code { background:var(--panel-2); border:1px solid var(--line); border-radius:5px; padding:1px 5px; font-size:.9em; }
+  hr { border:0; border-top:1px solid var(--line); margin:20px 0; }
+  .table-wrap { overflow-x:auto; margin:12px 0 4px; border:1px solid var(--line); border-radius:10px; }
+  table { border-collapse:collapse; width:100%; font-size:13px; line-height:1.5; background:var(--panel); }
+  th, td { text-align:left; vertical-align:top; padding:10px 12px; border-bottom:1px solid var(--line); }
+  th { background:var(--panel-2); color:var(--text); font-weight:600; position:sticky; top:0; }
+  tr:last-child td { border-bottom:0; }
+  td:first-child { color:var(--text); }
+  tbody tr:hover td { background:#fafbff; }
+  table.wide { min-width:1250px; }
+  table.wide td { min-width:170px; }
+  .gallery { display:grid; grid-template-columns:repeat(auto-fill, minmax(250px, 1fr)); gap:14px; margin-top:12px; }
+  figure { margin:0; background:var(--panel); border:1px solid var(--line); border-radius:10px; overflow:hidden; }
+  figure img { display:block; width:100%; height:170px; object-fit:cover; object-position:top;
+    border-bottom:1px solid var(--line); transition:opacity .15s; }
+  figure a:hover img { opacity:.85; }
+  figcaption { padding:8px 12px 10px; font-size:12.5px; display:flex; flex-direction:column; gap:2px; }
+  figcaption span { color:var(--muted); }
+  footer { color:var(--muted); font-size:12px; margin-top:32px; }
+  @media (max-width:700px) { .page { padding:24px 16px 60px; } .intro, .card { padding:18px; } .hero h1 { font-size:25px; } }
+</style>
+</head>
+<body>
+<div class="page">
+  <header class="hero">
+    <div class="eyebrow">Organizer · <a href="../research.html">Research</a> · notes</div>
+    <h1>Personas</h1>
+    
+  </header>
+  <nav class="toc" aria-label="Sections"><a href="#before-you-read">Before you read</a><a href="#1-solo-biller-primary">1. Solo biller (PRIMARY)</a><a href="#2-team-biller-secondary">2. Team biller (secondary)</a><a href="#3-time-tracker-secondary">3. Time tracker (secondary)</a><a href="#why-solo-biller-is-the-primary-persona">Why Solo biller is the primary persona</a></nav>
+  <div class="intro"><p><strong>Registry of personas</strong> (CLAUDE.md §11 "Names"). Persona names are taken from here.
+<strong>Built from:</strong></p>
+<ul>
+<li>the observations O1–O18 in <a href="people.html">people.md</a>, whose sources are in <a href="../research.html">research/research.md</a>;</li>
+<li>the follow-up research with App Store reviews and Clockify forum threads, in <a href="../research.html#5-follow-up-research-after-personas">research.md §5</a> (<strong>FR</strong> below).</li>
+</ul>
+<p><strong>Date:</strong> 2026-12-26 (updated after FR).</p></div>
+  <section class="card"><h2 id="before-you-read">Before you read</h2>
+<ul>
+<li><strong>People are divided by behavior: who does which part of the chain "time → invoice → sent → paid".</strong> They are not divided by age or profession.</li>
+<li><strong>The personas are partly confirmed by people's own words</strong> (FR: App Store reviews of Toggl, Clockify, Harvest and Stripe, plus the Clockify forum).<ul>
+<li>Reviews lean towards unhappy users and don't tell us the share of each segment. <strong>Who</strong> the authors are (solo or team) is mostly unknown.</li>
+<li>Where there's still no data, the file says [?] and the block is written as a hypothesis ("H:").</li>
+</ul>
+</li>
+<li><strong>Quotes are verbatim, from FR.</strong> Reviewer names are left out.</li>
+<li><strong>What matters most to the audience</strong> (from the brief, CLAUDE.md §2): <strong>control</strong> ("I can see everything") and <strong>less admin</strong>. The trust triggers below are measured against these two.</li>
+</ul>
+<p><strong>Source marks:</strong> 🌐 competitor page · 📷 screenshot · 🗣 review or forum post (FR) · 📄 brief (an assumption) · O# observation in people.md.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Persona</th>
+<th>Status</th>
+<th>Behavior</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Solo biller</strong></td>
+<td><strong>PRIMARY</strong></td>
+<td>Does the whole chain alone: tracks their own time, invoices, chases payment</td>
+</tr>
+<tr>
+<td><strong>Team biller</strong></td>
+<td>secondary</td>
+<td>Bills the time of other people: approves, watches budgets, invoices</td>
+</tr>
+<tr>
+<td><strong>Time tracker</strong></td>
+<td>secondary</td>
+<td>Only tracks their own time in someone else's workspace; doesn't bill</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="what-changed-after-the-follow-up-research">What changed after the follow-up research</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Was</th>
+<th>Now</th>
+<th>Why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Solo biller "comes from a time tracker on a free or cheap plan" (invented)</td>
+<td>Some stay on a free tracker and make invoices in another tool instead of upgrading</td>
+<td>🗣 Clockify review and forum (FR, step 4)</td>
+</tr>
+<tr>
+<td>Main pain: "many steps from time to invoice"</td>
+<td><strong>Refuted as the main pain.</strong> The step counts are still facts, but users praise invoice creation in Harvest and Toggl. The step with the most complaints is <strong>capturing time</strong> (lost entries, forgotten timer)</td>
+<td>🗣 FR, steps 1 and 4</td>
+</tr>
+<tr>
+<td>Sending and "paid" by hand were facts about products, and that they're a pain was [?]</td>
+<td><strong>Confirmed as a pain</strong> (Clockify forum: no payment from the invoice, reminders by hand, paid versus owed kept separately)</td>
+<td>🗣 FR, step 6</td>
+</tr>
+<tr>
+<td>Trust: "'paid' from the payment reassures" (H)</td>
+<td><strong>Refined:</strong> a payment processor's "paid" doesn't mean the money has arrived. Wary of held funds and slow payouts</td>
+<td>🗣 FR, step 6 (Stripe)</td>
+</tr>
+<tr>
+<td>New: wary of a tool that can lose or change tracked time</td>
+<td>Confirmed</td>
+<td>🗣 FR, steps 1 and 2</td>
+</tr>
+<tr>
+<td>Team biller: "mistakes happen often enough to check for" (invented)</td>
+<td>The <strong>fear</strong> of billing wrong is confirmed. <strong>How often</strong> it happens is [?]</td>
+<td>🗣 FR, step 2</td>
+</tr>
+<tr>
+<td>Quotes: [?]</td>
+<td>Real quotes for Solo biller and Team biller. Time tracker: [?]</td>
+<td>FR</td>
+</tr>
+</tbody>
+</table></div></section><section class="card"><h2 id="1-solo-biller-primary">1. Solo biller (PRIMARY)</h2>
+<p><strong>Context</strong></p>
+<ul>
+<li>Works alone and does every step of the chain: timer → invoice → sending → "paid". Tools with 1 seat exist for this: Harvest Free is 1 seat and 2 projects. 🌐 <a href="https://www.getharvest.com/time-tracking/free-time-tracking-with-invoicing" target="_blank" rel="noopener">free plan</a> · O2</li>
+<li><strong>This persona exists: users describe themselves this way.</strong> Titles: "Sole Proprietor Loves This App" (Clockify), "Great Tool for Solopreneurs" (Harvest). Forum: "I’m an independent contractor". 🗣 FR</li>
+<li>✏️ <strong>Changed.</strong> Was "comes from a time tracker on a free or cheap plan", which was invented. <strong>Now:</strong> some of them keep time in a free tracker and make invoices in another tool instead of upgrading:<ul>
+<li>"manually create invoices in Wave with that Excel data" 🗣 Clockify App Store</li>
+<li>"Instead of upgrading for the invoice feature I am opting to manually create Stripe Invoices based on my tracked time." 🗣 <a href="https://forum.clockify.me/t/feature-request-payments-integration-for-invoices-module/1941" target="_blank" rel="noopener">Clockify forum</a></li>
+<li>The plans themselves: Toggl has invoicing on every plan; Clockify from Standard; Bonsai Basic has time only. 🌐 <a href="https://docs.toggl.com/invoicing-in-toggl" target="_blank" rel="noopener">Toggl</a> · <a href="https://clockify.me/help/projects/invoicing" target="_blank" rel="noopener">Clockify</a> · <a href="https://www.hellobonsai.com/pricing" target="_blank" rel="noopener">Bonsai</a> · 📷 <a href="../screens/04-bonsai-pricing.png">bonsai-pricing</a></li>
+<li>How many solo billers do this: [?]</li>
+</ul>
+</li>
+<li>How many clients they have, their profession and country: [?]</li>
+</ul>
+<p><strong>Jobs</strong></p>
+<ul>
+<li>Turn tracked hours into an invoice. Confirmed in their own words: "I use this app to keep track of my hours for invoicing clients." 🗣 Toggl App Store (FR). Also "turn tracked hours into paid invoices". 📷 <a href="../screens/04-harvest-home.png">harvest-home</a></li>
+<li>Get paid. Confirmed: "want something simple and easy for my clients to initiate payments." 🗣 <a href="https://forum.clockify.me/t/recommended-for-payments/9373" target="_blank" rel="noopener">Clockify forum</a>. Whether it matters that it's <em>faster</em>: [?]</li>
+<li>Know what's unbilled and what's earned. Confirmed: "Useless if I want to see how much I’m earning along with tracking my hours", and "so I know who to bill how much time." 🗣 Clockify App Store (FR)</li>
+</ul>
+<p><strong>Pains</strong> (methods and channels from research.md)</p>
+<ul>
+<li>✏️ <strong>New, the most frequent pain in FR: losing tracked time.</strong><ul>
+<li>Entries are deleted or lost, or the timer was forgotten. Toggl: "it deleted my history of an entire project." Harvest: "Harvest cut my tracked hours by 50%." Toggl: "suddenly realize I have forgotten to start timer". 🗣 FR, step 1</li>
+<li>Whether the authors are solo billers or other personas: [?]</li>
+</ul>
+</li>
+<li><strong>Sending and "paid" by hand.</strong><ul>
+<li>Facts: Toggl only gives a PDF, and "paid" is marked by hand. In Clockify, payments are recorded by hand. 🌐 <a href="https://docs.toggl.com/invoicing-in-toggl" target="_blank" rel="noopener">Toggl</a> · <a href="https://clockify.me/help/projects/invoicing" target="_blank" rel="noopener">Clockify</a></li>
+<li>✏️ <strong>Confirmed as a pain:</strong> "I wouldn’t have to use a separate app to keep track of how much I’ve charged the client" 🗣 <a href="https://forum.clockify.me/t/balance-tracker-for-how-much-client-has-paid-vs-owes/3357" target="_blank" rel="noopener">forum</a>. "I’d prefer to set the schedule if at all possible, ideally customized to each client." 🗣 <a href="https://forum.clockify.me/t/past-due-invoice-reminder-emails/3565" target="_blank" rel="noopener">forum</a></li>
+</ul>
+</li>
+<li><strong>Invoicing and rates behind a paywall.</strong><ul>
+<li>Facts: Bonsai from Essentials at $19/user/mo, Clockify from Standard. 🌐 <a href="https://www.hellobonsai.com/pricing" target="_blank" rel="noopener">Bonsai</a> · <a href="https://clockify.me/help/projects/invoicing" target="_blank" rel="noopener">Clockify</a></li>
+<li>✏️ <strong>Confirmed as a pain:</strong> "now I can’t set my billable rates." 🗣 Clockify App Store. "if you change client rates you need to upgrade." 🗣 Toggl App Store (FR)</li>
+</ul>
+</li>
+<li><strong>Unbilled and earned aren't visible.</strong><ul>
+<li>Fact: Toggl's Timer shows only time, and unbilled work sits in a separate tab. 🌐 <a href="https://docs.toggl.com/invoicing-in-toggl" target="_blank" rel="noopener">Toggl</a></li>
+<li>✏️ <strong>Confirmed as a pain</strong> (the Clockify quotes under Jobs above).</li>
+</ul>
+</li>
+<li>✏️ <strong>Not confirmed as a pain: many steps from time to invoice.</strong><ul>
+<li>The facts remain: about 8 steps in Toggl, 6 in Clockify, 6 in Stripe. 🌐 <a href="https://docs.toggl.com/invoicing-in-toggl" target="_blank" rel="noopener">Toggl</a> · <a href="https://clockify.me/help/projects/invoicing" target="_blank" rel="noopener">Clockify</a> · <a href="https://docs.stripe.com/invoicing/dashboard" target="_blank" rel="noopener">Stripe</a> · 📷 <a href="../screens/04-stripe-docs-create-invoice.png">stripe-docs-create-invoice</a></li>
+<li>But users <strong>praise</strong> the ease: "When it comes time to invoice clients it’s a cinch" (Toggl), "Creating and sending invoices is also quick and easy." (Harvest) 🗣 FR, step 4</li>
+<li>Whether the steps bother anyone: [?]</li>
+</ul>
+</li>
+<li><strong>Which pain bothers them most:</strong><ul>
+<li>In the FR sample, the most frequent is losing time.</li>
+<li>This is a frequency of complaints, not a measure of importance: [?]</li>
+</ul>
+</li>
+</ul>
+<p><strong>Trust triggers</strong> (control and less admin)</p>
+<ul>
+<li><em>Reassures:</em><ul>
+<li>✏️ <strong>Refined.</strong> The client can pay from the invoice, and "paid" is set without a manual mark. Users want this: the forum quotes above 🗣. But a processor's "paid" doesn't mean the money has arrived: "it takes absolutely forever for the money to be transferred in to your account!" and "they notify you for everything except when you get paid." 🗣 Stripe App Store (FR, step 6). So what reassures is seeing <strong>when the money actually arrives</strong>. H: the authors are any kind of merchant, not only freelancers.</li>
+<li>Payment reminders by schedule, sent by themselves. A positive review: "Sends professional automated payment reminders, allows client to pay electronically." 🗣 Harvest App Store (FR). Also 🌐 <a href="https://www.xero.com/us/accounting-software/send-invoices/" target="_blank" rel="noopener">Xero</a></li>
+<li>Invoiced time is locked, so it can't be billed twice. 🌐 <a href="https://docs.toggl.com/invoicing-in-toggl" target="_blank" rel="noopener">Toggl</a>. H: FR has no reviews about this, so [?]</li>
+</ul>
+</li>
+<li><em>Makes them wary:</em><ul>
+<li>✏️ <strong>New, confirmed:</strong> a tool that can lose or silently change tracked time. "deleted my work without alerting me" (title), and "You can just delete stuff at a single tap and never get it back" 🗣 Toggl App Store. "Lately some entries have gone missing!" 🗣 Harvest App Store (FR)</li>
+<li>Manual upkeep. This is the main criticism of YNAB in reviews (not our audience). 🗣 <a href="https://financebuzz.com/ynab-review" target="_blank" rel="noopener">FinanceBuzz</a> · <a href="https://collegeinfogeek.com/ynab-review/" target="_blank" rel="noopener">CollegeInfoGeek</a>. For our audience: [?]</li>
+<li>A status kept by hand that can be wrong. Partly confirmed: a request to "add Paid/Unpaid in the Status dropdown for Filters in Reports" 🗣 <a href="https://forum.clockify.me/search.json?q=invoice" target="_blank" rel="noopener">Clockify forum search</a>. Whether it makes people wary: [?]</li>
+</ul>
+</li>
+</ul>
+<p><strong>Quotes</strong> 🗣 (FR):</p>
+<ul>
+<li>"time tracking and invoicing need to be ZERO friction." (Harvest App Store, 5★, 2025-09-23)</li>
+<li>"Instead of upgrading for the invoice feature I am opting to manually create Stripe Invoices based on my tracked time." (<a href="https://forum.clockify.me/t/feature-request-payments-integration-for-invoices-module/1941" target="_blank" rel="noopener">Clockify forum</a>, 2023-03-27)</li>
+<li>"I wouldn’t have to use a separate app to keep track of how much I’ve charged the client" (<a href="https://forum.clockify.me/t/balance-tracker-for-how-much-client-has-paid-vs-owes/3357" target="_blank" rel="noopener">Clockify forum</a>, 2023-11-22)</li>
+</ul></section><section class="card"><h2 id="2-team-biller-secondary">2. Team biller (secondary)</h2>
+<p><strong>Context</strong></p>
+<ul>
+<li>Leads a team or agency and bills the time of other people.<ul>
+<li>Competitors are made for this: Bonsai is "for service businesses", Clockify is "for teams", and pricing is per user. 📷 <a href="../screens/04-bonsai-home.png">bonsai-home</a> · 📷 <a href="../screens/04-clockify-home.png">clockify-home</a> · 🌐 <a href="https://www.hellobonsai.com/pricing" target="_blank" rel="noopener">Bonsai pricing</a> · O2</li>
+<li>✏️ <strong>This persona exists, in users' own words:</strong> "sometimes employees forget to submit their time sheet before they leave work" 🗣 Clockify App Store. "we have various bill rates based on project and resources" 🗣 <a href="https://forum.clockify.me/t/tracking-invoiced-amounts-for-a-project/3426" target="_blank" rel="noopener">Clockify forum</a> (FR)</li>
+</ul>
+</li>
+<li>Team size and who decides to buy the tool: [?]</li>
+</ul>
+<p><strong>Jobs</strong></p>
+<ul>
+<li>Collect and approve the team's time before billing.<ul>
+<li>The Toggl warning about "unapproved timesheets". 🌐 <a href="https://docs.toggl.com/invoicing-in-toggl" target="_blank" rel="noopener">Toggl</a></li>
+<li>✏️ <strong>Confirmed:</strong> team members forget to submit time (the quote above). Whether people approve the time: [?]</li>
+</ul>
+</li>
+<li>Keep projects within budget: budget alerts in Harvest, Bonsai and Productive. 🌐 <a href="https://www.getharvest.com/features/invoicing-and-payments" target="_blank" rel="noopener">Harvest</a> · <a href="https://www.hellobonsai.com/time-tracking" target="_blank" rel="noopener">Bonsai</a> · <a href="https://productive.io/budgeting/" target="_blank" rel="noopener">Productive</a>. From people: [?]</li>
+<li>✏️ <strong>New, confirmed:</strong> know how much has already been invoiced per project. "Is there a way to track how much has been invoiced to date for a Project", "I’m looking for a running total of the invoice values" 🗣 <a href="https://forum.clockify.me/t/tracking-invoiced-amounts-for-a-project/3426" target="_blank" rel="noopener">Clockify forum</a></li>
+<li>✏️ <strong>New, confirmed:</strong> send the invoice to several people at the client. "Most of my clients require sending invoices to a manager and Accounts Receivable." 🗣 <a href="https://forum.clockify.me/t/is-there-a-way-to-send-invoices-to-multiple-email-addresses/1900" target="_blank" rel="noopener">Clockify forum</a></li>
+<li>Bill clients in their own language and currency: Stripe has 41 locales, and Clockify invoice labels can be translated. 🌐 <a href="https://docs.stripe.com/invoicing/customize" target="_blank" rel="noopener">Stripe</a> · <a href="https://clockify.me/help/projects/invoicing" target="_blank" rel="noopener">Clockify</a>. From people: [?]</li>
+</ul>
+<p><strong>Pains</strong> (methods and channels from research.md)</p>
+<ul>
+<li>✏️ <strong>Changed: rate mistakes.</strong><ul>
+<li>Was: "Toggl checks for them, so they happen often", which was invented.</li>
+<li><strong>Now:</strong> the fear of billing wrong is confirmed. "making me paranoid I’m going to bill time incorrectly to the wrong client." 🗣 Harvest App Store. "the resources don’t bill out at the same rate for every project" 🗣 <a href="https://forum.clockify.me/t/tracking-invoiced-amounts-for-a-project/3426" target="_blank" rel="noopener">Clockify forum</a></li>
+<li><strong>How often</strong> these mistakes happen: [?]. Toggl's check itself: 🌐 <a href="https://docs.toggl.com/invoicing-in-toggl" target="_blank" rel="noopener">Toggl</a></li>
+</ul>
+</li>
+<li><strong>Marking billed time by hand.</strong><ul>
+<li>Fact: Clockify has an "Invoiced" tag and bulk marking. 🌐 <a href="https://clockify.me/help/projects/invoicing" target="_blank" rel="noopener">Clockify</a></li>
+<li>✏️ <strong>Confirmed as a pain:</strong> "it seems that the ‘Invoiced’ status of all my entries is now lost." 🗣 <a href="https://forum.clockify.me/t/invoiced-status-not-imported-after-csv-import/3710" target="_blank" rel="noopener">Clockify forum</a></li>
+</ul>
+</li>
+<li>✏️ <strong>New, confirmed: sending to several recipients by hand.</strong> "I am currently emailing the invoice to myself and then forwarding it to multiple email addresses." 🗣 <a href="https://forum.clockify.me/t/is-there-a-way-to-send-invoices-to-multiple-email-addresses/1900" target="_blank" rel="noopener">Clockify forum</a></li>
+<li><strong>Control lives in different places:</strong> a tab in Toggl, a tag in Clockify, and a dashboard that Harvest and Bonsai only claim. 🌐 <a href="https://docs.toggl.com/invoicing-in-toggl" target="_blank" rel="noopener">Toggl</a> · <a href="https://clockify.me/help/projects/invoicing" target="_blank" rel="noopener">Clockify</a> · <a href="https://www.getharvest.com/features/invoicing-and-payments" target="_blank" rel="noopener">Harvest</a> · <a href="https://www.hellobonsai.com/invoicing" target="_blank" rel="noopener">Bonsai</a>. Partly confirmed as a pain: the "running total" request above.</li>
+<li><strong>Money budgets cost more:</strong> Clockify money budgets need Pro. 🌐 <a href="https://clockify.me/pricing" target="_blank" rel="noopener">Clockify pricing</a>. As a pain: [?]</li>
+<li>Which bothers them most: [?]</li>
+</ul>
+<p><strong>Trust triggers</strong> (control and less admin)</p>
+<ul>
+<li><em>Reassures</em> (H):<ul>
+<li>Warnings come <strong>before</strong> the problem (budget, overdue). 🌐 <a href="https://productive.io/forecasting/" target="_blank" rel="noopener">Productive</a> · <a href="https://docs.stripe.com/invoicing/automatic-collection" target="_blank" rel="noopener">Stripe</a></li>
+<li>Every number links to its report. 🌐 <a href="https://productive.io/forecasting/" target="_blank" rel="noopener">Productive</a></li>
+<li>"you keep the final say" (Xero). 🌐 <a href="https://www.xero.com/us/accounting-software/" target="_blank" rel="noopener">Xero</a> · O15</li>
+</ul>
+</li>
+<li><em>Makes them wary:</em><ul>
+<li>✏️ <strong>New, confirmed:</strong> an update that removes the information they bill from. "the complete lack of information I used to have such as billing rates and amount earned." 🗣 Harvest App Store (FR)</li>
+<li>H: a tool that needs a lot of setup (Productive C8 = 3). 🌐 <a href="https://productive.io/pricing/" target="_blank" rel="noopener">Productive pricing</a>. From people: [?]</li>
+</ul>
+</li>
+</ul>
+<p><strong>Quotes</strong> 🗣 (FR):</p>
+<ul>
+<li>"making me paranoid I’m going to bill time incorrectly to the wrong client." (Harvest App Store, 2★, 2022-11-16)</li>
+<li>"Most of my clients require sending invoices to a manager and Accounts Receivable." (<a href="https://forum.clockify.me/t/is-there-a-way-to-send-invoices-to-multiple-email-addresses/1900" target="_blank" rel="noopener">Clockify forum</a>, 2023-09-06)</li>
+</ul></section><section class="card"><h2 id="3-time-tracker-secondary">3. Time tracker (secondary)</h2>
+<p><strong>Context</strong></p>
+<ul>
+<li>A team member who tracks their own time in someone else's workspace and doesn't bill. Toggl's Timer page shows only your own time. 🌐 <a href="https://docs.toggl.com/overview-of-the-timer-page" target="_blank" rel="noopener">Toggl: Timer page</a> · 📷 <a href="../screens/04-toggl-help-timer.png">toggl-help-timer</a> · O3</li>
+<li>Their timesheets may need approval. 🌐 <a href="https://docs.toggl.com/invoicing-in-toggl" target="_blank" rel="noopener">Toggl</a></li>
+<li>Who they are, and how many such people are in a team: [?]</li>
+</ul>
+<p><strong>Jobs</strong></p>
+<ul>
+<li>Start the timer quickly, or enter time later: timer bar (description, project, tags, billable), Calendar / List / Timesheet views. 🌐 <a href="https://docs.toggl.com/overview-of-the-timer-page" target="_blank" rel="noopener">Toggl: Timer page</a> · Clockify's "What are you working on?" + START. 📷 <a href="../screens/04-clockify-home.png">clockify-home</a></li>
+<li>Track from the phone: Toggl, Clockify and Harvest have iOS apps. 🌐 <a href="https://apps.apple.com/us/app/toggl-track-hours-time-log/id1291898086" target="_blank" rel="noopener">Toggl</a> · <a href="https://apps.apple.com/us/app/clockify-time-tracker/id1304431926" target="_blank" rel="noopener">Clockify</a> · <a href="https://apps.apple.com/us/app/harvest-time-tracker/id355395846" target="_blank" rel="noopener">Harvest</a> · O4. What they do there: [?]</li>
+</ul>
+<p><strong>Pains</strong></p>
+<ul>
+<li>H: forgetting to submit time, and a forgotten or lost timer.<ul>
+<li>From the biller's side: "sometimes employees forget to submit their time sheet before they leave work". 🗣 Clockify App Store (FR)</li>
+<li>Forgetting the timer: "Sometimes I forget to stop a timer". 🗣 Harvest App Store (FR)</li>
+<li>Whether the authors are team members: [?]</li>
+</ul>
+</li>
+<li>H: the member gets asked to fix time after the fact. 🌐 <a href="https://docs.toggl.com/invoicing-in-toggl" target="_blank" rel="noopener">Toggl</a>. From people: [?]</li>
+</ul>
+<p><strong>Trust triggers</strong> (control and less admin)</p>
+<ul>
+<li>[?] There's no data from team members.</li>
+<li>H: "less admin" for them means quick entry without extra fields. Control means seeing only their own time and not seeing rates or invoices without access (📄 CLAUDE.md §4 Team). How team members feel about tracking and approvals: [?]</li>
+</ul>
+<p><strong>Quote:</strong> [?]. FR has no quotes that are certainly from a team member.</p></section><section class="card"><h2 id="why-solo-biller-is-the-primary-persona">Why Solo biller is the primary persona</h2>
+<ol>
+<li><strong>They do the whole key task alone.</strong><ul>
+<li>The key task is "track time → invoice → send → paid" (CLAUDE.md §1). Only the Solo biller goes through every step.</li>
+<li>The Team biller has the same chain plus approvals. The Time tracker does only the first step.</li>
+<li>If the flow works for the Solo biller, it's the core for the other two.</li>
+</ul>
+</li>
+<li><strong>Their pains are confirmed in their own words.</strong><ul>
+<li>Confirmed: losing time, paid versus owed outside the tool, no payment from the invoice, rates behind a paywall (FR).</li>
+<li>Solo users describe themselves in reviews and the forum ("Sole Proprietor", "Solopreneurs", "independent contractor").</li>
+</ul>
+</li>
+<li>✏️ <strong>Removed:</strong> "the brief's metrics describe one person, not a team". This was invented (see <a href="personas-review.html">personas-review</a>, P43).</li>
+<li><strong>They're first in the brief's audience:</strong> "Freelancers and solo specialists" (CLAUDE.md §2).</li>
+</ol>
+<p><strong>What this choice doesn't rest on:</strong> we don't know if Solo billers are the majority of users. The share of solo freelancers versus teams is [?]: reviews don't show shares. Check this choice in interviews (question #2 in personas-review) before the design is final.</p></section>
+  <footer>Generated from <a href="https://github.com/designedbyvitalii-crypto/organizer/blob/main/research/notes/personas.md" target="_blank" rel="noopener">research/notes/personas.md</a>. The Markdown file is the source; this page is a view of it.</footer>
+</div>
+</body>
+</html>

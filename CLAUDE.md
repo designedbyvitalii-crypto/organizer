@@ -89,7 +89,8 @@ _nav/nav.js         builds the sidebar menu from tree.js
 _nav/nav.css        navigator styles (neutral, not part of the product)
 research/           research
 research/research.md  research summary (competitors, benchmark, patterns, hypotheses)
-research/research.html  the same summary as a page (in the navigator: Research)
+research/research.html  the same summary as a page, white theme (in the navigator: Research → Research summary)
+research/notes/*.html   each note as a page (in the navigator: subpages of Research summary); the .md is the source
 research/screens/   screen research
 research/notes/     research notes (NN-topic.md)
 research/notes/people.md    what research says about people + unknowns

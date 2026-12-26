@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en" data-root="../../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Organizer — 03 · Competitors</title>
+<link rel="stylesheet" href="../../_nav/nav.css">
+<script src="../../_nav/tree.js"></script>
+<script src="../../_nav/nav.js"></script>
+<style>
+  :root { --bg:#f6f7f9; --panel:#ffffff; --panel-2:#f3f4f7; --line:#e3e6ec;
+    --text:#1a1f2b; --body:#3a4150; --muted:#6b7385; --accent:#4f5bd5; --accent-soft:#eef0fd; }
+  html { background:var(--bg); scroll-behavior:smooth; }
+  body { margin:0; background:var(--bg); color:var(--text);
+    font:15px/1.6 Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+  .page { max-width:1180px; margin:0 auto; padding:40px 32px 80px; }
+  .hero { padding:8px 0 24px; border-bottom:1px solid var(--line); margin-bottom:20px; }
+  .eyebrow { color:var(--accent); font-size:12px; font-weight:600; letter-spacing:.08em; text-transform:uppercase; }
+  .eyebrow a { color:inherit; text-decoration:none; }
+  .hero h1 { margin:6px 0 10px; font-size:32px; line-height:1.15; letter-spacing:-.02em; }
+  .hero p { color:var(--muted); margin:0; max-width:780px; }
+  .subpages { display:flex; flex-wrap:wrap; gap:6px; margin-top:16px; }
+  .subpages a { font-size:13px; padding:5px 11px; border-radius:8px; background:var(--panel);
+    border:1px solid var(--line); color:var(--text); text-decoration:none; }
+  .subpages a:hover { border-color:var(--accent); color:var(--accent); }
+  .toc { position:sticky; top:0; z-index:5; display:flex; gap:6px; flex-wrap:wrap;
+    padding:12px 0; margin-bottom:4px; background:linear-gradient(var(--bg) 82%, transparent); }
+  .toc a { color:var(--text); text-decoration:none; font-size:13px; padding:6px 12px;
+    border:1px solid var(--line); border-radius:999px; background:var(--panel); }
+  .toc a:hover { border-color:var(--accent); color:var(--accent); }
+  .intro, .card { background:var(--panel); border:1px solid var(--line); border-radius:14px;
+    padding:24px 28px; margin:16px 0; box-shadow:0 1px 2px rgba(20,25,40,.04); }
+  h2 { margin:0 0 14px; font-size:23px; letter-spacing:-.01em; scroll-margin-top:64px; }
+  h3 { margin:28px 0 10px; font-size:17px; scroll-margin-top:64px; }
+  h4 { margin:20px 0 8px; font-size:15px; }
+  p, li { color:var(--body); }
+  li { margin:2px 0; }
+  strong, b { color:var(--text); }
+  a { color:var(--accent); text-underline-offset:2px; }
+  a:hover { color:#3640b0; }
+  code { background:var(--panel-2); border:1px solid var(--line); border-radius:5px; padding:1px 5px; font-size:.9em; }
+  hr { border:0; border-top:1px solid var(--line); margin:20px 0; }
+  .table-wrap { overflow-x:auto; margin:12px 0 4px; border:1px solid var(--line); border-radius:10px; }
+  table { border-collapse:collapse; width:100%; font-size:13px; line-height:1.5; background:var(--panel); }
+  th, td { text-align:left; vertical-align:top; padding:10px 12px; border-bottom:1px solid var(--line); }
+  th { background:var(--panel-2); color:var(--text); font-weight:600; position:sticky; top:0; }
+  tr:last-child td { border-bottom:0; }
+  td:first-child { color:var(--text); }
+  tbody tr:hover td { background:#fafbff; }
+  table.wide { min-width:1250px; }
+  table.wide td { min-width:170px; }
+  .gallery { display:grid; grid-template-columns:repeat(auto-fill, minmax(250px, 1fr)); gap:14px; margin-top:12px; }
+  figure { margin:0; background:var(--panel); border:1px solid var(--line); border-radius:10px; overflow:hidden; }
+  figure img { display:block; width:100%; height:170px; object-fit:cover; object-position:top;
+    border-bottom:1px solid var(--line); transition:opacity .15s; }
+  figure a:hover img { opacity:.85; }
+  figcaption { padding:8px 12px 10px; font-size:12.5px; display:flex; flex-direction:column; gap:2px; }
+  figcaption span { color:var(--muted); }
+  footer { color:var(--muted); font-size:12px; margin-top:32px; }
+  @media (max-width:700px) { .page { padding:24px 16px 60px; } .intro, .card { padding:18px; } .hero h1 { font-size:25px; } }
+</style>
+</head>
+<body>
+<div class="page">
+  <header class="hero">
+    <div class="eyebrow">Organizer · <a href="../research.html">Research</a> · notes</div>
+    <h1>03 · Competitors</h1>
+    
+  </header>
+  <nav class="toc" aria-label="Sections"><a href="#1-hard-same-product-same-audience-our-market">1. Hard</a><a href="#2-soft-different-product-same-core-task">2. Soft</a><a href="#3-aspirational-benchmarks-that-solve-the-task-most-clearly">3. Aspirational</a><a href="#summary-what-to-take-into-our-design">Summary</a><a href="#sources-december-2026">Sources (December 2026)</a></nav>
+  <div class="intro"><p><strong>Key task from the brief:</strong> track time on a project → turn it into an invoice → send it → see when it's paid.
+<strong>Market:</strong> the brief hasn't chosen first markets yet (see CLAUDE.md §8). For this analysis, "our market" means <strong>international, English-speaking freelancers and small teams of 2–10</strong>, with an EU/US lean.
+<strong>Method:</strong> desk research on public pages, help centres and review sites, December 2026. Prices and plan limits change often, so check them on the vendors' pricing pages before quoting them.</p>
+<p>"🔓 Open without login" lists what can be studied <strong>without an account</strong>: public demo, pricing, help centre, templates, hosted pages. "🔒" lists what needs signup or a trial.</p></div>
+  <section class="card"><h2 id="1-hard-same-product-same-audience-our-market">1. HARD: same product, same audience, our market</h2>
+<p>All-in-one tools for freelancers and small teams where time tracking, invoices, clients and documents live together.</p>
+<h3 id="bonsai-hellobonsaicom">Bonsai (hellobonsai.com)</h3>
+<ul>
+<li><strong>Why HARD:</strong> The closest match to our scope. It has time tracking, invoices, proposals and contracts, a client CRM and a client portal for freelancers and small agencies, and it markets itself as "all-in-one for freelancers".</li>
+<li><strong>What to study:</strong><ul>
+<li>How time entries are attached to an invoice ("attach time entries"), and how billable/non-billable is split.</li>
+<li>How timesheets and timesheet reminders are set up.</li>
+<li>The pricing gate: invoicing isn't on the cheapest plan, which is a pain point we can win on because our v1 is free.</li>
+<li>Onboarding from signup to the first invoice.</li>
+</ul>
+</li>
+<li><strong>🔓 Open without login:</strong> pricing page with a feature matrix, marketing pages per feature, a large library of free invoice and contract templates, help centre.</li>
+<li><strong>🔒</strong> The app itself (free trial).</li>
+</ul>
+<h3 id="harvest-getharvestcom">Harvest (getharvest.com)</h3>
+<ul>
+<li><strong>Why HARD:</strong> The classic "time → invoice" tool for freelancers and small teams. Invoicing comes with every plan, including a free plan (1 seat, 2 projects).</li>
+<li><strong>What to study:</strong><ul>
+<li><strong>The reference flow:</strong> pick a client, a period and which work to bill → hours become line items with rates and totals → review the draft → send.</li>
+<li>How it prevents double billing.</li>
+<li>Project budgets and their warnings.</li>
+<li>The weekly timesheet and team approvals.</li>
+<li>Reports that answer "how many hours did we spend on this?".</li>
+</ul>
+</li>
+<li><strong>🔓 Open without login:</strong> pricing, many feature and landing pages describing the invoice flow (e.g. /time-tracking/create-invoice-from-time-tracking), help centre with screenshots of every step.</li>
+<li><strong>🔒</strong> The app itself (free plan or 30-day trial).</li>
+</ul>
+<h3 id="moxie-withmoxiecom-formerly-hectic">Moxie (withmoxie.com, formerly Hectic)</h3>
+<ul>
+<li><strong>Why HARD:</strong> Freelancer-first, with an emphasis on design. Covers time tracking, invoices, proposals → contracts with e-signature, a client portal and expenses. Small teams, with a cap on users on the lower plans.</li>
+<li><strong>What to study:</strong><ul>
+<li>How a client record ties projects, contracts, invoices and files together. This is our "where's that contract?" problem.</li>
+<li>Its tone and visual friendliness for freelancers.</li>
+<li><strong>Weak spot to beat:</strong> reviewers note that tracked hours don't flow cleanly into invoice line items.</li>
+</ul>
+</li>
+<li><strong>🔓 Open without login:</strong> product and feature pages, pricing, help docs, App Store screenshots.</li>
+<li><strong>🔒</strong> The app itself (trial).</li>
+</ul>
+<h3 id="plutio-plutiocom">Plutio (plutio.com)</h3>
+<ul>
+<li><strong>Why HARD:</strong> An all-in-one for freelancers and small teams covering projects/tasks, time tracking, proposals, contracts, invoices, CRM and client portal. It competes directly with Bonsai, HoneyBook and Dubsado.</li>
+<li><strong>What to study:</strong><ul>
+<li>The "log hours to a task → one click to invoice" claim.</li>
+<li>Task budgets.</li>
+<li><strong>Anti-pattern:</strong> a wide feature surface that reviewers find heavy to set up. This is the opposite of our "minutes, not hours".</li>
+<li>How the cheaper tier gates invoicing out.</li>
+</ul>
+</li>
+<li><strong>🔓 Open without login:</strong> pricing with a per-plan matrix, solutions pages comparing it with competitors, help centre.</li>
+<li><strong>🔒</strong> The app itself (7-day trial).</li>
+</ul>
+<h3 id="freshbooks-freshbookscom">FreshBooks (freshbooks.com)</h3>
+<ul>
+<li><strong>Why HARD:</strong> Invoicing-first software for freelancers and small service businesses, with built-in time tracking, projects, client management, payments and reminders. Strong in the US, UK and Canada.</li>
+<li><strong>What to study:</strong><ul>
+<li>The invoice editor and its preview.</li>
+<li>Invoice statuses (sent/viewed/paid/overdue) and automatic late-payment reminders.</li>
+<li>The client view of the invoice and online payment.</li>
+<li>Adding tracked time to an invoice.</li>
+<li>Multi-currency and tax settings.</li>
+</ul>
+</li>
+<li><strong>🔓 Open without login:</strong> pricing, feature pages, free invoice templates and generator, large help centre with screenshots.</li>
+<li><strong>🔒</strong> The app itself (trial).</li>
+</ul></section><section class="card"><h2 id="2-soft-different-product-same-core-task">2. SOFT: different product, same core task</h2>
+<p>The user can get "time → invoice" done here, but the product is built around something else: a time tracker, accounting, payments, or a spreadsheet.</p>
+<h3 id="toggl-track-togglcomtrack">Toggl Track (toggl.com/track)</h3>
+<ul>
+<li><strong>Why SOFT:</strong> Time tracking first. Invoicing is secondary and built from report data (Reports → Export → Create invoice). Many freelancers use Toggl and then invoice elsewhere.</li>
+<li><strong>What to study:</strong><ul>
+<li><strong>The best-in-class timer:</strong> one-click start, desktop and browser extension, idle detection, reminders.</li>
+<li>Report filters.</li>
+<li>How invoice creation from a filtered report works and what it lacks (edits don't persist between invoices).</li>
+<li>Protection against billing time twice.</li>
+</ul>
+</li>
+<li><strong>🔓 Open without login:</strong> pricing, feature pages (/product/invoicing-project-expenses), detailed help centre ("Creating invoices in Toggl Track").</li>
+<li><strong>🔒</strong> The app (free plan available).</li>
+</ul>
+<h3 id="clockify-clockifyme">Clockify (clockify.me)</h3>
+<ul>
+<li><strong>Why SOFT:</strong> A free-first time tracker for teams. Invoices are an add-on on paid plans (Standard and up): import uninvoiced billable hours and expenses by client, project and date range.</li>
+<li><strong>What to study:</strong><ul>
+<li><strong>The "import tracked time" step</strong> inside the invoice: select projects and a period, then click Import. This is a direct analogue of our core flow.</li>
+<li>Marking entries as invoiced or uninvoiced.</li>
+<li>Team timesheets and approvals.</li>
+<li>Roles that hide rates from members.</li>
+</ul>
+</li>
+<li><strong>🔓 Open without login:</strong> pricing and paid-features matrix, very detailed help centre with step-by-step screenshots (/help/invoices/create-invoice).</li>
+<li><strong>🔒</strong> The app (generous free plan; invoicing needs a paid plan).</li>
+</ul>
+<h3 id="quickbooks-online-xero">QuickBooks Online / Xero</h3>
+<ul>
+<li><strong>Why SOFT:</strong> Accounting software. Invoices and basic time tracking are part of bookkeeping, not of running the work. Freelancers often end up here because of their accountant.</li>
+<li><strong>What to study:</strong><ul>
+<li>Invoice legal fields, tax/VAT handling, numbering and multi-currency (what accountants expect from an invoice).</li>
+<li>Payment reconciliation.</li>
+<li><strong>Anti-pattern:</strong> too much accounting vocabulary for a freelancer who just wants to bill hours.</li>
+</ul>
+</li>
+<li><strong>🔓 Open without login:</strong> pricing, feature pages, help centres, <strong>interactive test/demo companies</strong> (Xero demo company and QuickBooks test drive; verify they're still open without signup).</li>
+<li><strong>🔒</strong> A real account.</li>
+</ul>
+<h3 id="wave-waveappscom">Wave (waveapps.com)</h3>
+<ul>
+<li><strong>Why SOFT:</strong> Free invoicing and accounting for micro-businesses (US/Canada). It covers the "get paid" half but has no time tracking.</li>
+<li><strong>What to study:</strong><ul>
+<li><strong>A free model similar to our v1:</strong> what's free and what's monetized (payments).</li>
+<li>Invoice creation speed.</li>
+<li>Recurring invoices and reminders.</li>
+<li>The client-facing payment page.</li>
+</ul>
+</li>
+<li><strong>🔓 Open without login:</strong> pricing, feature pages, help centre, free invoice templates.</li>
+<li><strong>🔒</strong> The app (free account).</li>
+</ul>
+<h3 id="google-sheetsdocs-manual-invoice-templates">Google Sheets/Docs + manual invoice templates</h3>
+<ul>
+<li><strong>Why SOFT:</strong> <strong>The status quo we're really replacing.</strong> A spreadsheet of hours, a Docs or Word invoice template, a "Contracts" folder in Drive and email reminders by hand.</li>
+<li><strong>What to study:</strong><ul>
+<li>What freelancers keep in their sheets: columns, rate formulas, "paid?" column.</li>
+<li>Which templates they download.</li>
+<li>What breaks: copy-paste errors, forgotten unbilled hours, no record of what was sent.</li>
+<li>Migration path: CSV import of time entries and clients.</li>
+</ul>
+</li>
+<li><strong>🔓 Open without login:</strong> the template galleries (Google, Microsoft, Canva), plus public forum threads (Reddit r/freelance) about these workflows.</li>
+</ul></section><section class="card"><h2 id="3-aspirational-benchmarks-that-solve-the-task-most-clearly">3. ASPIRATIONAL: benchmarks that solve the task most clearly</h2>
+<p>Not necessarily competitors. Products that are the clearest examples of a part of our flow or of the style the brief chose (friendly SaaS, Stripe-like).</p>
+<h3 id="stripe-invoicing-dashboard-usie">Stripe (Invoicing + Dashboard), US/IE</h3>
+<ul>
+<li><strong>Why ASPIRATIONAL:</strong> The brief's style reference. It sets the bar for clear money UX.</li>
+<li><strong>What to study:</strong><ul>
+<li>The invoice editor with a live preview beside it.</li>
+<li>The hosted invoice page and the payer's experience.</li>
+<li>Status badges and timelines (draft → open → paid / past due).</li>
+<li>Typography for amounts (tabular numerals).</li>
+<li>Tables with filters, empty states, and a calm, trustworthy visual language.</li>
+</ul>
+</li>
+<li><strong>🔓 Open without login:</strong> public docs with many screenshots of the invoice editor, hosted invoice page and statuses (docs.stripe.com/invoicing). Also the public Stripe design site/blog, pricing and changelog.</li>
+<li><strong>🔒</strong> The Dashboard (free account, test mode without verification).</li>
+</ul>
+<h3 id="mercury-mercurycom-us">Mercury (mercury.com), US</h3>
+<ul>
+<li><strong>Why ASPIRATIONAL:</strong> Banking for startups with built-in invoicing ("one invoice, one payment link"). It's the cleanest picture of where money stands: incoming, pending, overdue.</li>
+<li><strong>What to study:</strong><ul>
+<li>Calm finance UI with clear money states.</li>
+<li>The invoice creation form.</li>
+<li>Pairing an invoice with a payment link.</li>
+<li>Reminders.</li>
+<li>A dashboard that answers "what's unpaid?" at a glance.</li>
+</ul>
+</li>
+<li><strong>🔓 Open without login:</strong> <strong>an ungated interactive product demo</strong> (no account needed, per their own blog), the invoicing page, a free invoice generator, public release notes by category.</li>
+<li><strong>🔒</strong> A real account (US company required).</li>
+</ul>
+<h3 id="qonto-qontocom-freu">Qonto (qonto.com), FR/EU</h3>
+<ul>
+<li><strong>Why ASPIRATIONAL (international):</strong> The leading European neobank for freelancers and SMBs. Invoicing is built into the account, and there's a free Invoicing-only account for freelancers. It's ahead on EU e-invoicing (Factur-X, an approved platform for the French reform).</li>
+<li><strong>What to study:</strong><ul>
+<li>Quote → invoice with one click.</li>
+<li>Pro forma drafts shared with clients.</li>
+<li>Automatic tracking of incoming payments.</li>
+<li>Overdue reminders.</li>
+<li><strong>EU invoice compliance and e-invoicing.</strong> This matters if the EU is a first market.</li>
+</ul>
+</li>
+<li><strong>🔓 Open without login:</strong> invoicing and feature pages, a demo video on the migration page, detailed public help centre (multiple countries).</li>
+<li><strong>🔒</strong> A real account.</li>
+</ul>
+<h3 id="linear-linearapp-us">Linear (linear.app), US</h3>
+<ul>
+<li><strong>Why ASPIRATIONAL:</strong> Not about invoices. It's the benchmark for speed and keyboard-first work, which the brief requires (⌘K command palette, hotkeys).</li>
+<li><strong>What to study:</strong><ul>
+<li>The command palette.</li>
+<li>Hotkeys and how they're discovered.</li>
+<li>Optimistic, instant UI.</li>
+<li>Dense but calm lists.</li>
+<li>Creating something in one keystroke, which maps to our "start the timer" and "create invoice".</li>
+</ul>
+</li>
+<li><strong>🔓 Open without login:</strong> the marketing site with product videos, public docs, changelog, and the "Linear Method" essay.</li>
+<li><strong>🔒</strong> The app (free plan).</li>
+</ul>
+<h3 id="timing-timingappcom-de">Timing (timingapp.com), DE</h3>
+<ul>
+<li><strong>Why ASPIRATIONAL (international):</strong> A macOS time tracker that records activity automatically and lets you assign it to projects afterwards. This is the clearest answer to "I forgot to start the timer".</li>
+<li><strong>What to study:</strong><ul>
+<li>Assigning automatically recorded time to projects afterwards (drag and drop, rules).</li>
+<li>The day timeline.</li>
+<li>Turning raw activity into billable entries.</li>
+<li>Ideas for our "forgot the timer" recovery and timesheet.</li>
+</ul>
+</li>
+<li><strong>🔓 Open without login:</strong> website with detailed screenshots and videos, docs, pricing. The app has a free trial download.</li>
+<li><strong>🔒</strong> Full use after the trial.</li>
+</ul></section><section class="card"><h2 id="summary-what-to-take-into-our-design">Summary: what to take into our design</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Topic</th>
+<th>Benchmark</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Time → invoice flow (period + work → line items → review → send)</td>
+<td>Harvest, Clockify "Import"</td>
+</tr>
+<tr>
+<td>Timer, the core of tracking</td>
+<td>Toggl Track, Timing</td>
+</tr>
+<tr>
+<td>Invoice editor + live preview, hosted invoice page</td>
+<td>Stripe</td>
+</tr>
+<tr>
+<td>Money states at a glance (unpaid / overdue)</td>
+<td>Mercury, FreshBooks</td>
+</tr>
+<tr>
+<td>Client record as the hub (projects, invoices, documents)</td>
+<td>Moxie, Bonsai</td>
+</tr>
+<tr>
+<td>Speed and keyboard</td>
+<td>Linear</td>
+</tr>
+<tr>
+<td>EU invoice compliance</td>
+<td>Qonto</td>
+</tr>
+<tr>
+<td><strong>Gaps to win:</strong> invoicing on a free plan (Bonsai/Clockify/Plutio gate it), hours flowing cleanly into line items (Moxie), less setup (Plutio), no accounting jargon (QuickBooks/Xero)</td>
+<td>—</td>
+</tr>
+</tbody>
+</table></div></section><section class="card"><h2 id="sources-december-2026">Sources (December 2026)</h2>
+<ul>
+<li>Bonsai pricing: https://www.hellobonsai.com/pricing · Capterra: https://www.capterra.com/p/238825/Bonsai/</li>
+<li>Harvest free time tracking with invoicing: https://www.getharvest.com/time-tracking/free-time-tracking-with-invoicing · https://www.getharvest.com/time-tracking/create-invoice-from-time-tracking</li>
+<li>Moxie: https://withmoxie.com/product · Millo review: https://millo.co/moxie-app-review · Plutio's comparison (competitor-written): https://www.plutio.com/freelancer-magazine/still-using-moxie</li>
+<li>Plutio pricing: https://plutio.com/pricing · review: https://thedigitalprojectmanager.com/tools/plutio-review/</li>
+<li>Toggl invoices: https://support.toggl.com/en/articles/8282354-creating-invoices-in-toggl-track · https://toggl.com/product/invoicing-project-expenses</li>
+<li>Clockify invoicing: https://clockify.me/help/invoices/create-invoice · https://clockify.me/paid-features</li>
+<li>Mercury invoicing: https://mercury.com/invoicing · ungated demo: https://mercury.com/blog/designing-in-the-open · https://mercury.com/blog/september-2024-product-updates</li>
+<li>Qonto invoicing: https://qonto.com/en-de/invoicing · free Invoicing account: https://support-fr.qonto.com/hc/en-us/articles/33228571902865-What-is-the-free-Qonto-Invoicing-account · demo: https://qonto.com/en/invoicing/invoicing-migration</li>
+<li>FreshBooks, QuickBooks/Xero, Wave, Stripe, Linear and Timing are described from their public sites. <strong>Verify "open without login" claims before a study session</strong>, especially the QuickBooks test drive and the Xero demo company.</li>
+</ul></section>
+  <footer>Generated from <a href="https://github.com/designedbyvitalii-crypto/organizer/blob/main/research/notes/03-competitors.md" target="_blank" rel="noopener">research/notes/03-competitors.md</a>. The Markdown file is the source; this page is a view of it.</footer>
+</div>
+</body>
+</html>

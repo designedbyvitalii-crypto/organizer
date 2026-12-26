@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en" data-root="../../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Organizer — 05 · Benchmark: Control</title>
+<link rel="stylesheet" href="../../_nav/nav.css">
+<script src="../../_nav/tree.js"></script>
+<script src="../../_nav/nav.js"></script>
+<style>
+  :root { --bg:#f6f7f9; --panel:#ffffff; --panel-2:#f3f4f7; --line:#e3e6ec;
+    --text:#1a1f2b; --body:#3a4150; --muted:#6b7385; --accent:#4f5bd5; --accent-soft:#eef0fd; }
+  html { background:var(--bg); scroll-behavior:smooth; }
+  body { margin:0; background:var(--bg); color:var(--text);
+    font:15px/1.6 Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+  .page { max-width:1180px; margin:0 auto; padding:40px 32px 80px; }
+  .hero { padding:8px 0 24px; border-bottom:1px solid var(--line); margin-bottom:20px; }
+  .eyebrow { color:var(--accent); font-size:12px; font-weight:600; letter-spacing:.08em; text-transform:uppercase; }
+  .eyebrow a { color:inherit; text-decoration:none; }
+  .hero h1 { margin:6px 0 10px; font-size:32px; line-height:1.15; letter-spacing:-.02em; }
+  .hero p { color:var(--muted); margin:0; max-width:780px; }
+  .subpages { display:flex; flex-wrap:wrap; gap:6px; margin-top:16px; }
+  .subpages a { font-size:13px; padding:5px 11px; border-radius:8px; background:var(--panel);
+    border:1px solid var(--line); color:var(--text); text-decoration:none; }
+  .subpages a:hover { border-color:var(--accent); color:var(--accent); }
+  .toc { position:sticky; top:0; z-index:5; display:flex; gap:6px; flex-wrap:wrap;
+    padding:12px 0; margin-bottom:4px; background:linear-gradient(var(--bg) 82%, transparent); }
+  .toc a { color:var(--text); text-decoration:none; font-size:13px; padding:6px 12px;
+    border:1px solid var(--line); border-radius:999px; background:var(--panel); }
+  .toc a:hover { border-color:var(--accent); color:var(--accent); }
+  .intro, .card { background:var(--panel); border:1px solid var(--line); border-radius:14px;
+    padding:24px 28px; margin:16px 0; box-shadow:0 1px 2px rgba(20,25,40,.04); }
+  h2 { margin:0 0 14px; font-size:23px; letter-spacing:-.01em; scroll-margin-top:64px; }
+  h3 { margin:28px 0 10px; font-size:17px; scroll-margin-top:64px; }
+  h4 { margin:20px 0 8px; font-size:15px; }
+  p, li { color:var(--body); }
+  li { margin:2px 0; }
+  strong, b { color:var(--text); }
+  a { color:var(--accent); text-underline-offset:2px; }
+  a:hover { color:#3640b0; }
+  code { background:var(--panel-2); border:1px solid var(--line); border-radius:5px; padding:1px 5px; font-size:.9em; }
+  hr { border:0; border-top:1px solid var(--line); margin:20px 0; }
+  .table-wrap { overflow-x:auto; margin:12px 0 4px; border:1px solid var(--line); border-radius:10px; }
+  table { border-collapse:collapse; width:100%; font-size:13px; line-height:1.5; background:var(--panel); }
+  th, td { text-align:left; vertical-align:top; padding:10px 12px; border-bottom:1px solid var(--line); }
+  th { background:var(--panel-2); color:var(--text); font-weight:600; position:sticky; top:0; }
+  tr:last-child td { border-bottom:0; }
+  td:first-child { color:var(--text); }
+  tbody tr:hover td { background:#fafbff; }
+  table.wide { min-width:1250px; }
+  table.wide td { min-width:170px; }
+  .gallery { display:grid; grid-template-columns:repeat(auto-fill, minmax(250px, 1fr)); gap:14px; margin-top:12px; }
+  figure { margin:0; background:var(--panel); border:1px solid var(--line); border-radius:10px; overflow:hidden; }
+  figure img { display:block; width:100%; height:170px; object-fit:cover; object-position:top;
+    border-bottom:1px solid var(--line); transition:opacity .15s; }
+  figure a:hover img { opacity:.85; }
+  figcaption { padding:8px 12px 10px; font-size:12.5px; display:flex; flex-direction:column; gap:2px; }
+  figcaption span { color:var(--muted); }
+  footer { color:var(--muted); font-size:12px; margin-top:32px; }
+  @media (max-width:700px) { .page { padding:24px 16px 60px; } .intro, .card { padding:18px; } .hero h1 { font-size:25px; } }
+</style>
+</head>
+<body>
+<div class="page">
+  <header class="hero">
+    <div class="eyebrow">Organizer · <a href="../research.html">Research</a> · notes</div>
+    <h1>05 · Benchmark: Control</h1>
+    
+  </header>
+  <nav class="toc" aria-label="Sections"><a href="#the-dimension-control-are-unbilled-unpaid-and-budget-visible-right-away">The dimension</a><a href="#1-criteria-scale-15">1. Criteria (scale 1–5)</a><a href="#2-benchmarks-the-best-at-control-in-their-niche">2. Benchmarks</a><a href="#3-scores">3. Scores</a><a href="#three-mechanisms-worth-carrying-into-our-mvp">Three mechanisms worth carrying into our MVP</a><a href="#one-mechanism-that-wont-work-ynabs-manual-give-every-dollar-a-job-ritual">One mechanism that won&#x27;t work</a></nav>
+  <div class="intro"><p><strong>Input:</strong> the matrix from <a href="04-matrix.html">04-matrix.md</a>.
+<strong>What matters most to the audience (CLAUDE.md):</strong> <strong>control</strong> and less admin.
+<strong>Collected:</strong> 2026-12-21, from public pages, help centres and reviews. Sources are in brackets.</p></div>
+  <section class="card"><h2 id="the-dimension-control-are-unbilled-unpaid-and-budget-visible-right-away">The dimension: <strong>Control: are unbilled, unpaid and budget visible right away?</strong></h2>
+<p>This is axis 3 of the matrix, and the market's weakest. In none of the five products is control on the first screen: Toggl and Clockify open on the timer, Stripe on general analytics, and Harvest and Bonsai only <em>claim</em> a dashboard.</p>
+<p><strong>What exactly the person can't see:</strong> right after login, the freelancer can't see on one screen how many hours they've worked but not yet billed, how much billed money is still unpaid or overdue, and which project is about to blow its budget. To find out, they have to go through separate tabs, reports and filters.</p></section><section class="card"><h2 id="1-criteria-scale-15">1. Criteria (scale 1–5)</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>#</th>
+<th>Criterion</th>
+<th>1 =</th>
+<th>5 =</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>C1</td>
+<td><strong>Glanceability:</strong> the key answers are on the first screen with no clicks</td>
+<td>You have to go to separate reports or tabs</td>
+<td>All the key numbers are on the first screen, readable in about 5 seconds</td>
+</tr>
+<tr>
+<td>C2</td>
+<td><strong>Unbilled work:</strong> money or hours earned but not yet billed are visible</td>
+<td>There's no such concept</td>
+<td>"Ready to bill" amount per client/project, always up to date</td>
+</tr>
+<tr>
+<td>C3</td>
+<td><strong>Unpaid and overdue:</strong> who owes what, how much, and how late</td>
+<td>Just a list of invoices</td>
+<td>Totals + aging (how overdue) + by client, with filters</td>
+</tr>
+<tr>
+<td>C4</td>
+<td><strong>Early warning:</strong> a signal <em>before</em> the problem (budget, due date)</td>
+<td>Only after the fact</td>
+<td>Thresholds and forecasts ("budget runs out on…", "due in 3 days")</td>
+</tr>
+<tr>
+<td>C5</td>
+<td><strong>Signal → action:</strong> from the number to the fix</td>
+<td>The action is somewhere else in the app</td>
+<td>One click from the signal: "Create invoice", "Send reminder"</td>
+</tr>
+<tr>
+<td>C6</td>
+<td><strong>Trust in the number:</strong> status comes from real events, and you can drill down to the source</td>
+<td>Statuses are set by hand, no drill-down</td>
+<td>Status changes itself (payment matched, time locked), and every number opens to the entries behind it</td>
+</tr>
+<tr>
+<td>C7</td>
+<td><strong>Proactive push:</strong> the product tells you or the client without you opening it</td>
+<td>Nothing</td>
+<td>Automatic reminders to the client + alerts or digests to the owner</td>
+</tr>
+<tr>
+<td>C8</td>
+<td><strong>Effort to keep the picture true</strong> (the inverse of admin)</td>
+<td>It requires a daily manual ritual</td>
+<td>Stays correct with no upkeep</td>
+</tr>
+</tbody>
+</table></div>
+<p>C8 is included because the brief puts control <strong>and less admin</strong> together. Control that requires a lot of manual work doesn't fit.</p></section><section class="card"><h2 id="2-benchmarks-the-best-at-control-in-their-niche">2. Benchmarks: the best at control in their niche</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Product</th>
+<th>Niche</th>
+<th>Why it's here</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Productive.io</strong></td>
+<td>Agency management</td>
+<td>Budget burn and "ready to bill" on every budget, with an invoice straight from the budget</td>
+</tr>
+<tr>
+<td><strong>Xero</strong></td>
+<td>SMB accounting</td>
+<td>The dashboard shows "who owes you" + a cash flow forecast, and paid status comes from the bank</td>
+</tr>
+<tr>
+<td><strong>Stripe Invoicing / Billing</strong></td>
+<td>Payments</td>
+<td>The reference for receivables: aging buckets, badges, automatic matching of payments</td>
+</tr>
+<tr>
+<td><strong>Mercury</strong></td>
+<td>Business banking</td>
+<td>"Who owes you what" at a glance, a reminder schedule, auto-matching incoming payments to invoices</td>
+</tr>
+<tr>
+<td><strong>YNAB</strong></td>
+<td>Personal budgeting</td>
+<td>The reference for a glanceable state: one number at the top + red/yellow/green on every category</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="material">Material</h3>
+<p><strong>Productive.io</strong></p>
+<ul>
+<li>Budgets track every hour and cost "as work happens". There's a warning "before you go over" and a "heads-up when a budget is running low". A cap can stop time logging at the limit. [<a href="https://productive.io/budgeting/" target="_blank" rel="noopener">productive.io/budgeting</a> · <a href="https://help.productive.io/en/articles/6068107-setting-up-automated-time-warnings-for-budgets" target="_blank" rel="noopener">help: time warnings</a> · <a href="https://help.productive.io/en/articles/12570473-budget-overrun-limitations-disable-time-tracking-at-the-service-limit" target="_blank" rel="noopener">help: overrun limitations</a>]</li>
+<li>"See what's ready to bill and what's already invoiced on every budget". "Invoice Straight From the Budget": by work done, a fixed amount or a percentage. Invoices can be created automatically, triggered by budget status. [<a href="https://productive.io/billing/" target="_blank" rel="noopener">productive.io/billing</a> · <a href="https://help.productive.io/en/articles/18523502-automating-invoice-creation-triggered-by-budget-status" target="_blank" rel="noopener">help: automate by budget status</a>]</li>
+<li>Forecasts "when a budget could run out of money". Answers are "linked to the report behind each number". [<a href="https://productive.io/forecasting/" target="_blank" rel="noopener">productive.io/forecasting</a>]</li>
+<li>Pulse reports go to Slack. Payments are recorded on the invoice, and there are payment reminders. [<a href="https://help.productive.io/en/articles/6065837-sending-pulse-reports-to-slack" target="_blank" rel="noopener">help: Pulse to Slack</a> · <a href="https://help.productive.io/en/articles/2179635-recording-invoice-payments" target="_blank" rel="noopener">help: recording payments</a> · <a href="https://help.productive.io/en/articles/7907557-invoice-payment-reminders-overview" target="_blank" rel="noopener">help: reminders</a>]</li>
+<li><strong>Not verified:</strong> what default dashboards contain, and invoice status names (only article titles were read).</li>
+</ul>
+<p><strong>Xero</strong></p>
+<ul>
+<li>The dashboard "displays your latest figures, including any outstanding invoices and short-term cash flow projections". The forecast runs 30/60/180 days ahead, depending on plan. The business health scorecard includes days sales outstanding. [<a href="https://www.xero.com/us/accounting-software/accounts-receivable/" target="_blank" rel="noopener">xero.com: accounts receivable</a> · <a href="https://www.xero.com/us/accounting-software/dashboard/" target="_blank" rel="noopener">xero.com: dashboard</a>]</li>
+<li>"See all outstanding invoices at a glance", and a per-customer view of who paid and what's outstanding. Reminders go before or after the due date, and Xero "stops sending reminders once payment arrives". There's a push notification when a customer pays. [<a href="https://www.xero.com/us/accounting-software/send-invoices/" target="_blank" rel="noopener">xero.com: send invoices</a>]</li>
+<li>Bank reconciliation: "JAX automatically reconciles matches where it's confident… You keep the final say". [<a href="https://www.xero.com/us/accounting-software/" target="_blank" rel="noopener">xero.com</a>]</li>
+<li>Projects: budget vs actual, "what needs to be invoiced", Create Invoice from the project. <strong>Established plan only.</strong> [<a href="https://www.xero.com/us/accounting-software/track-projects/" target="_blank" rel="noopener">xero.com: track projects</a>]</li>
+<li><strong>Not verified:</strong> dashboard tiles and aging (the Xero Central help pages returned empty).</li>
+</ul>
+<p><strong>Stripe Invoicing / Billing</strong></p>
+<ul>
+<li>AR aging buckets: not yet due, 1–30, 31–60, 61–90, 91–120 and 120+ days, in Billing overview → Collections. You can drill down by customer, invoice or bucket. [<a href="https://docs.stripe.com/revenue-recognition/reports/accounts-receivable-aging" target="_blank" rel="noopener">docs: AR aging</a>]</li>
+<li>The Invoices list has tabs and filter chips, and "Past due" / "Retrying" badges. Statuses: draft, open, paid, void, uncollectible. Payment moves an invoice to paid automatically. [<a href="https://docs.stripe.com/invoicing/dashboard/manage-invoices" target="_blank" rel="noopener">docs: manage invoices</a> · <a href="https://docs.stripe.com/invoicing/overview" target="_blank" rel="noopener">docs: overview</a>]</li>
+<li>Reminders before, on or after the due date. [<a href="https://docs.stripe.com/invoicing/automatic-collection" target="_blank" rel="noopener">docs: automatic collection</a>]</li>
+<li>Each customer gets a virtual bank account, and bank transfers are matched automatically by memo, then by amount. [<a href="https://docs.stripe.com/invoicing/bank-transfer" target="_blank" rel="noopener">docs: bank transfer</a>]</li>
+<li>On an invoice: Send invoice (resend), Charge customer, and Change status (paid/void/uncollectible). [<a href="https://docs.stripe.com/invoicing/send-email" target="_blank" rel="noopener">docs: send email</a> · <a href="https://docs.stripe.com/invoicing/overview" target="_blank" rel="noopener">docs: overview</a>]</li>
+<li><strong>Not found:</strong> an email to the owner about overdue invoices (webhooks only). Home is general analytics. [<a href="https://docs.stripe.com/dashboard/basics" target="_blank" rel="noopener">docs: Dashboard basics</a>]</li>
+</ul>
+<p><strong>Mercury</strong></p>
+<ul>
+<li>"A clear view of all available funds and money in and out, in one snapshot". [<a href="https://mercury.com/" target="_blank" rel="noopener">mercury.com</a>]</li>
+<li>"With a quick snapshot, you can view who owes you what, filter by status, and take action from there". There's a one-click reminder, and "incoming payments are matched to the right invoices automatically". Payments received outside Mercury are marked paid by hand. [<a href="https://mercury.com/invoicing" target="_blank" rel="noopener">mercury.com/invoicing</a>]</li>
+<li>Filters: due date, status, customer, number, amount. Customer profiles show the latest payment. [<a href="https://mercury.com/blog/inside-mercury/april-2025-product-updates" target="_blank" rel="noopener">April 2025 updates</a>]</li>
+<li>Automatic client reminders 7 days and 1 day before, and 1 day and 7 days after the due date, "as long as the invoice is still active and unpaid" (Feb 2026). [<a href="https://mercury.com/releases?category=Invoicing" target="_blank" rel="noopener">mercury.com/releases: Invoicing</a>]</li>
+<li><strong>Not verified:</strong> what the dashboard looks like, aging, and alerts to the owner (the support articles returned 403).</li>
+</ul>
+<p><strong>YNAB</strong></p>
+<ul>
+<li><strong>Colours in the plan:</strong> red = cash overspending, "immediate action". Yellow = underfunded (the target or upcoming payment isn't covered by its due date). Green = funded. The "Overspent" focused-view button is itself coloured red or yellow. [<a href="https://support.ynab.com/en_us/colors-and-icons-in-your-plan-HJQv_XHko.md" target="_blank" rel="noopener">support: Colors and Icons</a> · <a href="https://support.ynab.com/en_us/underfunded-a-guide-BJwPhQO09" target="_blank" rel="noopener">support: Underfunded</a> · <a href="https://support.ynab.com/en_us/focused-views-a-guide-BksnNYqLh.md" target="_blank" rel="noopener">support: Focused Views</a>]</li>
+<li>Ready to Assign is the one number at the top (money that hasn't been given a job yet). Targets calculate how much is needed by a date, and progress bars are colour-coded. [<a href="https://support.ynab.com/en_us/getting-started-ynab-basics-and-key-terms-BJCaIHaTZe.md" target="_blank" rel="noopener">support: Basics</a> · <a href="https://www.ynab.com/features/goal-tracking" target="_blank" rel="noopener">ynab.com: goal tracking</a> · <a href="https://support.ynab.com/en_us/progress-bars-a-guide-SkDEhot09.md" target="_blank" rel="noopener">support: Progress Bars</a>]</li>
+<li>Overspending is fixed by moving money between categories. [<a href="https://support.ynab.com/en_us/overspending-in-ynab-a-guide-ryWoxEyi.md" target="_blank" rel="noopener">support: Overspending</a>]</li>
+<li><strong>The main criticism:</strong> manual work. Categorizing every transaction and assigning money every month is "time-consuming to maintain". [<a href="https://financebuzz.com/ynab-review" target="_blank" rel="noopener">FinanceBuzz</a> · <a href="https://collegeinfogeek.com/ynab-review/" target="_blank" rel="noopener">CollegeInfoGeek</a> · <a href="https://www.capterra.com/p/234230/You-Need-A-Budget/reviews" target="_blank" rel="noopener">Capterra reviews</a>]</li>
+</ul></section><section class="card"><h2 id="3-scores">3. Scores</h2>
+<p>Scores are based on public material. "~" means the cell is <strong>partly unverified</strong> because the help page or the app was unavailable. For YNAB, "(analog)" means the criterion is scored on its equivalent: Ready to Assign stands in for "unbilled", and overspent/underfunded stand in for "overdue".</p>
+<div class="table-wrap"><table class="wide">
+<thead>
+<tr>
+<th>Criterion</th>
+<th>Productive.io</th>
+<th>Xero</th>
+<th>Stripe</th>
+<th>Mercury</th>
+<th>YNAB</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>C1 Glanceability</td>
+<td>3~ (budget health per client is promised; default dashboards not verified) [<a href="https://productive.io/" target="_blank" rel="noopener">home</a>]</td>
+<td>4 (outstanding invoices + cash flow forecast on the dashboard) [<a href="https://www.xero.com/us/accounting-software/accounts-receivable/" target="_blank" rel="noopener">AR</a>]</td>
+<td>2 (Home is general analytics; aging is in Billing overview → Collections) [<a href="https://docs.stripe.com/dashboard/basics" target="_blank" rel="noopener">basics</a> · <a href="https://docs.stripe.com/revenue-recognition/reports/accounts-receivable-aging" target="_blank" rel="noopener">aging</a>]</td>
+<td>3~ ("one snapshot" of money and who owes; the screen itself not verified) [<a href="https://mercury.com/" target="_blank" rel="noopener">home</a> · <a href="https://mercury.com/invoicing" target="_blank" rel="noopener">invoicing</a>]</td>
+<td><strong>5</strong> (Ready to Assign at the top + colour on every category) [<a href="https://support.ynab.com/en_us/colors-and-icons-in-your-plan-HJQv_XHko.md" target="_blank" rel="noopener">colors</a>]</td>
+</tr>
+<tr>
+<td>C2 Unbilled work</td>
+<td><strong>5</strong> ("ready to bill vs invoiced" on every budget) [<a href="https://productive.io/billing/" target="_blank" rel="noopener">billing</a>]</td>
+<td>3 ("what needs to be invoiced" in Projects, Established plan only) [<a href="https://www.xero.com/us/accounting-software/track-projects/" target="_blank" rel="noopener">projects</a>]</td>
+<td>1 (no time or unbilled work)</td>
+<td>1 (no time or unbilled work)</td>
+<td>4 (analog: Ready to Assign, money "without a job") [<a href="https://support.ynab.com/en_us/getting-started-ynab-basics-and-key-terms-BJCaIHaTZe.md" target="_blank" rel="noopener">basics</a>]</td>
+</tr>
+<tr>
+<td>C3 Unpaid and overdue</td>
+<td>3~ (overdue via reports and AI; statuses not verified) [<a href="https://productive.io/billing/" target="_blank" rel="noopener">billing</a>]</td>
+<td>4 (outstanding at a glance, per client, DSO; aging not found) [<a href="https://www.xero.com/us/accounting-software/send-invoices/" target="_blank" rel="noopener">invoices</a> · <a href="https://www.xero.com/us/accounting-software/dashboard/" target="_blank" rel="noopener">dashboard</a>]</td>
+<td><strong>5</strong> (6 aging buckets, drill-down by client/bucket, Past due badges) [<a href="https://docs.stripe.com/revenue-recognition/reports/accounts-receivable-aging" target="_blank" rel="noopener">aging</a> · <a href="https://docs.stripe.com/invoicing/dashboard/manage-invoices" target="_blank" rel="noopener">manage</a>]</td>
+<td>4 ("who owes you what", filters by status, due date and customer) [<a href="https://mercury.com/invoicing" target="_blank" rel="noopener">invoicing</a> · <a href="https://mercury.com/blog/inside-mercury/april-2025-product-updates" target="_blank" rel="noopener">Apr 2025</a>]</td>
+<td>5 (analog: red = overspent, yellow = underfunded) [<a href="https://support.ynab.com/en_us/colors-and-icons-in-your-plan-HJQv_XHko.md" target="_blank" rel="noopener">colors</a>]</td>
+</tr>
+<tr>
+<td>C4 Early warning</td>
+<td><strong>5</strong> (warning before going over, "running low", run-out forecast, time-logging cap) [<a href="https://productive.io/budgeting/" target="_blank" rel="noopener">budgeting</a> · <a href="https://productive.io/forecasting/" target="_blank" rel="noopener">forecasting</a>]</td>
+<td>4 (30–180 day cash forecast, budget vs actual, reminders before the due date) [<a href="https://www.xero.com/us/accounting-software/dashboard/" target="_blank" rel="noopener">dashboard</a> · <a href="https://www.xero.com/us/accounting-software/track-projects/" target="_blank" rel="noopener">projects</a>]</td>
+<td>4 (reminders before, on and after the due date, Smart Retries) [<a href="https://docs.stripe.com/invoicing/automatic-collection" target="_blank" rel="noopener">collection</a>]</td>
+<td>3 (schedule −7/−1/+1/+7 days for the client; nothing found for the owner) [<a href="https://mercury.com/releases?category=Invoicing" target="_blank" rel="noopener">releases</a>]</td>
+<td>4 (yellow underfunded <em>before</em> the due date; targets calculate what's needed) [<a href="https://support.ynab.com/en_us/underfunded-a-guide-BJwPhQO09" target="_blank" rel="noopener">underfunded</a>]</td>
+</tr>
+<tr>
+<td>C5 Signal → action</td>
+<td><strong>5</strong> (invoice straight from the budget; automatic by budget status) [<a href="https://productive.io/budgeting/" target="_blank" rel="noopener">budgeting</a> · <a href="https://help.productive.io/en/articles/18523502-automating-invoice-creation-triggered-by-budget-status" target="_blank" rel="noopener">help</a>]</td>
+<td>3 (Create Invoice from a project; a reminder button on the dashboard not found) [<a href="https://www.xero.com/us/accounting-software/track-projects/" target="_blank" rel="noopener">projects</a>]</td>
+<td>4 (Send invoice / Charge customer / Change status on the invoice) [<a href="https://docs.stripe.com/invoicing/send-email" target="_blank" rel="noopener">send</a>]</td>
+<td>4 (one-click reminder, mark paid, payment link) [<a href="https://mercury.com/invoicing" target="_blank" rel="noopener">invoicing</a>]</td>
+<td>4 (Overspent focused view → move money) [<a href="https://support.ynab.com/en_us/overspending-in-ynab-a-guide-ryWoxEyi.md" target="_blank" rel="noopener">overspending</a>]</td>
+</tr>
+<tr>
+<td>C6 Trust in the number</td>
+<td>4 (every number linked to its report; time entries in the budget; payments recorded by hand) [<a href="https://productive.io/forecasting/" target="_blank" rel="noopener">forecasting</a> · <a href="https://help.productive.io/en/articles/2179635-recording-invoice-payments" target="_blank" rel="noopener">payments</a>]</td>
+<td><strong>5</strong> (bank feed + auto-reconciliation, push "customer paid") [<a href="https://www.xero.com/us/accounting-software/" target="_blank" rel="noopener">xero</a> · <a href="https://www.xero.com/us/accounting-software/send-invoices/" target="_blank" rel="noopener">invoices</a>]</td>
+<td><strong>5</strong> (paid automatically, bank transfers matched by memo or amount) [<a href="https://docs.stripe.com/invoicing/bank-transfer" target="_blank" rel="noopener">bank transfer</a>]</td>
+<td><strong>5</strong> (incoming payments matched to invoices automatically) [<a href="https://mercury.com/invoicing" target="_blank" rel="noopener">invoicing</a>]</td>
+<td>4 (bank import + reconciliation, but categories are manual) [<a href="https://www.ynab.com/features" target="_blank" rel="noopener">features</a>]</td>
+</tr>
+<tr>
+<td>C7 Proactive push</td>
+<td>4 (Pulse reports to Slack, time warnings, reminders to clients) [<a href="https://help.productive.io/en/articles/6065837-sending-pulse-reports-to-slack" target="_blank" rel="noopener">pulse</a>]</td>
+<td>4 (automatic reminders that stop on payment, push about payment) [<a href="https://www.xero.com/us/accounting-software/send-invoices/" target="_blank" rel="noopener">invoices</a>]</td>
+<td>3 (emails to the client; owner gets webhooks only) [<a href="https://docs.stripe.com/invoicing/send-email" target="_blank" rel="noopener">send</a>]</td>
+<td>3 (reminders and receipts to the client; nothing found for the owner) [<a href="https://mercury.com/releases?category=Invoicing" target="_blank" rel="noopener">releases</a>]</td>
+<td>2 (only target reminders) [<a href="https://www.ynab.com/features/goal-tracking" target="_blank" rel="noopener">goal tracking</a>]</td>
+</tr>
+<tr>
+<td>C8 Effort to keep it true</td>
+<td>3 (requires setting up budgets, rate cards and services, an agency tool) [<a href="https://productive.io/pricing/" target="_blank" rel="noopener">pricing</a>]</td>
+<td>3 (reconciliation needs confirming: "you keep the final say") [<a href="https://www.xero.com/us/accounting-software/" target="_blank" rel="noopener">xero</a>]</td>
+<td><strong>5</strong> (everything happens through payment events)</td>
+<td><strong>5</strong> (bank-native, matching is automatic)</td>
+<td><strong>1</strong> (manual categorizing and monthly assigning is the main criticism) [<a href="https://financebuzz.com/ynab-review" target="_blank" rel="noopener">FinanceBuzz</a> · <a href="https://collegeinfogeek.com/ynab-review/" target="_blank" rel="noopener">CollegeInfoGeek</a>]</td>
+</tr>
+<tr>
+<td><strong>Total / 40</strong></td>
+<td><strong>32</strong></td>
+<td><strong>30</strong></td>
+<td><strong>29</strong></td>
+<td><strong>28</strong></td>
+<td><strong>29</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Takeaway:</strong> each one is strong in one part of control:</p>
+<ul>
+<li>Productive: <strong>unbilled work and budgets → action</strong>.</li>
+<li>Stripe and Mercury: <strong>trust in "paid" and aging</strong>.</li>
+<li>YNAB: <strong>glanceability</strong>.</li>
+<li>Xero: a balance across criteria.</li>
+</ul>
+<p>Nobody combines "unbilled + unpaid + budget" on the first screen with no upkeep. That's the space for our MVP.</p></section><section class="card"><h2 id="three-mechanisms-worth-carrying-into-our-mvp">Three mechanisms worth carrying into our MVP</h2>
+<ol>
+<li><strong>"Ready to bill" with a button next to it</strong> (Productive "ready to bill vs invoiced" + "invoice straight from the budget", Toggl "Uninvoiced work").<ul>
+<li>On the dashboard and in the client and project cards: unbilled hours and amount, per client.</li>
+<li>"Create invoice" right next to the number, with the client and period already filled in.</li>
+<li><strong>This covers C2 and C5, and is the shortest path for our key task.</strong></li>
+</ul>
+</li>
+<li><strong>One colour language for "what needs attention"</strong> (YNAB red/yellow/green + "Overspent" focused view, Stripe "Past due" badges).<ul>
+<li>Invoices: overdue = red, due within 3 days = yellow.</li>
+<li>Budgets: 80% = yellow, 100% = red. The 80%/100% thresholds are already in the brief.</li>
+<li>One "Needs attention" filter or counter on the first screen.</li>
+<li><strong>This covers C1 and C4: problems are visible before they become problems.</strong> Colour always comes with a text label (the accessibility rule in CLAUDE.md §7).</li>
+</ul>
+</li>
+<li><strong>A reminder schedule that stops itself, plus aging</strong> (Mercury −7/−1/+1/+7 days, Xero "stops once payment arrives", Stripe aging buckets).<ul>
+<li>The schedule is turned on when the invoice is sent.</li>
+<li>"Paid" comes from the payment (Stripe hosted page) and stops the reminders.</li>
+<li>Unpaid money is grouped as "not yet due / 1–30 / 31–60 / 60+".</li>
+<li><strong>This covers C3, C6 and C7, and removes manual chasing.</strong> In the prototype the events are simulated with mock data.</li>
+</ul>
+</li>
+</ol></section><section class="card"><h2 id="one-mechanism-that-wont-work-ynabs-manual-give-every-dollar-a-job-ritual">One mechanism that won't work: YNAB's manual "give every dollar a job" ritual</h2>
+<p>The literal analogue for us would be making the freelancer regularly distribute every hour by hand to a budget or invoice, confirm categories and "close out" the period. YNAB has the best glanceability because the user keeps the picture correct by hand: categorizing every transaction and assigning money every month. That manual work is exactly the main criticism in reviews ("time-consuming to maintain", "forces you to categorize every single transaction"), and YNAB scores 1 on C8.</p>
+<p>Our brief promises <strong>control and less admin</strong> and "minutes, not hours". So control has to come from data that's already there: time entries, invoice statuses and payment events. It can't rely on a ritual the user has to keep up. We take YNAB's <strong>way of showing it</strong> (one number + colours) and leave out <strong>its upkeep model</strong>.</p></section>
+  <footer>Generated from <a href="https://github.com/designedbyvitalii-crypto/organizer/blob/main/research/notes/05-benchmark.md" target="_blank" rel="noopener">research/notes/05-benchmark.md</a>. The Markdown file is the source; this page is a view of it.</footer>
+</div>
+</body>
+</html>

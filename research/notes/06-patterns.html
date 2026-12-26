@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en" data-root="../../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Organizer — 06 · UX patterns for the key task</title>
+<link rel="stylesheet" href="../../_nav/nav.css">
+<script src="../../_nav/tree.js"></script>
+<script src="../../_nav/nav.js"></script>
+<style>
+  :root { --bg:#f6f7f9; --panel:#ffffff; --panel-2:#f3f4f7; --line:#e3e6ec;
+    --text:#1a1f2b; --body:#3a4150; --muted:#6b7385; --accent:#4f5bd5; --accent-soft:#eef0fd; }
+  html { background:var(--bg); scroll-behavior:smooth; }
+  body { margin:0; background:var(--bg); color:var(--text);
+    font:15px/1.6 Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+  .page { max-width:1180px; margin:0 auto; padding:40px 32px 80px; }
+  .hero { padding:8px 0 24px; border-bottom:1px solid var(--line); margin-bottom:20px; }
+  .eyebrow { color:var(--accent); font-size:12px; font-weight:600; letter-spacing:.08em; text-transform:uppercase; }
+  .eyebrow a { color:inherit; text-decoration:none; }
+  .hero h1 { margin:6px 0 10px; font-size:32px; line-height:1.15; letter-spacing:-.02em; }
+  .hero p { color:var(--muted); margin:0; max-width:780px; }
+  .subpages { display:flex; flex-wrap:wrap; gap:6px; margin-top:16px; }
+  .subpages a { font-size:13px; padding:5px 11px; border-radius:8px; background:var(--panel);
+    border:1px solid var(--line); color:var(--text); text-decoration:none; }
+  .subpages a:hover { border-color:var(--accent); color:var(--accent); }
+  .toc { position:sticky; top:0; z-index:5; display:flex; gap:6px; flex-wrap:wrap;
+    padding:12px 0; margin-bottom:4px; background:linear-gradient(var(--bg) 82%, transparent); }
+  .toc a { color:var(--text); text-decoration:none; font-size:13px; padding:6px 12px;
+    border:1px solid var(--line); border-radius:999px; background:var(--panel); }
+  .toc a:hover { border-color:var(--accent); color:var(--accent); }
+  .intro, .card { background:var(--panel); border:1px solid var(--line); border-radius:14px;
+    padding:24px 28px; margin:16px 0; box-shadow:0 1px 2px rgba(20,25,40,.04); }
+  h2 { margin:0 0 14px; font-size:23px; letter-spacing:-.01em; scroll-margin-top:64px; }
+  h3 { margin:28px 0 10px; font-size:17px; scroll-margin-top:64px; }
+  h4 { margin:20px 0 8px; font-size:15px; }
+  p, li { color:var(--body); }
+  li { margin:2px 0; }
+  strong, b { color:var(--text); }
+  a { color:var(--accent); text-underline-offset:2px; }
+  a:hover { color:#3640b0; }
+  code { background:var(--panel-2); border:1px solid var(--line); border-radius:5px; padding:1px 5px; font-size:.9em; }
+  hr { border:0; border-top:1px solid var(--line); margin:20px 0; }
+  .table-wrap { overflow-x:auto; margin:12px 0 4px; border:1px solid var(--line); border-radius:10px; }
+  table { border-collapse:collapse; width:100%; font-size:13px; line-height:1.5; background:var(--panel); }
+  th, td { text-align:left; vertical-align:top; padding:10px 12px; border-bottom:1px solid var(--line); }
+  th { background:var(--panel-2); color:var(--text); font-weight:600; position:sticky; top:0; }
+  tr:last-child td { border-bottom:0; }
+  td:first-child { color:var(--text); }
+  tbody tr:hover td { background:#fafbff; }
+  table.wide { min-width:1250px; }
+  table.wide td { min-width:170px; }
+  .gallery { display:grid; grid-template-columns:repeat(auto-fill, minmax(250px, 1fr)); gap:14px; margin-top:12px; }
+  figure { margin:0; background:var(--panel); border:1px solid var(--line); border-radius:10px; overflow:hidden; }
+  figure img { display:block; width:100%; height:170px; object-fit:cover; object-position:top;
+    border-bottom:1px solid var(--line); transition:opacity .15s; }
+  figure a:hover img { opacity:.85; }
+  figcaption { padding:8px 12px 10px; font-size:12.5px; display:flex; flex-direction:column; gap:2px; }
+  figcaption span { color:var(--muted); }
+  footer { color:var(--muted); font-size:12px; margin-top:32px; }
+  @media (max-width:700px) { .page { padding:24px 16px 60px; } .intro, .card { padding:18px; } .hero h1 { font-size:25px; } }
+</style>
+</head>
+<body>
+<div class="page">
+  <header class="hero">
+    <div class="eyebrow">Organizer · <a href="../research.html">Research</a> · notes</div>
+    <h1>06 · UX patterns for the key task</h1>
+    
+  </header>
+  <nav class="toc" aria-label="Sections"><a href="#the-key-task-in-one-sentence">The key task in one sentence</a><a href="#five-fundamentally-different-patterns">Five fundamentally different patterns</a><a href="#choice-for-our-context-claudemd">Choice for our context (CLAUDE.md)</a></nav>
+  <div class="intro"><p><strong>Inputs:</strong> CLAUDE.md (brief), <a href="04-matrix.html">04-matrix.md</a>, <a href="05-benchmark.html">05-benchmark.md</a>.</p></div>
+  <section class="card"><h2 id="the-key-task-in-one-sentence">The key task in one sentence</h2>
+<blockquote>
+<p>A freelancer or team lead turns hours tracked on a client's project into an accurate invoice, sends it and knows when it's paid, in minutes, without hunting for hours or retyping them.</p>
+</blockquote></section><section class="card"><h2 id="five-fundamentally-different-patterns">Five fundamentally different patterns</h2>
+<p>The patterns differ in <strong>who starts the invoice</strong> (the person, the system or a rule) and <strong>where the time comes from</strong> (timer, document, activity). They are not variations of one screen.</p>
+<h3 id="1-track-now-assemble-later-pull-at-period-end">1. Track now, assemble later ("pull at period end")</h3>
+<ul>
+<li><strong>How it works:</strong><ul>
+<li>During the period you only track time (timer or timesheet).</li>
+<li>At the end of the period you go to Invoices → New → choose client, period and which billable items to include.</li>
+<li>The system pulls the unbilled entries into a draft, and you review and send it.</li>
+</ul>
+</li>
+<li><strong>Where it's used:</strong> Harvest, Toggl Track ("From client work"), Clockify ("Import time and expenses"), FreshBooks. <a href="04-matrix.html">04-matrix</a></li>
+<li><strong>When it fits:</strong><ul>
+<li>A regular billing rhythm (monthly, bi-weekly).</li>
+<li>Few clients.</li>
+<li>A user who already thinks in "billing day".</li>
+</ul>
+</li>
+<li><strong>When it breaks:</strong><ul>
+<li>Many clients on different cycles.</li>
+<li>The user has to remember to bill, so unbilled hours pile up unnoticed.</li>
+<li>It takes 6–8 steps every time.</li>
+<li>Control ("what haven't I billed?") lives in a separate report, not where the user is working.</li>
+</ul>
+</li>
+</ul>
+<h3 id="2-running-ready-to-bill-ledger-push-continuous">2. Running "ready to bill" ledger (push, continuous)</h3>
+<ul>
+<li><strong>How it works:</strong><ul>
+<li>Every billable entry immediately adds to a running "ready to bill" balance per client and project (hours × rate, budget left).</li>
+<li>The balance is visible on the dashboard and in client and project cards, with "Create invoice" next to it.</li>
+<li>One click produces a draft with the client, period and entries already filled in.</li>
+<li>Invoiced entries leave the ledger and are locked.</li>
+</ul>
+</li>
+<li><strong>Where it's used:</strong><ul>
+<li>Productive.io: "ready to bill vs invoiced" on every budget, invoice straight from the budget.</li>
+<li>Toggl: the "Uninvoiced work" tab with "Create invoice" per client.</li>
+<li><a href="05-benchmark.html">05-benchmark</a></li>
+</ul>
+</li>
+<li><strong>When it fits:</strong><ul>
+<li>Many clients at once.</li>
+<li>Irregular billing.</li>
+<li>The user wants to see what they've earned but not billed at any moment.</li>
+</ul>
+</li>
+<li><strong>When it breaks:</strong><ul>
+<li>Rates aren't set, so the balance shows hours without money and the button produces an empty draft.</li>
+<li>Fixed-price projects, where hours don't equal money (it needs a "budget % / milestone" mode).</li>
+<li>Teams that need approval before billing: the ledger has to separate "approved" from "pending".</li>
+</ul>
+</li>
+</ul>
+<h3 id="3-automatic-billing-cycles-rule-driven">3. Automatic billing cycles (rule-driven)</h3>
+<ul>
+<li><strong>How it works:</strong><ul>
+<li>The user sets a rule once per client, for example "every 1st of the month", "every Friday" or "when budget reaches 50%".</li>
+<li>The system creates the invoice from that period's time itself, as a draft for review or sent automatically.</li>
+<li>The person only handles exceptions.</li>
+</ul>
+</li>
+<li><strong>Where it's used:</strong><ul>
+<li>Upwork hourly contracts: weekly automatic billing from the Work Diary.</li>
+<li>Productive: "Automating invoice creation triggered by budget status".</li>
+<li>Stripe Billing: subscriptions and usage-based billing.</li>
+<li>Recurring invoices in Harvest and Bonsai.</li>
+</ul>
+</li>
+<li><strong>When it fits:</strong><ul>
+<li>Retainers and long contracts with a stable cadence.</li>
+<li>Clean data (rates set, no approval needed).</li>
+<li>Clients who are used to receiving invoices on a schedule.</li>
+</ul>
+</li>
+<li><strong>When it breaks:</strong><ul>
+<li>Ad-hoc projects and the first invoice for a new client.</li>
+<li>Errors in time data go straight out to the client.</li>
+<li>The user loses the sense of control ("what did it send?").</li>
+<li>It needs a lot of setup up front, which doesn't suit a beginner.</li>
+</ul>
+</li>
+</ul>
+<h3 id="4-invoice-first-document-start-from-the-invoice">4. Invoice-first document (start from the invoice)</h3>
+<ul>
+<li><strong>How it works:</strong><ul>
+<li>The user opens a blank invoice like a document and adds line items: service, quantity (hours) and rate.</li>
+<li>The hours are typed in by hand or, optionally, picked from a list of entries.</li>
+<li>Tracking time is a separate, optional activity.</li>
+</ul>
+</li>
+<li><strong>Where it's used:</strong><ul>
+<li>Stripe Invoicing (quantity × price, no time tracking).</li>
+<li>Wave and QuickBooks invoices.</li>
+<li>Invoice generators.</li>
+<li>The "Sheets + Docs template" status quo. <a href="03-competitors.html">03-competitors</a></li>
+</ul>
+</li>
+<li><strong>When it fits:</strong><ul>
+<li>Fixed-price work, one-off services, expenses.</li>
+<li>Users who don't track time.</li>
+<li>The invoice as a legal document comes first.</li>
+</ul>
+</li>
+<li><strong>When it breaks:</strong><ul>
+<li>The link between the work and the bill is lost: hours are retyped, with errors and forgotten entries.</li>
+<li>There's no answer to "how many hours did we spend on this?" and no protection against billing twice.</li>
+<li>It's the exact workflow our brief aims to replace.</li>
+</ul>
+</li>
+</ul>
+<h3 id="5-reconstruct-time-afterwards-passive-capture-review-bill">5. Reconstruct time afterwards (passive capture → review → bill)</h3>
+<ul>
+<li><strong>How it works:</strong><ul>
+<li>There's no timer. Time is captured passively from calendar events, app and document activity, commits or meetings.</li>
+<li>At the end of the day or week the user reviews suggested blocks, assigns them to projects and marks them billable.</li>
+<li>Confirmed time then goes into an invoice through pattern 1 or 2.</li>
+</ul>
+</li>
+<li><strong>Where it's used:</strong><ul>
+<li>Timing (macOS automatic tracking).</li>
+<li>The Clockify Auto tracker.</li>
+<li>Calendar integrations in Toggl.</li>
+<li>Memtime, Rize.</li>
+</ul>
+</li>
+<li><strong>When it fits:</strong><ul>
+<li>People who forget to start the timer.</li>
+<li>Work spread across many short tasks.</li>
+<li>Consultants whose day is driven by meetings.</li>
+</ul>
+</li>
+<li><strong>When it breaks:</strong><ul>
+<li>It needs a desktop agent or integrations (calendar, OS-level access).</li>
+<li>Privacy concerns, especially for teams ("the employer sees all my activity").</li>
+<li>Reviewing suggestions becomes its own chore.</li>
+<li>A pure web product can't see activity outside the browser.</li>
+</ul>
+</li>
+</ul></section><section class="card"><h2 id="choice-for-our-context-claudemd">Choice for our context (CLAUDE.md)</h2>
+<h3 id="best-fit-2-running-ready-to-bill-ledger">Best fit: <strong>2. Running "ready to bill" ledger</strong></h3>
+<ol>
+<li><strong>It closes the market's weakest spot, control.</strong><ul>
+<li>The brief names control as what matters most, and the benchmark (<a href="05-benchmark.html">05</a>) showed nobody keeps unbilled work on the first screen.</li>
+<li>The ledger answers "what haven't I billed?" and "how many hours did we spend?" all the time, not on billing day.</li>
+</ul>
+</li>
+<li><strong>It's the shortest path for our key task.</strong><ul>
+<li>The goal is "minutes, not hours" with &lt; 2 minutes from tracked time to a sent invoice.</li>
+<li>"Create invoice" next to the balance produces a draft that's already filled in. That's 2–3 actions instead of the 6–8 in pattern 1 (<a href="04-matrix.html">04</a>).</li>
+<li>CLAUDE.md §7 already asks for this: "Create invoice" available from the project, the client and the dashboard.</li>
+</ul>
+</li>
+<li><strong>It fits the audience: many clients, solo and teams.</strong><ul>
+<li>Some users work with many clients at once on different cycles. A per-client balance scales better than a single "billing day".</li>
+<li>For teams, the brief's optional approval (off by default) fits in as an "approved / pending" split of the same ledger.</li>
+<li>Rates cascading member → project → client (brief §4) give money in the balance from the very first entry.</li>
+</ul>
+</li>
+</ol>
+<p><strong>Conditions it needs:</strong></p>
+<ul>
+<li>Rates are requested during onboarding, so the balance shows money and not just hours.</li>
+<li>Fixed-price projects show "budget % / amount left" instead of "hours × rate".</li>
+<li>Invoiced entries are locked so they can't be billed twice.</li>
+</ul>
+<h3 id="second-under-a-condition-3-automatic-billing-cycles">Second, under a condition: <strong>3. Automatic billing cycles</strong></h3>
+<p><strong>Condition:</strong> the client has a stable cadence (retainer, monthly contract) and the data is clean: rates are set and approval is off or already done.</p>
+<p>For those clients, the rule "on the 1st, prepare a draft from the ledger" removes even the one click. It builds <strong>on top of</strong> pattern 2 and doesn't replace it.</p>
+<ul>
+<li>In v1 it can only ever be a <strong>draft plus a notification</strong>, never sent automatically. Automatic sending would undermine the user's control.</li>
+<li>Recurring invoices are on the brief's "Later" list, so this is a step after the MVP.</li>
+</ul>
+<h3 id="doesnt-fit-4-invoice-first-document">Doesn't fit: <strong>4. Invoice-first document</strong></h3>
+<ul>
+<li>It breaks the key task at its root. The brief's chain is "track time → invoice", and this pattern reverses it, so hours are retyped by hand.</li>
+<li>It brings back all three questions from the brief: "how many hours did we spend?", "what did I bill?" and the errors of forgotten hours.</li>
+<li>It's essentially the status quo (Sheets + a Docs template) that the product replaces, and what Stripe and Wave do better without time tracking.</li>
+<li>An invoice editor is still needed, but as a <strong>step to review the draft</strong> that the ledger created, not as the entry point.</li>
+</ul>
+<p><em>Note on 5 (reconstruction):</em> it doesn't replace the main flow, but it's a useful later add-on for "forgot to start the timer" (see Timing in <a href="03-competitors.html">03</a>). For a web-first MVP without integrations it can't be built in full, because it needs a desktop agent or calendar integrations.</p></section>
+  <footer>Generated from <a href="https://github.com/designedbyvitalii-crypto/organizer/blob/main/research/notes/06-patterns.md" target="_blank" rel="noopener">research/notes/06-patterns.md</a>. The Markdown file is the source; this page is a view of it.</footer>
+</div>
+</body>
+</html>

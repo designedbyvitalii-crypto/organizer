@@ -1,0 +1,836 @@
+<!DOCTYPE html>
+<html lang="en" data-root="../../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Organizer — Strict review: personas.md and jtbd.md</title>
+<link rel="stylesheet" href="../../_nav/nav.css">
+<script src="../../_nav/tree.js"></script>
+<script src="../../_nav/nav.js"></script>
+<style>
+  :root { --bg:#f6f7f9; --panel:#ffffff; --panel-2:#f3f4f7; --line:#e3e6ec;
+    --text:#1a1f2b; --body:#3a4150; --muted:#6b7385; --accent:#4f5bd5; --accent-soft:#eef0fd; }
+  html { background:var(--bg); scroll-behavior:smooth; }
+  body { margin:0; background:var(--bg); color:var(--text);
+    font:15px/1.6 Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+  .page { max-width:1180px; margin:0 auto; padding:40px 32px 80px; }
+  .hero { padding:8px 0 24px; border-bottom:1px solid var(--line); margin-bottom:20px; }
+  .eyebrow { color:var(--accent); font-size:12px; font-weight:600; letter-spacing:.08em; text-transform:uppercase; }
+  .eyebrow a { color:inherit; text-decoration:none; }
+  .hero h1 { margin:6px 0 10px; font-size:32px; line-height:1.15; letter-spacing:-.02em; }
+  .hero p { color:var(--muted); margin:0; max-width:780px; }
+  .subpages { display:flex; flex-wrap:wrap; gap:6px; margin-top:16px; }
+  .subpages a { font-size:13px; padding:5px 11px; border-radius:8px; background:var(--panel);
+    border:1px solid var(--line); color:var(--text); text-decoration:none; }
+  .subpages a:hover { border-color:var(--accent); color:var(--accent); }
+  .toc { position:sticky; top:0; z-index:5; display:flex; gap:6px; flex-wrap:wrap;
+    padding:12px 0; margin-bottom:4px; background:linear-gradient(var(--bg) 82%, transparent); }
+  .toc a { color:var(--text); text-decoration:none; font-size:13px; padding:6px 12px;
+    border:1px solid var(--line); border-radius:999px; background:var(--panel); }
+  .toc a:hover { border-color:var(--accent); color:var(--accent); }
+  .intro, .card { background:var(--panel); border:1px solid var(--line); border-radius:14px;
+    padding:24px 28px; margin:16px 0; box-shadow:0 1px 2px rgba(20,25,40,.04); }
+  h2 { margin:0 0 14px; font-size:23px; letter-spacing:-.01em; scroll-margin-top:64px; }
+  h3 { margin:28px 0 10px; font-size:17px; scroll-margin-top:64px; }
+  h4 { margin:20px 0 8px; font-size:15px; }
+  p, li { color:var(--body); }
+  li { margin:2px 0; }
+  strong, b { color:var(--text); }
+  a { color:var(--accent); text-underline-offset:2px; }
+  a:hover { color:#3640b0; }
+  code { background:var(--panel-2); border:1px solid var(--line); border-radius:5px; padding:1px 5px; font-size:.9em; }
+  hr { border:0; border-top:1px solid var(--line); margin:20px 0; }
+  .table-wrap { overflow-x:auto; margin:12px 0 4px; border:1px solid var(--line); border-radius:10px; }
+  table { border-collapse:collapse; width:100%; font-size:13px; line-height:1.5; background:var(--panel); }
+  th, td { text-align:left; vertical-align:top; padding:10px 12px; border-bottom:1px solid var(--line); }
+  th { background:var(--panel-2); color:var(--text); font-weight:600; position:sticky; top:0; }
+  tr:last-child td { border-bottom:0; }
+  td:first-child { color:var(--text); }
+  tbody tr:hover td { background:#fafbff; }
+  table.wide { min-width:1250px; }
+  table.wide td { min-width:170px; }
+  .gallery { display:grid; grid-template-columns:repeat(auto-fill, minmax(250px, 1fr)); gap:14px; margin-top:12px; }
+  figure { margin:0; background:var(--panel); border:1px solid var(--line); border-radius:10px; overflow:hidden; }
+  figure img { display:block; width:100%; height:170px; object-fit:cover; object-position:top;
+    border-bottom:1px solid var(--line); transition:opacity .15s; }
+  figure a:hover img { opacity:.85; }
+  figcaption { padding:8px 12px 10px; font-size:12.5px; display:flex; flex-direction:column; gap:2px; }
+  figcaption span { color:var(--muted); }
+  footer { color:var(--muted); font-size:12px; margin-top:32px; }
+  @media (max-width:700px) { .page { padding:24px 16px 60px; } .intro, .card { padding:18px; } .hero h1 { font-size:25px; } }
+</style>
+</head>
+<body>
+<div class="page">
+  <header class="hero">
+    <div class="eyebrow">Organizer · <a href="../research.html">Research</a> · notes</div>
+    <h1>Strict review: personas.md and jtbd.md</h1>
+    
+  </header>
+  <nav class="toc" aria-label="Sections"><a href="#1-statement-status-table">1. Statement status table</a><a href="#2-the-riskiest-list">2. The riskiest list</a><a href="#3-three-targeted-questions">3. Three targeted questions</a><a href="#next-steps">Next steps</a></nav>
+  <div class="intro"><p><strong>What was reviewed:</strong> <a href="personas.html">personas.md</a> (the committed version) and <a href="jtbd.html">jtbd.md</a>, checked against <a href="../research.html">research.md</a>. <strong>Date:</strong> 2026-12-26.</p>
+<p><strong>Statuses:</strong></p>
+<ul>
+<li><strong>Confirmed</strong>: research.md has a source for it (a page, a screenshot or a review), and the statement says no more than the source does.</li>
+<li><strong>Hypothesis</strong>: it rests on a source, on the brief or on a definition we chose, but it goes further: a product fact read as a person's need, a vendor's claim, data from another audience, or the brief's assumption.</li>
+<li><strong>Invented</strong>: no source, and it's presented as a finding or slipped into the text as a detail.</li>
+</ul>
+<p><strong>The main finding:</strong></p>
+<ul>
+<li><strong>Not one statement about people is confirmed.</strong> Everything confirmed is a fact about competitors' products (steps, prices, features).</li>
+<li>Every pain, job, motive and trust trigger is a product fact read as a human need. In the strict sense, these are hypotheses.</li>
+</ul></div>
+  <section class="card"><h2 id="1-statement-status-table">1. Statement status table</h2>
+<h3 id="personasmd">personas.md</h3>
+<div class="table-wrap"><table class="wide">
+<thead>
+<tr>
+<th>#</th>
+<th>Block</th>
+<th>Statement</th>
+<th>Status</th>
+<th>Why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>P1</td>
+<td>Approach</td>
+<td>Splitting people by behavior along the chain is the right split</td>
+<td>Hypothesis</td>
+<td>Our modeling choice. Research doesn't show that people differ along this axis</td>
+</tr>
+<tr>
+<td>P2</td>
+<td>Approach</td>
+<td>There are three behavioral segments: Solo biller, Team biller, Time tracker</td>
+<td>Hypothesis</td>
+<td>Inferred from 1-seat plans, per-user pricing and approval features (O2, O3). That people really form these groups: no data</td>
+</tr>
+<tr>
+<td>P3</td>
+<td>Solo · Context</td>
+<td>Works alone and does every step of the chain</td>
+<td>Hypothesis</td>
+<td>This is the persona's definition, not an observation</td>
+</tr>
+<tr>
+<td>P4</td>
+<td>Solo · Context</td>
+<td>Tools with 1 seat exist (Harvest Free: 1 seat, 2 projects)</td>
+<td>Confirmed</td>
+<td>🌐 <a href="https://www.getharvest.com/time-tracking/free-time-tracking-with-invoicing" target="_blank" rel="noopener">free plan</a></td>
+</tr>
+<tr>
+<td>P5</td>
+<td>Solo · Context</td>
+<td><strong>Comes from a time tracker on a free or cheap plan</strong></td>
+<td><strong>Invented</strong></td>
+<td>The sources confirm only the prices of plans. That people <em>come</em> from these plans isn't in research at all</td>
+</tr>
+<tr>
+<td>P6</td>
+<td>Solo · Context</td>
+<td>Toggl invoicing is on every plan; Clockify from Standard; Bonsai Basic has time only</td>
+<td>Confirmed</td>
+<td>🌐 <a href="https://docs.toggl.com/invoicing-in-toggl" target="_blank" rel="noopener">Toggl</a> · <a href="https://clockify.me/help/projects/invoicing" target="_blank" rel="noopener">Clockify</a> · <a href="https://www.hellobonsai.com/pricing" target="_blank" rel="noopener">Bonsai</a></td>
+</tr>
+<tr>
+<td>P7</td>
+<td>Solo · Jobs</td>
+<td>Wants to turn tracked hours into an invoice</td>
+<td>Hypothesis</td>
+<td>Harvest's marketing claim 📷 <a href="../screens/04-harvest-home.png">harvest-home</a>, not people's words</td>
+</tr>
+<tr>
+<td>P8</td>
+<td>Solo · Jobs</td>
+<td>Wants to get paid faster</td>
+<td>Hypothesis</td>
+<td>Stripe's marketing claim 📷 <a href="../screens/04-stripe-invoicing.png">stripe-invoicing</a></td>
+</tr>
+<tr>
+<td>P9</td>
+<td>Solo · Jobs</td>
+<td>Wants to know what's unbilled and unpaid</td>
+<td>Hypothesis</td>
+<td>From the brief, as it says itself</td>
+</tr>
+<tr>
+<td>P10</td>
+<td>Solo · Pains</td>
+<td>It takes 6–8 steps from time to invoice (Toggl, Clockify, Stripe)</td>
+<td>Confirmed</td>
+<td>🌐 <a href="https://docs.toggl.com/invoicing-in-toggl" target="_blank" rel="noopener">Toggl</a> · <a href="https://clockify.me/help/projects/invoicing" target="_blank" rel="noopener">Clockify</a> · <a href="https://docs.stripe.com/invoicing/dashboard" target="_blank" rel="noopener">Stripe</a></td>
+</tr>
+<tr>
+<td>P11</td>
+<td>Solo · Pains</td>
+<td><strong>These steps are a pain</strong> for the person</td>
+<td>Hypothesis</td>
+<td>The number of steps is a fact. That it bothers people: no data</td>
+</tr>
+<tr>
+<td>P12</td>
+<td>Solo · Pains</td>
+<td>Toggl: PDF only, "paid" by hand; Clockify: payment recorded by hand</td>
+<td>Confirmed</td>
+<td>🌐 <a href="https://docs.toggl.com/invoicing-in-toggl" target="_blank" rel="noopener">Toggl</a> · <a href="https://clockify.me/help/projects/invoicing" target="_blank" rel="noopener">Clockify</a></td>
+</tr>
+<tr>
+<td>P13</td>
+<td>Solo · Pains</td>
+<td>Doing this by hand is a pain</td>
+<td>Hypothesis</td>
+<td>No data from people</td>
+</tr>
+<tr>
+<td>P14</td>
+<td>Solo · Pains</td>
+<td>Invoicing is behind a paywall in Bonsai and Clockify</td>
+<td>Confirmed</td>
+<td>🌐 <a href="https://www.hellobonsai.com/pricing" target="_blank" rel="noopener">Bonsai</a> · <a href="https://clockify.me/help/projects/invoicing" target="_blank" rel="noopener">Clockify</a></td>
+</tr>
+<tr>
+<td>P15</td>
+<td>Solo · Pains</td>
+<td>The paywall is a pain, and the persona is price-sensitive</td>
+<td>Hypothesis</td>
+<td>No data on willingness to pay (people.md)</td>
+</tr>
+<tr>
+<td>P16</td>
+<td>Solo · Pains</td>
+<td>Toggl's Timer shows only time; unbilled work is in a separate tab</td>
+<td>Confirmed</td>
+<td>🌐 <a href="https://docs.toggl.com/invoicing-in-toggl" target="_blank" rel="noopener">Toggl</a></td>
+</tr>
+<tr>
+<td>P17</td>
+<td>Solo · Pains</td>
+<td>Which pain bothers them most</td>
+<td>Hypothesis ([?])</td>
+<td>Marked [?] in the file</td>
+</tr>
+<tr>
+<td>P18</td>
+<td>Solo · Trust</td>
+<td>"Paid" from the payment reassures them</td>
+<td>Hypothesis</td>
+<td>Marked H. Source is the Stripe feature</td>
+</tr>
+<tr>
+<td>P19</td>
+<td>Solo · Trust</td>
+<td>Reminders that stop by themselves reassure them</td>
+<td>Hypothesis</td>
+<td>Marked H. Source is Xero</td>
+</tr>
+<tr>
+<td>P20</td>
+<td>Solo · Trust</td>
+<td>Locked invoiced time reassures them</td>
+<td>Hypothesis</td>
+<td>Marked H. Source is Toggl</td>
+</tr>
+<tr>
+<td>P21</td>
+<td>Solo · Trust</td>
+<td>Manual upkeep makes them wary</td>
+<td>Hypothesis</td>
+<td>Taken from YNAB reviews 🗣, which are another audience (personal budgeting)</td>
+</tr>
+<tr>
+<td>P22</td>
+<td>Solo · Trust</td>
+<td>A status kept by hand makes them wary</td>
+<td>Hypothesis</td>
+<td>Marked H and [?]</td>
+</tr>
+<tr>
+<td>P23</td>
+<td>Solo · Quote</td>
+<td>No quote</td>
+<td>Confirmed ([?])</td>
+<td>Research has no quotes, so [?] is correct</td>
+</tr>
+<tr>
+<td>P24</td>
+<td>Team · Context</td>
+<td>Leads a team or agency and bills others' time</td>
+<td>Hypothesis</td>
+<td>Vendors say they're "for teams" and "for service businesses" and price per user (📷 <a href="../screens/04-bonsai-home.png">bonsai-home</a>, 📷 <a href="../screens/04-clockify-home.png">clockify-home</a>). These are vendor claims, not data about people</td>
+</tr>
+<tr>
+<td>P25</td>
+<td>Team · Jobs</td>
+<td>Approves the team's time before billing</td>
+<td>Hypothesis</td>
+<td>The Toggl warning exists 🌐 <a href="https://docs.toggl.com/invoicing-in-toggl" target="_blank" rel="noopener">docs</a>. Whether people approve: [?]</td>
+</tr>
+<tr>
+<td>P26</td>
+<td>Team · Jobs</td>
+<td>Keeps projects within budget</td>
+<td>Hypothesis</td>
+<td>Budget alerts exist (Harvest, Bonsai, Productive). Whether people use them: no data</td>
+</tr>
+<tr>
+<td>P27</td>
+<td>Team · Jobs</td>
+<td>Bills clients in their own language and currency</td>
+<td>Hypothesis</td>
+<td>Stripe and Clockify features. Our audience's clients and their languages: [?]</td>
+</tr>
+<tr>
+<td>P28</td>
+<td>Team · Pains</td>
+<td>Toggl checks for a missing rate and currency mismatch</td>
+<td>Confirmed</td>
+<td>🌐 <a href="https://docs.toggl.com/invoicing-in-toggl" target="_blank" rel="noopener">Toggl</a></td>
+</tr>
+<tr>
+<td>P29</td>
+<td>Team · Pains</td>
+<td><strong>"…so these mistakes happen often enough to check for"</strong></td>
+<td><strong>Invented</strong></td>
+<td>A conclusion about how often mistakes happen, drawn from a feature existing. No source</td>
+</tr>
+<tr>
+<td>P30</td>
+<td>Team · Pains</td>
+<td>Clockify has an "Invoiced" tag and bulk marking</td>
+<td>Confirmed</td>
+<td>🌐 <a href="https://clockify.me/help/projects/invoicing" target="_blank" rel="noopener">Clockify</a></td>
+</tr>
+<tr>
+<td>P31</td>
+<td>Team · Pains</td>
+<td>Control is in different places (a tab, a tag, a claimed dashboard)</td>
+<td>Confirmed (product) / Hypothesis (as a pain)</td>
+<td>Product fact from research.md, Three differences, item 3. As a pain: no data</td>
+</tr>
+<tr>
+<td>P32</td>
+<td>Team · Pains</td>
+<td>Clockify money budgets need Pro</td>
+<td>Confirmed</td>
+<td>🌐 <a href="https://clockify.me/pricing" target="_blank" rel="noopener">Clockify pricing</a></td>
+</tr>
+<tr>
+<td>P33</td>
+<td>Team · Trust</td>
+<td>Early warnings, linked numbers and "final say" reassure them</td>
+<td>Hypothesis</td>
+<td>Marked H. Sources: Productive, Stripe, Xero</td>
+</tr>
+<tr>
+<td>P34</td>
+<td>Team · Trust</td>
+<td>A tool that needs a lot of setup makes them wary</td>
+<td>Hypothesis</td>
+<td>Marked H. Productive C8 = 3 is our own score</td>
+</tr>
+<tr>
+<td>P35</td>
+<td>Time tracker · Context</td>
+<td>A team member tracks their own time and doesn't bill</td>
+<td>Hypothesis</td>
+<td>The persona's definition. Toggl's "only your own time" is a product fact</td>
+</tr>
+<tr>
+<td>P36</td>
+<td>Time tracker · Context</td>
+<td>Their timesheets may need approval</td>
+<td>Confirmed</td>
+<td>🌐 <a href="https://docs.toggl.com/invoicing-in-toggl" target="_blank" rel="noopener">Toggl</a></td>
+</tr>
+<tr>
+<td>P37</td>
+<td>Time tracker · Jobs</td>
+<td>Starts the timer quickly or enters time later</td>
+<td>Hypothesis</td>
+<td>The timer's features exist (Toggl, Clockify). The person's need: no data</td>
+</tr>
+<tr>
+<td>P38</td>
+<td>Time tracker · Jobs</td>
+<td>Tracks from the phone</td>
+<td>Hypothesis</td>
+<td>iOS apps exist. Usage: [?]</td>
+</tr>
+<tr>
+<td>P39</td>
+<td>Time tracker · Pains</td>
+<td>Gets asked to fix time after the fact</td>
+<td>Hypothesis</td>
+<td>Marked H</td>
+</tr>
+<tr>
+<td>P40</td>
+<td>Time tracker · Trust</td>
+<td>"Less admin" means quick entry; control means not seeing rates</td>
+<td>Hypothesis</td>
+<td>Marked H. From the brief</td>
+</tr>
+<tr>
+<td>P41</td>
+<td>Primary · Reason 1</td>
+<td>Solo biller is the only one doing every step</td>
+<td>Hypothesis</td>
+<td>True by definition (P3), not by research</td>
+</tr>
+<tr>
+<td>P42</td>
+<td>Primary · Reason 2</td>
+<td>Their pains are the ones research confirms best</td>
+<td>Confirmed (product) / Hypothesis (as pains)</td>
+<td>The product facts are confirmed. Their being pains is not (P11, P13, P15)</td>
+</tr>
+<tr>
+<td>P43</td>
+<td>Primary · Reason 3</td>
+<td><strong>The brief's metrics "describe one person, not a team onboarding"</strong></td>
+<td><strong>Invented</strong></td>
+<td>Our interpretation. "First invoice in week one" applies to a team just as well</td>
+</tr>
+<tr>
+<td>P44</td>
+<td>Primary · Reason 4</td>
+<td>Solo freelancers come first in the brief's audience</td>
+<td>Hypothesis</td>
+<td>True for the brief's text, but the brief is an assumption, not research</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="jtbdmd">jtbd.md</h3>
+<div class="table-wrap"><table class="wide">
+<thead>
+<tr>
+<th>#</th>
+<th>Block</th>
+<th>Statement</th>
+<th>Status</th>
+<th>Why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>J-1</td>
+<td>M · situation + motivation</td>
+<td>Turn worked hours into money received</td>
+<td>Hypothesis</td>
+<td>Harvest and Stripe marketing 📷 <a href="../screens/04-harvest-home.png">harvest-home</a>, 📷 <a href="../screens/04-stripe-invoicing.png">stripe-invoicing</a></td>
+</tr>
+<tr>
+<td>J-2</td>
+<td>M · motivation</td>
+<td>"…without extra effort"</td>
+<td>Hypothesis</td>
+<td>From the step counts (a fact) and the brief's "less admin"</td>
+</tr>
+<tr>
+<td>J-3</td>
+<td>M · outcome</td>
+<td><strong>"…be paid for all my time and get back to the work itself"</strong></td>
+<td><strong>Invented</strong></td>
+<td>Neither "all my time" (implying lost hours) nor "back to the work" has a source</td>
+</tr>
+<tr>
+<td>J-4</td>
+<td>M · source</td>
+<td>6–8 steps from time to an invoice</td>
+<td>Confirmed</td>
+<td>See P10</td>
+</tr>
+<tr>
+<td>J-5</td>
+<td>J1 · job</td>
+<td>Hours captured as I go</td>
+<td>Hypothesis</td>
+<td>Timer features exist. The need: no data</td>
+</tr>
+<tr>
+<td>J-6</td>
+<td>J1 · outcome</td>
+<td><strong>"…so I can bill every hour I worked"</strong></td>
+<td><strong>Invented</strong></td>
+<td>It implies people lose hours. No data on this</td>
+</tr>
+<tr>
+<td>J-7</td>
+<td>J2 · job</td>
+<td>Know right away what's unbilled and unpaid</td>
+<td>Hypothesis</td>
+<td>From the brief and from Toggl and Productive features</td>
+</tr>
+<tr>
+<td>J-8</td>
+<td>J2 · outcome</td>
+<td><strong>"…before money slips away"</strong></td>
+<td><strong>Invented</strong></td>
+<td>It implies people lose money. No data on this</td>
+</tr>
+<tr>
+<td>J-9</td>
+<td>J2 · source</td>
+<td>"In none of the five is control on the first screen"</td>
+<td>Hypothesis</td>
+<td>Confirmed only from public material. Inside the apps it's data not confirmed (research.md)</td>
+</tr>
+<tr>
+<td>J-10</td>
+<td>J3 · job</td>
+<td>Bill right the first time (confirmed hours, rate, currency, language, not twice)</td>
+<td>Hypothesis</td>
+<td>Built from Toggl and Clockify features</td>
+</tr>
+<tr>
+<td>J-11</td>
+<td>J3 · outcome</td>
+<td>"…without checking and fixing it afterwards"</td>
+<td>Hypothesis</td>
+<td>Follows from O16 and O17, but there's no data on whether people do check</td>
+</tr>
+<tr>
+<td>J-12</td>
+<td>J4 · job</td>
+<td>Get paid without chasing</td>
+<td>Hypothesis</td>
+<td>Reminders exist everywhere. That people chase clients and dislike it: no data</td>
+</tr>
+<tr>
+<td>J-13</td>
+<td>J4 · source</td>
+<td>"Paid" by hand is the status quo in Toggl and Clockify</td>
+<td>Confirmed</td>
+<td>🌐 <a href="https://docs.toggl.com/invoicing-in-toggl" target="_blank" rel="noopener">Toggl</a> · <a href="https://clockify.me/help/projects/invoicing" target="_blank" rel="noopener">Clockify</a></td>
+</tr>
+<tr>
+<td>J-14</td>
+<td>J4 · outcome</td>
+<td>"…stop keeping track of who owes what by hand"</td>
+<td>Hypothesis</td>
+<td>From J-13</td>
+</tr>
+<tr>
+<td>J-15</td>
+<td>J5 · job</td>
+<td>Learn a budget is running out in advance</td>
+<td>Hypothesis</td>
+<td>Budget alerts exist (Harvest, Bonsai, Productive)</td>
+</tr>
+<tr>
+<td>J-16</td>
+<td>J5 · outcome</td>
+<td>"…change course in time"</td>
+<td>Hypothesis</td>
+<td>Generic. No data on what they do</td>
+</tr>
+<tr>
+<td>J-17</td>
+<td>E1</td>
+<td>Trust my numbers and keep the final say</td>
+<td>Hypothesis</td>
+<td>Xero's marketing, plus the brief</td>
+</tr>
+<tr>
+<td>J-18</td>
+<td>E2</td>
+<td>The business side shouldn't feel like a chore</td>
+<td>Hypothesis</td>
+<td>YNAB reviews 🗣, another audience, plus the brief</td>
+</tr>
+<tr>
+<td>J-19</td>
+<td>S1</td>
+<td>The client sees what the amount is made of, so I'm seen as open</td>
+<td>Hypothesis</td>
+<td>Clockify feature. "Seen as open" has no source</td>
+</tr>
+<tr>
+<td>J-20</td>
+<td>S2</td>
+<td>The client pays the way that suits them</td>
+<td>Hypothesis</td>
+<td>Payment methods exist (Stripe, Harvest, Bonsai)</td>
+</tr>
+<tr>
+<td>J-21</td>
+<td>HJ1</td>
+<td>Stop worrying about late payment… <strong>"so I can sleep at night and plan my month"</strong></td>
+<td>Hypothesis / <strong>Invented</strong> (details)</td>
+<td>The job is marked a hypothesis, but "sleep at night" and "plan my month" are invented details</td>
+</tr>
+<tr>
+<td>J-22</td>
+<td>HJ2</td>
+<td>Look like a serious business… <strong>"so I can get paid on time"</strong></td>
+<td>Hypothesis / <strong>Invented</strong> (link)</td>
+<td>The link "looking serious → paid on time" has no source</td>
+</tr>
+<tr>
+<td>J-23</td>
+<td>HJ3–HJ8</td>
+<td>The remaining hypothesis jobs</td>
+<td>Hypothesis</td>
+<td>Marked correctly</td>
+</tr>
+<tr>
+<td>J-24</td>
+<td>Matrix · importance</td>
+<td>All cells are [?]</td>
+<td>Confirmed ([?])</td>
+<td>Research has no data on importance, so this is correct</td>
+</tr>
+<tr>
+<td>J-25</td>
+<td>Matrix · "—"</td>
+<td>A persona doesn't do the job (for example, the Time tracker doesn't bill)</td>
+<td>Hypothesis</td>
+<td>Follows from the persona definitions (P3, P35), which are hypotheses</td>
+</tr>
+<tr>
+<td>J-26</td>
+<td>Matrix · COMPETITORS</td>
+<td>Who does what among the five competitors</td>
+<td>Confirmed (with data not confirmed parts)</td>
+<td>Product facts from the research.md matrix. Harvest and Bonsai are partly data not confirmed</td>
+</tr>
+<tr>
+<td>J-27</td>
+<td>Matrix · FEATURE</td>
+<td>Which v1 feature does which job</td>
+<td>Hypothesis</td>
+<td>Our mapping to CLAUDE.md §4</td>
+</tr>
+<tr>
+<td>J-28</td>
+<td>Conclusion · MVP core</td>
+<td>J2, M and J4 are the core</td>
+<td>Hypothesis</td>
+<td>Importance comes from the brief, not research. The file says so</td>
+</tr>
+<tr>
+<td>J-29</td>
+<td>Conclusion · J1</td>
+<td>J1 is "table stakes", so it's not in the core</td>
+<td>Hypothesis</td>
+<td>Four of five do it (confirmed). That it can't set us apart: our conclusion</td>
+</tr>
+<tr>
+<td>J-30</td>
+<td>Conclusion · removal</td>
+<td>Documents, cost rate, rounding, fixed price, tax, ⌘K and hidden rates do no sourced job</td>
+<td>Confirmed (against our list) / Hypothesis (that they aren't needed)</td>
+<td>They don't appear in the sourced jobs. But that's an <strong>absence of data</strong>, not evidence that nobody needs them</td>
+</tr>
+<tr>
+<td>J-31</td>
+<td>Wording check</td>
+<td>Job statements name no features</td>
+<td>Hypothesis</td>
+<td>Mostly true. But "confirmed hours" in J3 hides an approval feature, and "nudged" in J4 hides reminders</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Totals:</strong></p>
+<p>Counted in table rows.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Status</th>
+<th>personas.md (44 rows)</th>
+<th>jtbd.md (31 rows)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Confirmed</td>
+<td>11, plus 2 partial (P31, P42). All of them are about products, none about people</td>
+<td>3, plus 2 partial (J-26, J-30)</td>
+</tr>
+<tr>
+<td>Hypothesis</td>
+<td>28</td>
+<td>21</td>
+</tr>
+<tr>
+<td>Invented</td>
+<td>3 (P5, P29, P43)</td>
+<td>3 (J-3, J-6, J-8), plus invented details in 2 hypotheses (J-21, J-22)</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The invented statements need fixing:</strong></p>
+<ul>
+<li>Remove the invented outcomes and details, or move them to hypotheses: P5, P29, P43, J-3, J-6, J-8 and the details of HJ1 and HJ2.</li>
+<li>This is the next step. It wasn't done here, because the task was to review, not to edit.</li>
+</ul></section><section class="card"><h2 id="2-the-riskiest-list">2. The riskiest list</h2>
+<p>These statements <strong>affect design decisions</strong>, but their status is [?], hypothesis or invented.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>#</th>
+<th>Statement</th>
+<th>Design decision it drives</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>R1</td>
+<td><strong>Solo biller is the primary persona</strong> (P2, P3, P41–P44)</td>
+<td>Who the whole flow, the first screen, onboarding and the metrics are built for</td>
+<td>Hypothesis + invented (P43). The share of solo versus team users is [?]</td>
+</tr>
+<tr>
+<td>R2</td>
+<td><strong>Knowing "unbilled / unpaid" right away matters</strong> (J2, J-7, J-9)</td>
+<td>The first screen: the timer next to "ready to bill", "unpaid / overdue" and "budgets at risk" (H1)</td>
+<td>Hypothesis. Importance is [?]. "Nobody shows it" is unconfirmed inside the apps</td>
+</tr>
+<tr>
+<td>R3</td>
+<td><strong>Many steps from time to an invoice are a pain</strong> (P10–P11, J-2)</td>
+<td>The "ready to bill" ledger pattern, invoice creation in a couple of clicks, the &lt; 2 min metric (H2)</td>
+<td>Hypothesis. The fact is confirmed, the pain is not</td>
+</tr>
+<tr>
+<td>R4</td>
+<td><strong>"Paid" should come from the payment, and chasing clients is a pain</strong> (P12–P13, P18–P19, J-12)</td>
+<td>Stripe integration, the automatic status model, reminders that stop by themselves (H4)</td>
+<td>Hypothesis. How clients pay (card or bank transfer) is [?]. A bank transfer can't set "paid" automatically without a bank connection</td>
+</tr>
+<tr>
+<td>R5</td>
+<td><strong>People lose hours and money</strong> ("bill every hour", "before money slips away") (J-6, J-8)</td>
+<td>Arguments for a timer that's always visible and a ledger on the first screen</td>
+<td><strong>Invented</strong></td>
+</tr>
+<tr>
+<td>R6</td>
+<td><strong>Manual upkeep puts people off</strong> (P21, J-18)</td>
+<td>"No mandatory rituals", approval off by default, statuses only from data (H6)</td>
+<td>Hypothesis. The source is another audience (YNAB)</td>
+</tr>
+<tr>
+<td>R7</td>
+<td><strong>Pre-invoice mistakes are frequent</strong> (P29)</td>
+<td>Warnings before drafting (no rate, currency mismatch, unapproved hours)</td>
+<td><strong>Invented</strong> (frequency)</td>
+</tr>
+<tr>
+<td>R8</td>
+<td><strong>The paywall on invoicing makes people switch</strong> (P15, H3)</td>
+<td>The "free invoicing" positioning and onboarding for people moving from Clockify Free or Bonsai Basic</td>
+<td>Hypothesis. Willingness to pay is [?]</td>
+</tr>
+<tr>
+<td>R9</td>
+<td><strong>Solo biller comes from free Toggl / Clockify</strong> (P5)</td>
+<td>Import from these tools, comparisons in marketing, the first-run scenario</td>
+<td><strong>Invented</strong></td>
+</tr>
+<tr>
+<td>R10</td>
+<td><strong>Clients need invoices in their own language and currency</strong> (P27, J-10)</td>
+<td>Language and currency at the client level, and adding invoice language to scope (H7)</td>
+<td>Hypothesis. Clients' countries are [?]</td>
+</tr>
+<tr>
+<td>R11</td>
+<td><strong>The removal candidates aren't needed</strong> (J-30): Documents, fixed price, cost rate, tax</td>
+<td>Cutting modules from v1</td>
+<td>Hypothesis based on an <strong>absence</strong> of data. A wrong cut is as risky as a wrong addition</td>
+</tr>
+<tr>
+<td>R12</td>
+<td><strong>A member shouldn't see rates, and tracking feels like surveillance</strong> (P40, HJ4)</td>
+<td>The roles model and member access rights</td>
+<td>Hypothesis. How members feel about it is [?]</td>
+</tr>
+</tbody>
+</table></div></section><section class="card"><h2 id="3-three-targeted-questions">3. Three targeted questions</h2>
+<p>These were chosen to close the most risks at once.</p>
+<h3 id="q1-what-exactly-do-people-complain-about-in-the-chain-tracked-time-invoice-sent-paid-in-todays-tools-and-which-step-gets-the-most-complaints">Q1. What exactly do people complain about in the chain "tracked time → invoice → sent → paid" in today's tools, and which step gets the most complaints?</h3>
+<ul>
+<li><strong>Closes:</strong> R3, R4, R5 and R7. Which steps are a pain, whether people chase payments, whether they lose hours, and which mistakes they make.</li>
+<li><strong>What counts as an answer:</strong> reviews with a specific step and a specific complaint. For example: "I have to download the PDF and email it myself", "I forget to mark paid", "the rate was wrong".</li>
+</ul>
+<p><strong>Where to look:</strong></p>
+<ul>
+<li><strong>App Store reviews of the competitors from research.md.</strong> Filter by the words: invoice, PDF, paid, reminder, client, rate, currency, export.<ul>
+<li>Toggl Track: <a href="https://apps.apple.com/us/app/toggl-track-hours-time-log/id1291898086" target="_blank" rel="noopener">App Store</a></li>
+<li>Clockify: <a href="https://apps.apple.com/us/app/clockify-time-tracker/id1304431926" target="_blank" rel="noopener">App Store</a></li>
+<li>Harvest: <a href="https://apps.apple.com/us/app/harvest-time-tracker/id355395846" target="_blank" rel="noopener">App Store</a></li>
+<li>Stripe Dashboard: <a href="https://apps.apple.com/app/apple-store/id978516833" target="_blank" rel="noopener">App Store</a></li>
+<li>Bonsai: there's no App Store link in research.md; find it by name.</li>
+</ul>
+</li>
+<li><strong>Google Play reviews</strong> of the same apps.<ul>
+<li>research.md has no Google Play links, so find the apps by name. The addresses aren't verified.</li>
+<li>Sort reviews by "most recent" and "critical".</li>
+</ul>
+</li>
+<li><strong>Comments on competitor pages:</strong><ul>
+<li>the help articles on invoicing that research.md cites: <a href="https://docs.toggl.com/invoicing-in-toggl" target="_blank" rel="noopener">Toggl: Invoicing</a> and <a href="https://clockify.me/help/projects/invoicing" target="_blank" rel="noopener">Clockify: Invoicing</a>.</li>
+<li>Whether these pages have comment sections is data not confirmed; check it.</li>
+<li>The Harvest and Bonsai help centres returned a 403 for automated access. Open them in a browser by hand.</li>
+</ul>
+</li>
+<li><strong>Forums:</strong> freelancer communities and the vendors' feature-request boards, if they have them. Search for "[product] invoice" plus "paid" or "PDF" or "reminder".<ul>
+<li>The forum addresses aren't in research.md; find them and add them to the sources.</li>
+</ul>
+</li>
+</ul>
+<h3 id="q2-who-bills-with-these-tools-one-person-for-themselves-or-someone-for-a-team-and-who-chooses-and-pays-for-the-tool">Q2. Who bills with these tools: one person for themselves, or someone for a team? And who chooses and pays for the tool?</h3>
+<ul>
+<li><strong>Closes:</strong> R1, R8, R9 and R12. Whether Solo biller is the primary persona, where these users come from, whether the paywall matters, and how team roles relate.</li>
+<li><strong>What counts as an answer:</strong><ul>
+<li>reviews where the author says "I'm a freelancer", "for my team of 5" or "our agency";</li>
+<li>reviews where they mention moving from another tool;</li>
+<li>reviews where they mention price as the reason they chose or left a tool.</li>
+</ul>
+</li>
+</ul>
+<p><strong>Where to look:</strong></p>
+<ul>
+<li><strong>App Store and Google Play</strong> (the same links as Q1). Filter by the words: freelancer, solo, team, agency, employees, switched, moved from, price, free plan, upgrade.</li>
+<li><strong>Comments on the competitors' pricing pages</strong>, where comments are possible:<ul>
+<li>Bonsai <a href="https://www.hellobonsai.com/pricing" target="_blank" rel="noopener">pricing</a>, Clockify <a href="https://clockify.me/pricing" target="_blank" rel="noopener">pricing</a>, Toggl <a href="https://toggl.com/track/pricing/" target="_blank" rel="noopener">pricing</a>, Harvest <a href="https://www.getharvest.com/pricing" target="_blank" rel="noopener">pricing</a>.</li>
+<li>Whether they have comments is data not confirmed.</li>
+</ul>
+</li>
+<li><strong>Forums:</strong> freelancer threads like "which tool do you use for time and invoices", and "moving from Toggl / Clockify / Bonsai" threads.</li>
+<li><strong>Watch out:</strong> reviews skew towards people who are unhappy, so the solo versus team split in reviews won't be representative. It needs checking in interviews.</li>
+</ul>
+<h3 id="q3-how-do-people-find-out-today-that-money-is-stuck-hours-not-billed-invoice-not-paid-budget-almost-gone-and-do-they-ask-for-an-overview-in-one-place">Q3. How do people find out today that money is "stuck" (hours not billed, invoice not paid, budget almost gone), and do they ask for an overview in one place?</h3>
+<ul>
+<li><strong>Closes:</strong> R2, R6 and R10, and partly R11. Whether the first screen with "ready to bill / unpaid / budget" matters, whether manual upkeep puts people off, and what they look for alongside time and money (documents, currencies, clients abroad).</li>
+<li><strong>What counts as an answer:</strong><ul>
+<li>complaints like "I can't see what's outstanding", "I have to run a report", "I forgot to bill";</li>
+<li>requests for a dashboard or overview;</li>
+<li>complaints about manual upkeep;</li>
+<li>mentions of clients abroad, currencies or contracts.</li>
+</ul>
+</li>
+</ul>
+<p><strong>Where to look:</strong></p>
+<ul>
+<li><strong>App Store and Google Play</strong> (the same links as Q1). Filter by the words: dashboard, overview, outstanding, unbilled, overdue, budget, report, forgot, currency, contract.<ul>
+<li>Pay special attention to the Harvest iOS app: research.md says it shows the uninvoiced amount (<a href="https://apps.apple.com/us/app/harvest-time-tracker/id355395846" target="_blank" rel="noopener">App Store</a>).</li>
+</ul>
+</li>
+<li><strong>Comments and feature requests</strong> on the competitors' pages. Toggl's and Clockify's pages are open. Bonsai's and Harvest's help centres are behind 403, so open them by hand.</li>
+<li><strong>Forums:</strong> threads like "how do you track unpaid invoices", "how do you know what to bill at the end of the month", and "where do you keep contracts".</li>
+</ul></section><section class="card"><h2 id="next-steps">Next steps</h2>
+<ol>
+<li>Collect reviews for Q1–Q3 into <code>research/notes/</code> with a link to each review and a verbatim quote. These will be the first real quotes for the personas.</li>
+<li>Fix the invented statements in personas.md and jtbd.md: P5, P29, P43, J-3, J-6, J-8, and the details of HJ1 and HJ2.</li>
+<li>Re-check R1 (the primary persona) after Q2. If teams dominate, the primary persona changes.</li>
+</ol></section>
+  <footer>Generated from <a href="https://github.com/designedbyvitalii-crypto/organizer/blob/main/research/notes/personas-review.md" target="_blank" rel="noopener">research/notes/personas-review.md</a>. The Markdown file is the source; this page is a view of it.</footer>
+</div>
+</body>
+</html>
