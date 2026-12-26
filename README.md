@@ -27,4 +27,5 @@ A workspace for freelancers and small teams (2–10 people): time tracking, invo
 | 04 · Competitor matrix (5 companies × 5 axes) | [research/notes/04-matrix.md](./research/notes/04-matrix.md) |
 | 05 · Benchmark: Control (8 criteria × 5 products) | [research/notes/05-benchmark.md](./research/notes/05-benchmark.md) |
 | 06 · UX patterns for the key task (5 patterns + choice) | [research/notes/06-patterns.md](./research/notes/06-patterns.md) |
+| People: what research says about users + what we don't know | [research/notes/people.md](./research/notes/people.md) |
 | Competitor screenshots (step 04) | [research/screens/](./research/screens/) |
