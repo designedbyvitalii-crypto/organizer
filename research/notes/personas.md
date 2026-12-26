@@ -1,7 +1,7 @@
 # Personas
 
 **Registry of personas** (CLAUDE.md §11 "Names"). Persona names are taken from here.
-**Built from:** the observations O1–O18 in [research/notes/people.md](research/notes/people.md). Their sources are in [research/research.md](research/research.md). **Date:** 2026-12-26.
+**Built from:** the observations O1–O18 in [people.md](people.md). Their sources are in [research/research.md](../research.md). **Date:** 2026-12-26.
 
 ## Before you read
 
@@ -29,16 +29,16 @@
 - Comes from a time tracker on a free or cheap plan:
   - Toggl invoicing is on every plan, including Free. 🌐 [Toggl docs](https://docs.toggl.com/invoicing-in-toggl)
   - Clockify invoicing needs Standard or higher. 🌐 [Clockify help](https://clockify.me/help/projects/invoicing)
-  - Bonsai Basic at $9 has time tracking only. 🌐 [pricing](https://www.hellobonsai.com/pricing) · 📷 [bonsai-pricing](research/screens/04-bonsai-pricing.png) · O6
+  - Bonsai Basic at $9 has time tracking only. 🌐 [pricing](https://www.hellobonsai.com/pricing) · 📷 [bonsai-pricing](../screens/04-bonsai-pricing.png) · O6
 - How many clients they have, their profession and country: [?]
 
 **Jobs**
-- Turn tracked hours into an invoice. Competitors sell exactly this: "turn tracked hours into paid invoices". 📷 [harvest-home](research/screens/04-harvest-home.png) · O1
-- Get paid faster: Stripe sells "Get paid faster with Stripe Invoicing". 📷 [stripe-invoicing](research/screens/04-stripe-invoicing.png) · O10
+- Turn tracked hours into an invoice. Competitors sell exactly this: "turn tracked hours into paid invoices". 📷 [harvest-home](../screens/04-harvest-home.png) · O1
+- Get paid faster: Stripe sells "Get paid faster with Stripe Invoicing". 📷 [stripe-invoicing](../screens/04-stripe-invoicing.png) · O10
 - Know what's unbilled and what's unpaid. H: this follows from the brief's questions ("What did I bill and what's still unpaid?"). 📄 CLAUDE.md §1. From people: [?]
 
 **Pains** (methods and channels from research.md)
-- **Many steps from time to an invoice:** about 8 in Toggl, 6 in Clockify, and 6 required in Stripe, where hours are entered by hand as quantity × price. 🌐 [Toggl docs](https://docs.toggl.com/invoicing-in-toggl) · [Clockify help](https://clockify.me/help/projects/invoicing) · [Stripe docs](https://docs.stripe.com/invoicing/dashboard) · 📷 [stripe-docs-create-invoice](research/screens/04-stripe-docs-create-invoice.png)
+- **Many steps from time to an invoice:** about 8 in Toggl, 6 in Clockify, and 6 required in Stripe, where hours are entered by hand as quantity × price. 🌐 [Toggl docs](https://docs.toggl.com/invoicing-in-toggl) · [Clockify help](https://clockify.me/help/projects/invoicing) · [Stripe docs](https://docs.stripe.com/invoicing/dashboard) · 📷 [stripe-docs-create-invoice](../screens/04-stripe-docs-create-invoice.png)
 - **Sending and "paid" by hand:** Toggl only gives a PDF that you send yourself, and paid is marked by hand. In Clockify, payments are recorded by hand. 🌐 [Toggl docs](https://docs.toggl.com/invoicing-in-toggl) · [Clockify help](https://clockify.me/help/projects/invoicing) · O7, O18
 - **Invoicing behind a paywall:** Bonsai from Essentials at $19/user/mo, Clockify from Standard. 🌐 [Bonsai pricing](https://www.hellobonsai.com/pricing) · [Clockify help](https://clockify.me/help/projects/invoicing) · O6
 - **Unbilled and unpaid aren't on the first screen:** Toggl's Timer shows only time, and unbilled work sits in a separate tab. 🌐 [Toggl docs](https://docs.toggl.com/invoicing-in-toggl)
@@ -60,7 +60,7 @@
 ## 2. Team biller (secondary)
 
 **Context**
-- Leads a team or agency and bills the time of other people. Competitors are made for this: Bonsai is "for service businesses", Clockify is "for teams", and pricing is per user. 📷 [bonsai-home](research/screens/04-bonsai-home.png) · 📷 [clockify-home](research/screens/04-clockify-home.png) · 🌐 [Bonsai pricing](https://www.hellobonsai.com/pricing) · O2
+- Leads a team or agency and bills the time of other people. Competitors are made for this: Bonsai is "for service businesses", Clockify is "for teams", and pricing is per user. 📷 [bonsai-home](../screens/04-bonsai-home.png) · 📷 [clockify-home](../screens/04-clockify-home.png) · 🌐 [Bonsai pricing](https://www.hellobonsai.com/pricing) · O2
 - Team size and who decides to buy the tool: [?]
 
 **Jobs**
@@ -89,12 +89,12 @@
 ## 3. Time tracker (secondary)
 
 **Context**
-- A team member who tracks their own time in someone else's workspace and doesn't bill. Toggl's Timer page shows only your own time. 🌐 [Toggl: Timer page](https://docs.toggl.com/overview-of-the-timer-page) · 📷 [toggl-help-timer](research/screens/04-toggl-help-timer.png) · O3
+- A team member who tracks their own time in someone else's workspace and doesn't bill. Toggl's Timer page shows only your own time. 🌐 [Toggl: Timer page](https://docs.toggl.com/overview-of-the-timer-page) · 📷 [toggl-help-timer](../screens/04-toggl-help-timer.png) · O3
 - Their timesheets may need approval. 🌐 [Toggl docs](https://docs.toggl.com/invoicing-in-toggl)
 - Who they are, and how many such people are in a team: [?]
 
 **Jobs**
-- Start the timer quickly, or enter time later: timer bar (description, project, tags, billable), Calendar / List / Timesheet views. 🌐 [Toggl: Timer page](https://docs.toggl.com/overview-of-the-timer-page) · Clockify mock "What are you working on?" + START. 📷 [clockify-home](research/screens/04-clockify-home.png)
+- Start the timer quickly, or enter time later: timer bar (description, project, tags, billable), Calendar / List / Timesheet views. 🌐 [Toggl: Timer page](https://docs.toggl.com/overview-of-the-timer-page) · Clockify mock "What are you working on?" + START. 📷 [clockify-home](../screens/04-clockify-home.png)
 - Track from the phone: Toggl, Clockify and Harvest have iOS apps. 🌐 [Toggl](https://apps.apple.com/us/app/toggl-track-hours-time-log/id1291898086) · [Clockify](https://apps.apple.com/us/app/clockify-time-tracker/id1304431926) · [Harvest](https://apps.apple.com/us/app/harvest-time-tracker/id355395846) · O4. What they do there: [?]
 
 **Pains**

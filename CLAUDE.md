@@ -84,8 +84,6 @@ Only what's needed today. **Don't create folders in advance**: each folder is cr
 
 ```
 index.html          start page (navigator + short product description)
-personas.md         persona registry (primary marked)
-jtbd.md             jobs to be done (main, related, emotional/social, hypotheses)
 _nav/tree.js        navigator page tree (single source)
 _nav/nav.js         builds the sidebar menu from tree.js
 _nav/nav.css        navigator styles (neutral, not part of the product)
@@ -94,6 +92,9 @@ research/research.md  research summary (competitors, benchmark, patterns, hypoth
 research/research.html  the same summary as a page (in the navigator: Research)
 research/screens/   screen research
 research/notes/     research notes (NN-topic.md)
+research/notes/people.md    what research says about people + unknowns
+research/notes/personas.md  persona registry (primary marked)
+research/notes/jtbd.md      jobs to be done + JTBD matrix
 .nojekyll           lets GitHub Pages serve folders starting with "_"
 ```
 
@@ -117,7 +118,7 @@ In `tree.js`, paths are relative to the repo root. A branch is a node without a 
 
 - Names of screens, personas, components, tokens and text keys are **not invented in prompts**. They are taken from the registries:
   - screens, main and contrast: `sitemap.md`
-  - personas: `personas.md` (the primary one is marked)
+  - personas: `research/notes/personas.md` (the primary one is marked)
   - components: `design-system/inventory.md`, and from lesson 9 on `design-system/docs/`
   - color roles: `design-system/tokens.css`
   - text keys: `microcopy.md`
