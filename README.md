@@ -30,4 +30,5 @@ A workspace for freelancers and small teams (2–10 people): time tracking, invo
 | People: what research says about users + what we don't know | [research/notes/people.md](./research/notes/people.md) |
 | Personas (registry, primary: Solo biller) | [research/notes/personas.md](./research/notes/personas.md) |
 | Jobs to be done (main job, 5 related, emotional/social, hypotheses) | [research/notes/jtbd.md](./research/notes/jtbd.md) |
+| Strict review of personas + JTBD (statuses, risks, 3 questions) | [research/notes/personas-review.md](./research/notes/personas-review.md) |
 | Competitor screenshots (step 04) | [research/screens/](./research/screens/) |
